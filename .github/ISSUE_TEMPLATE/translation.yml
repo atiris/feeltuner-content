@@ -1,0 +1,25 @@
+name: Translation
+description: Add a language or fix a wording
+labels: [translation]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: Czech (cs)
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it
+      options: [New language, Wording fix, Unnatural phrase]
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: The text key (from `locales/en.json`), what it says now and what it should say. For a new language, say whether you will write it natively - texts are CC BY 4.0.
+    validations:
+      required: true

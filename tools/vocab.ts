@@ -1,0 +1,97 @@
+/**
+ * The ids a content file may name besides its own (areas, body map, groups, needs, energy
+ * sources, environment chips, values, record kinds, languages). The app builds its lists
+ * from these, so a file that names an id the app does not know cannot pass the check.
+ */
+
+/** Areas always shown first in the adult picker. */
+export const MAIN_AREAS = ['self', 'partner', 'kids', 'family', 'work', 'friends', 'health', 'money', 'home', 'leisure', 'world', 'loss'] as const;
+/** Areas behind "more". */
+export const MORE_AREAS = ['pets', 'nature', 'travel', 'community', 'faith', 'past', 'future'] as const;
+/** The simple vocabulary adds its own words for school, play and the body. */
+export const KID_ONLY_AREAS = ['school', 'play', 'body'] as const;
+/** Always available: "I don't know" and a short free text. */
+export const SPECIAL_AREAS = ['unknown', 'other'] as const;
+export const AREAS = [...MAIN_AREAS, ...MORE_AREAS, ...KID_ONLY_AREAS, ...SPECIAL_AREAS] as const;
+
+/** Places on the body map; `whole` is the whole body, outside the figure's parts. */
+export const BODY_REGIONS = ['head', 'face', 'throat', 'chest', 'heart', 'stomach', 'belly', 'back', 'shoulders', 'arms', 'hands', 'legs', 'whole'] as const;
+export const BODY_SENSATIONS = [
+  'ache',
+  'trembling',
+  'butterflies',
+  'tingling',
+  'numb',
+  'prickling',
+  'tight',
+  'cold',
+  'heavy',
+  'warm',
+  'swollen',
+  'pressure',
+  'burning',
+  'cramp',
+  'energy',
+] as const;
+
+/** The built-in groups of people, in the order they are offered. */
+export const GROUPS = ['family', 'work', 'school', 'friends', 'neighbours'] as const;
+
+/** Relationship needs of the partner record (what I miss, what I give). */
+export const RELATIONSHIP_NEEDS = ['words', 'time_together', 'touch', 'help', 'gifts_attention', 'closeness', 'romance', 'space', 'heard', 'fun'] as const;
+
+/** The built-in energy sources: what gave (+) or took (-) energy. */
+export const SOURCE_TAGS = [
+  'nature',
+  'noise',
+  'air',
+  'screens',
+  'movement',
+  'conflict',
+  'music',
+  'crowd',
+  'sleep',
+  'people_close',
+  'alone_time',
+  'work_load',
+  'sun',
+  'food',
+] as const;
+
+export const ENV_CHIPS = ['daylight', 'outside', 'nature', 'movement', 'new_place', 'screens'] as const;
+
+/** The values a profile picks from. */
+export const VALUES = [
+  'family',
+  'health',
+  'honesty',
+  'freedom',
+  'growth',
+  'kindness',
+  'creativity',
+  'calm',
+  'fun',
+  'courage',
+  'faith',
+  'nature',
+  'learning',
+  'security',
+  'work_done_well',
+  'friendship',
+  'love',
+  'justice',
+  'independence',
+  'community',
+] as const;
+
+/** The record types beside feelings; `mind` is the plain feeling entry. */
+export const RECORD_KINDS = ['body', 'partner', 'people', 'day', 'intimate'] as const;
+
+/** The languages every content text exists in. */
+export const LANGS = ['en', 'sk'] as const;
+
+/** The first key segments whose texts the app loads on demand; everything else is core. */
+export const LAZY_NAMESPACES = ['advice', 'scenario', 'help'] as const;
+
+/** The prefixes of the model's own text keys. */
+export const MODEL_KEY_PREFIXES = ['family.', 'concept.', 'body.', 'question.', 'picture.', 'blend.', 'district.', 'advice.'] as const;

@@ -1,0 +1,30 @@
+name: Comment on a text
+description: Something in a piece of advice, a support scenario or an article is wrong or could be better
+labels: [content]
+body:
+  - type: input
+    id: which
+    attributes:
+      label: Which text
+      description: The file or the text key, for example `scenarios/box_breathing.json`, `articles/kids-frustration` or `advice.concept.worry.step.body`.
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options: [English, Slovak, Both]
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong
+      description: Unclear, unkind, unsafe, not true, hard to do, missing something.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Your suggestion
+      description: Better wording, or a source (a link to a study or a guideline) for the change.

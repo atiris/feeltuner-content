@@ -1,0 +1,139 @@
+/**
+ * Readers of the content files that are not JSON: articles (`articles/<code>/<lang>.md`)
+ * and question categories (`questions/<category>/<lang>.md`). Both are a small front
+ * matter (a YAML subset) and a body; anything outside the subset throws.
+ */
+
+const FRONT_MATTER = /^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/;
+
+export const ACTIVATION_KEYS = ['concepts', 'families', 'districts', 'areas', 'kinds', 'scenarios', 'keywords'] as const;
+export type ActivationKey = (typeof ACTIVATION_KEYS)[number];
+export type Activation = Partial<Record<ActivationKey, string[]>>;
+
+export interface ArticleMeta {
+  code: string;
+  title: string;
+  summary: string;
+  tags: string[];
+  activation: Activation;
+}
+
+export interface Article extends ArticleMeta {
+  body: string;
+}
+
+export const ARTICLE_CODE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+
+const list = (v: string): string[] => {
+  const m = /^\[(.*)\]$/.exec(v.trim());
+  return m ? m[1]!.split(',').map((s) => s.trim()).filter(Boolean) : [];
+};
+
+/** Splits a file into its meta and body; throws on anything outside the supported subset. */
+export function parseArticle(raw: string): Article {
+  const m = FRONT_MATTER.exec(raw.replace(/^\uFEFF/, ''));
+  if (!m) throw new Error('article: front matter missing');
+  const flat: Record<string, string> = {};
+  const activation: Activation = {};
+  let inActivation = false;
+  for (const line of m[1]!.split(/\r?\n/)) {
+    if (!line.trim()) continue;
+    const nested = /^ {2}(\w+):\s*(.*)$/.exec(line);
+    const top = /^(\w+):\s*(.*)$/.exec(line);
+    if (nested && inActivation) {
+      const key = nested[1] as ActivationKey;
+      if (!ACTIVATION_KEYS.includes(key)) throw new Error(`article: unknown activation key ${key}`);
+      activation[key] = list(nested[2]!);
+    } else if (top) {
+      inActivation = top[1] === 'activation';
+      if (!inActivation) flat[top[1]!] = top[2]!;
+    } else throw new Error(`article: cannot read "${line}"`);
+  }
+  for (const k of ['code', 'title', 'summary'] as const) if (!flat[k]) throw new Error(`article: ${k} missing`);
+  return {
+    code: flat.code!,
+    title: flat.title!,
+    summary: flat.summary!,
+    tags: list(flat.tags ?? '[]'),
+    activation,
+    body: m[2]!.trim(),
+  };
+}
+
+/** Every `[[article:<code>]]` or `[[article:<code>|text]]` in a text, the codes only. */
+export const articleLinkCodes = (text: string): string[] =>
+  [...text.matchAll(/\[\[article:([^\]|]+)(?:\|[^\]]*)?\]\]/g)].map((m) => m[1]!);
+
+export const QUESTION_AUDIENCES = ['all', 'adult', 'kid'] as const;
+export type QuestionAudience = (typeof QUESTION_AUDIENCES)[number];
+
+export interface QuestionCategory {
+  category: string;
+  title: string;
+  audience: QuestionAudience;
+  /** Only in the partner mode, not listed in Fine-tuning. */
+  partner: boolean;
+  /** Only with "record sex" on. */
+  intimate: boolean;
+  /** Only in the Friends game. */
+  friends: boolean;
+  /** How personal the questions are, 1 light to 3 deep; the family and friends games draw up to the chosen depth. */
+  depth: number;
+  /** On or off in Fine-tuning until the person chooses. */
+  default: boolean;
+  questions: string[];
+  /** Partner categories: the level of each question, in the order of `questions`. */
+  levels?: readonly QuestionLevel[];
+}
+
+/** How spicy (0 innocent - 3 bold) and how much mutual trust (1 easy - 4 vulnerable) a partner question takes. */
+export interface QuestionLevel {
+  spice: number;
+  trust: number;
+}
+
+export const SPICE_RANGE = [0, 3] as const;
+export const TRUST_RANGE = [1, 4] as const;
+export const DEPTH_RANGE = [1, 3] as const;
+
+export const inRange = (v: unknown, [lo, hi]: readonly [number, number]): v is number => Number.isInteger(v) && (v as number) >= lo && (v as number) <= hi;
+
+export const validLevel = (l: unknown): l is QuestionLevel =>
+  typeof l === 'object' && l !== null && inRange((l as QuestionLevel).spice, SPICE_RANGE) && inRange((l as QuestionLevel).trust, TRUST_RANGE);
+
+export const QUESTION_CATEGORY = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+
+const flag = (v: string | undefined, key: string): boolean => {
+  if (v === undefined || v === 'false') return false;
+  if (v === 'true') return true;
+  throw new Error(`questions: ${key} must be true or false`);
+};
+
+/** Splits a file into its meta and questions; throws on anything outside the supported subset. */
+export function parseQuestions(raw: string): QuestionCategory {
+  const m = FRONT_MATTER.exec(raw.replace(/^\uFEFF/, ''));
+  if (!m) throw new Error('questions: front matter missing');
+  const flat: Record<string, string> = {};
+  for (const line of m[1]!.split(/\r?\n/)) {
+    if (!line.trim()) continue;
+    const kv = /^(\w+):\s*(.*)$/.exec(line);
+    if (!kv) throw new Error(`questions: cannot read "${line}"`);
+    flat[kv[1]!] = kv[2]!;
+  }
+  for (const k of ['category', 'title'] as const) if (!flat[k]) throw new Error(`questions: ${k} missing`);
+  const audience = (flat.audience ?? 'all') as QuestionAudience;
+  if (!QUESTION_AUDIENCES.includes(audience)) throw new Error(`questions: bad audience ${audience}`);
+  const depth = Number(flat.depth ?? 1);
+  if (!inRange(depth, DEPTH_RANGE)) throw new Error(`questions: bad depth ${flat.depth}`);
+  return {
+    category: flat.category!,
+    title: flat.title!,
+    audience,
+    partner: flag(flat.partner, 'partner'),
+    intimate: flag(flat.intimate, 'intimate'),
+    friends: flag(flat.friends, 'friends'),
+    depth,
+    default: flag(flat.default ?? 'true', 'default'),
+    questions: m[2]!.split(/\r?\n/).map((l) => l.trim()).filter(Boolean),
+  };
+}

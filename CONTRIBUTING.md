@@ -1,0 +1,38 @@
+# Contributing
+
+Thank you for reading the texts. You can comment on them or change them; no code is needed.
+
+## Suggest a change
+
+Open an [issue](https://github.com/atiris/feeltuner-content/issues/new/choose): "Comment on a
+text" for advice, scenarios and articles, "Translation" for a wording or a new language. Say
+which text, what is wrong and what you would write instead.
+
+## Edit a file
+
+1. Fork the repository and change the file; the README says how to add a scenario, an
+   article or a question category.
+2. Run `npm test` (Node 24 or newer, nothing to install). It checks every reference, every
+   key in English and Slovak, the markdown subset and the scenario test histories, and prints
+   what to fix. The same check runs on every pull request.
+3. Open a pull request. Say why the change helps; for a new scenario add the sources.
+
+## Rules for the texts
+
+- **English is required.** Every text exists in English and Slovak; if you write only one,
+  say so in the pull request and the other is added before it is merged.
+- **Slovak is written natively**, not translated word by word. It speaks to the reader with
+  "ty", in the generic masculine where grammar needs a gender; labels that would need a
+  gendered word are short gender-free phrases (see "Slovak wording" in the README).
+- **Kind and plain.** Short sentences, no diagnosis, no blame, nothing that tells a person
+  what they must feel. Advice is a small next step, not a cure.
+- **Sources for scenarios.** A support scenario names its research basis in `sources`: a
+  title, an `https://` link and the day you last checked it (`YYYY-MM-DD`). Prefer
+  guidelines and reviews over single studies.
+- **Fictional data only.** Test histories (`scenarios/fixtures/`) describe invented people.
+
+## License
+
+The texts are [CC BY 4.0](LICENSE). By opening a pull request you agree that your
+contribution is published under the same license, and that you wrote it yourself or may
+share it.

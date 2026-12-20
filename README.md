@@ -5,7 +5,8 @@ emotion model of [FeelTuner](https://github.com/atiris/feeltuner), an app that h
 people notice and name how they feel. Everything here is plain files; no code is needed
 to change it. Every text exists in English and Slovak. Fictional data only.
 
-Comment on a text in an issue; change it in a pull request. The app pins one version of
+Comment on a text in an issue; change it in a pull request ([CONTRIBUTING.md](CONTRIBUTING.md)).
+`npm test` (Node 24+, nothing to install) checks every file. The app pins one version of
 this repository, so a merged change reaches it with the next app release.
 
 Texts are licensed [CC BY 4.0](LICENSE).
@@ -14,7 +15,7 @@ Texts are licensed [CC BY 4.0](LICENSE).
 
 - `model.json` - the language-neutral emotion model (concepts, body and need states,
   question graph, blends, districts, what-now step goals). Its types and validator
-  live in the app (`src/domain/model.ts`).
+  live in `tools/model.ts`.
 - `locales/<lang>.json` - every content text, flat keys: the model texts under the keys
   the app builds from the model ids (`concept.<id>.label`, `advice.concept.<id>.step.<goal>`, ...),
   and every `advice.*`, `scenario.*` and `help.*` key. `concept.<id>.aliases` is a
@@ -23,10 +24,13 @@ Texts are licensed [CC BY 4.0](LICENSE).
   its test histories.
 - `articles/<code>/<lang>.md` - one article per language.
 - `questions/<category>/<lang>.md` - one conversation question category per language.
+- `tools/` - the checks (`check.ts`), the model types and validator (`model.ts`), the file
+  readers (`files.ts`) and the ids a file may name (`vocab.ts`). The app imports them, so
+  the app and the check cannot disagree.
 
 ## How to add a support scenario
 
-A scenario is one JSON file, `scenarios/<id>.json`, with a lowercase `id` equal to the file name. The type is `Scenario` in the app's `src/domain/model.ts`. Minimal example:
+A scenario is one JSON file, `scenarios/<id>.json`, with a lowercase `id` equal to the file name. The type is `Scenario` in `tools/model.ts`. Minimal example:
 
 ```json
 {
@@ -63,7 +67,7 @@ Its fixtures, `scenarios/fixtures/tea_break.json`:
 "scenario.tea_break.short.step.2": "Hold something warm for five minutes."
 ```
 
-The app's `npm test` checks the schema, the texts and the fixtures; its `npm run eval:scenarios` runs the optional model evaluation.
+`npm test` here checks the schema, the texts and the shape of the fixtures; the app's own tests run the fixtures through the rule engine, and its `npm run eval:scenarios` runs the optional model evaluation.
 
 ## How to add an article
 
@@ -92,7 +96,7 @@ See also [[article:when-talk-gets-tense|when a talk gets tense]].
 - `tags` and `activation` must be equal in every language; only title, summary and body are translated.
 - `[[article:<code>]]` or `[[article:<code>|text]]` links to another article; a scenario links to one with its `article` field.
 
-The app's `npm test` checks the files, ids and links.
+`npm test` checks the files, ids and links.
 
 ## How to add conversation questions
 
@@ -113,7 +117,7 @@ Where would you drink it, if you could choose anywhere?
 ```
 
 - `audience`: `all`, `adult` or `kid`. `partner: true` keeps it to the partner mode (not listed in Fine-tuning); `intimate: true` shows it only with "record sex" on; `default` is the Fine-tuning switch until the person chooses.
-- A category needs at least 15 distinct questions per language (the example shows two). Flags must be equal in every language. The app's `npm test` checks them; the spice and trust level of each partner question are set in the app (`src/content/questions/levels.ts`).
+- A category needs at least 15 distinct questions per language (the example shows two). Flags must be equal in every language. `npm test` checks them; the spice and trust level of each partner question are set in the app (`src/content/questions/levels.ts`).
 
 ## Slovak wording (2026-12-15)
 
@@ -152,7 +156,7 @@ exists, the label is the nearest native word and the gloss carries the nuance:
 
 `help.<topic>` holds one markdown page per topic (`how`, `system`, `mixed`, `city`,
 `what_now`, `questions`, `kids`, `sharing`, `data`, `language`). Allowed subset, checked
-by the app's tests: a `# ` title on the first line, `##`/`###` headings, paragraphs,
+by `npm test`: a `# ` title on the first line, `##`/`###` headings, paragraphs,
 `- ` and `1. ` lists, `**bold**`, `*italic*` and links to `#/...` or `https://...`. No HTML, code, tables or quotes.
 The five universal questions (`help.questions`) follow the question graph's root order:
 pleasant, energy, direction (toward, against, away, missing), control, focus and time.
