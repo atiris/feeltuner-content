@@ -1,0 +1,32 @@
+{
+  "must": [
+    {
+      "name": "many parked thoughts",
+      "feelings": {
+        "overwhelmed": 3
+      },
+      "parked": 9
+    },
+    {
+      "name": "confused",
+      "feelings": {
+        "confusion": 3
+      }
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "calm",
+      "feelings": {
+        "calm": 3
+      }
+    },
+    {
+      "name": "overwhelmed in panic",
+      "feelings": {
+        "overwhelmed": 3,
+        "panic": 3
+      }
+    }
+  ]
+}

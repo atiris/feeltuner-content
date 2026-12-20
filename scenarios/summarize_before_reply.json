@@ -1,0 +1,37 @@
+{
+  "id": "summarize_before_reply",
+  "goal": "express",
+  "for": "self",
+  "intent": {},
+  "triggers": {
+    "concepts": [
+      "felt_misunderstood",
+      "felt_overlooked"
+    ],
+    "areas": [
+      "family",
+      "partner"
+    ]
+  },
+  "avoid_when": {
+    "concepts": [
+      "panic",
+      "fear"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Weger, Castle Bell, Minei, Robinson 2014, The relative effectiveness of active listening in initial interactions (Int. J. of Listening)",
+      "url": "https://doi.org/10.1080/10904018.2013.813234",
+      "checked": "2026-12-17"
+    }
+  ]
+}

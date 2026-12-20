@@ -1,0 +1,21 @@
+{
+  "must": [
+    {
+      "name": "stress from work",
+      "feelings": {
+        "stress": 2
+      },
+      "areas": [
+        "work"
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "stress, no area",
+      "feelings": {
+        "stress": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "must": [
+    {
+      "name": "resentment at home",
+      "feelings": {
+        "resentment": 3
+      },
+      "areas": [
+        "partner"
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "resentment, panic",
+      "feelings": {
+        "resentment": 3,
+        "panic": 4
+      },
+      "areas": [
+        "partner"
+      ]
+    }
+  ]
+}

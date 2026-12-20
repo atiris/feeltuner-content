@@ -1,0 +1,29 @@
+{
+  "must": [
+    {
+      "name": "two weeks in the storm quarter",
+      "district": "storm",
+      "dwellDays": 15
+    },
+    {
+      "name": "three weeks in the storm, stressed",
+      "feelings": {
+        "stress": 3
+      },
+      "district": "storm",
+      "dwellDays": 21
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "a few days in the storm quarter",
+      "district": "storm",
+      "dwellDays": 5
+    },
+    {
+      "name": "two weeks in the lowlands",
+      "district": "lowlands",
+      "dwellDays": 15
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "validate_first",
+  "goal": "reconnect",
+  "for": "close",
+  "intent": {},
+  "triggers": {
+    "concepts": [
+      "sadness",
+      "frustration",
+      "hurt",
+      "disappointment"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Shenk, Fruzzetti 2011, The impact of validating and invalidating responses on emotional reactivity (J. Social and Clinical Psychology)",
+      "url": "https://doi.org/10.1521/jscp.2011.30.2.163",
+      "checked": "2026-12-17"
+    }
+  ]
+}

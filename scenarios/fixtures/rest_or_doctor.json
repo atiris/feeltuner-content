@@ -1,0 +1,21 @@
+{
+  "must": [
+    {
+      "name": "worry about health",
+      "feelings": {
+        "worry": 2
+      },
+      "areas": [
+        "health"
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "worry, no area",
+      "feelings": {
+        "worry": 2
+      }
+    }
+  ]
+}

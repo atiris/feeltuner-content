@@ -1,0 +1,32 @@
+{
+  "must": [
+    {
+      "name": "flat without anchors",
+      "feelings": {
+        "apathy": 3
+      },
+      "anchorDays": 0
+    },
+    {
+      "name": "discouraged in the lowlands",
+      "feelings": {
+        "discouraged": 3
+      },
+      "district": "lowlands"
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "bright day",
+      "feelings": {
+        "joy": 3
+      }
+    },
+    {
+      "name": "numbness at its strongest",
+      "feelings": {
+        "numb": 5
+      }
+    }
+  ]
+}

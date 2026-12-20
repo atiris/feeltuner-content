@@ -1,0 +1,37 @@
+{
+  "must": [
+    {
+      "name": "nervous",
+      "feelings": {
+        "nervous": 4
+      }
+    },
+    {
+      "name": "restless with low calm",
+      "feelings": {
+        "stress": 3
+      },
+      "bodyStates": [
+        "restless"
+      ],
+      "calm": [
+        2,
+        3
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "relaxed",
+      "feelings": {
+        "relaxed": 3
+      }
+    },
+    {
+      "name": "faint nerves",
+      "feelings": {
+        "nervous": 1
+      }
+    }
+  ]
+}

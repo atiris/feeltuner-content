@@ -1,0 +1,28 @@
+{
+  "id": "message_old_friend",
+  "goal": "reconnect",
+  "for": "self",
+  "intent": {},
+  "triggers": {
+    "concepts": [
+      "homesick",
+      "longing"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "article": "reaching-out-when-lonely",
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Liu, Rim, Min, Min 2023, The surprise of reaching out (JPSP)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35816566/",
+      "checked": "2026-12-17"
+    }
+  ]
+}

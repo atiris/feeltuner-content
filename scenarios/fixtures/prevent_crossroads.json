@@ -1,0 +1,26 @@
+{
+  "must": [
+    {
+      "name": "harbor drifting toward the crossroads",
+      "district": "harbor",
+      "driftToward": "crossroads"
+    },
+    {
+      "name": "bright square drifting toward the crossroads",
+      "district": "bright",
+      "driftToward": "crossroads"
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "harbor without a drift",
+      "district": "harbor"
+    },
+    {
+      "name": "torn without a drift",
+      "feelings": {
+        "torn": 3
+      }
+    }
+  ]
+}

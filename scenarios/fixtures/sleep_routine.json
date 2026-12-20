@@ -1,0 +1,37 @@
+{
+  "must": [
+    {
+      "name": "tired",
+      "bodyStates": [
+        "tired"
+      ]
+    },
+    {
+      "name": "poor sleep lately",
+      "feelings": {
+        "impatience": 2
+      },
+      "sources": [
+        {
+          "tag": "sleep",
+          "sign": "-"
+        }
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "rested and glad",
+      "feelings": {
+        "joy": 3
+      }
+    },
+    {
+      "name": "a tired child",
+      "bodyStates": [
+        "tired"
+      ],
+      "audience": "child"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "evidence_check",
+  "goal": "understand",
+  "for": "self",
+  "intent": {},
+  "triggers": {
+    "concepts": [
+      "inadequacy",
+      "shame",
+      "guilt"
+    ]
+  },
+  "avoid_when": {
+    "concepts": [
+      "panic",
+      "hopelessness"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Webb, Miles, Sheeran 2012, Dealing with feeling: a meta-analysis of emotion regulation strategies (Psychological Bulletin)",
+      "url": "https://www.socmot.uni-konstanz.de/node/89",
+      "checked": "2026-12-16"
+    }
+  ]
+}

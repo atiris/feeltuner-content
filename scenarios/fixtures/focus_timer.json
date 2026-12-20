@@ -1,0 +1,33 @@
+{
+  "must": [
+    {
+      "name": "pressure at work",
+      "feelings": {
+        "under_pressure": 2
+      },
+      "areas": [
+        "work"
+      ]
+    },
+    {
+      "name": "impatient",
+      "feelings": {
+        "impatience": 2
+      }
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "grief",
+      "feelings": {
+        "grief": 3
+      }
+    },
+    {
+      "name": "pressure at full strength",
+      "feelings": {
+        "under_pressure": 5
+      }
+    }
+  ]
+}

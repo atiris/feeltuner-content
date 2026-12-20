@@ -1,0 +1,21 @@
+{
+  "must": [
+    {
+      "name": "sad about oneself",
+      "feelings": {
+        "sadness": 2
+      },
+      "areas": [
+        "self"
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "sadness, no area",
+      "feelings": {
+        "sadness": 2
+      }
+    }
+  ]
+}

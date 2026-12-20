@@ -1,0 +1,26 @@
+{
+  "id": "kids_calm_first",
+  "goal": "body",
+  "for": "self",
+  "intent": {},
+  "triggers": {
+    "areas": [
+      "kids"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Advice for parents on children and young people mental health",
+      "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/",
+      "checked": "2026-12-17"
+    }
+  ]
+}

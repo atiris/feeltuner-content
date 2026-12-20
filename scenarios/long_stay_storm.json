@@ -1,0 +1,32 @@
+{
+  "id": "long_stay_storm",
+  "goal": "reconnect",
+  "for": "self",
+  "intent": {
+    "longStay": [
+      "storm"
+    ]
+  },
+  "triggers": {},
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle",
+    "practical"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Get help with stress",
+      "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/stress/",
+      "checked": "2026-12-16"
+    },
+    {
+      "title": "Cook et al. 2012, A randomized controlled trial of effects of Wellness Recovery Action Planning on depression, anxiety, and recovery (Psychiatric Services)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22508435/",
+      "checked": "2026-12-16"
+    }
+  ]
+}

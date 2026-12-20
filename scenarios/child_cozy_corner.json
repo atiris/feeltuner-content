@@ -1,0 +1,28 @@
+{
+  "id": "child_cozy_corner",
+  "goal": "redirect",
+  "for": "child",
+  "intent": {},
+  "triggers": {
+    "concepts": [
+      "sadness",
+      "boredom",
+      "loneliness"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Advice for parents on children and young people mental health",
+      "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/",
+      "checked": "2026-12-17"
+    }
+  ]
+}

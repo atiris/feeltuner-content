@@ -1,0 +1,27 @@
+{
+  "id": "child_name_feeling",
+  "goal": "understand",
+  "for": "child",
+  "intent": {},
+  "triggers": {},
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Advice for parents on children and young people mental health",
+      "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/",
+      "checked": "2026-12-17"
+    },
+    {
+      "title": "Lieberman et al. 2007, Putting feelings into words: affect labeling disrupts amygdala activity (Psychological Science)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17576282/",
+      "checked": "2026-12-17"
+    }
+  ]
+}

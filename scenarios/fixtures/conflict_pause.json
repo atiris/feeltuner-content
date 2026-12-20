@@ -1,0 +1,24 @@
+{
+  "must": [
+    {
+      "name": "angry in a quarrel",
+      "feelings": {
+        "anger": 4
+      },
+      "areas": [
+        "partner"
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "mild anger",
+      "feelings": {
+        "anger": 2
+      },
+      "areas": [
+        "partner"
+      ]
+    }
+  ]
+}

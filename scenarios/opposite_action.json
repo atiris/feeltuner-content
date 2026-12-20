@@ -1,0 +1,50 @@
+{
+  "id": "opposite_action",
+  "goal": "redirect",
+  "for": "self",
+  "intent": {},
+  "triggers": {
+    "concepts": [
+      "embarrassment",
+      "self_conscious",
+      "resentment",
+      "irritation",
+      "hesitant"
+    ],
+    "intensity": [
+      1,
+      4
+    ]
+  },
+  "avoid_when": {
+    "concepts": [
+      "panic",
+      "fear",
+      "threatened",
+      "trapped",
+      "betrayed"
+    ]
+  },
+  "steps": [
+    "name",
+    "urge",
+    "fits",
+    "opposite"
+  ],
+  "variants": [
+    "gentle",
+    "practical"
+  ],
+  "sources": [
+    {
+      "title": "University of Pittsburgh SOVA: Opposite action (DBT emotion regulation skill)",
+      "url": "https://sova.pitt.edu/opposite-action/",
+      "checked": "2026-12-16"
+    },
+    {
+      "title": "Webb, Miles, Sheeran 2012, Dealing with feeling: a meta-analysis of emotion regulation strategies (Psychological Bulletin)",
+      "url": "https://www.socmot.uni-konstanz.de/node/89",
+      "checked": "2026-12-16"
+    }
+  ]
+}

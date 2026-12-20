@@ -1,0 +1,27 @@
+{
+  "id": "stay_near",
+  "goal": "body",
+  "for": "close",
+  "intent": {},
+  "triggers": {
+    "intensity": [
+      4,
+      5
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Holt-Lunstad, Smith, Layton 2010, Social relationships and mortality risk: a meta-analytic review (PLoS Medicine)",
+      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1000316",
+      "checked": "2026-12-16"
+    }
+  ]
+}

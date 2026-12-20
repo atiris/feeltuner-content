@@ -1,0 +1,38 @@
+{
+  "id": "child_tummy_hand",
+  "goal": "body",
+  "for": "child",
+  "intent": {},
+  "triggers": {
+    "body": [
+      {
+        "regions": [
+          "stomach",
+          "belly",
+          "chest",
+          "heart"
+        ],
+        "sensations": [
+          "butterflies",
+          "tight",
+          "ache"
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Anxiety in children",
+      "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-in-children/",
+      "checked": "2026-12-17"
+    }
+  ]
+}

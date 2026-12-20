@@ -1,0 +1,30 @@
+{
+  "id": "gratitude_three",
+  "goal": "anchor",
+  "for": "self",
+  "intent": {
+    "lowDays": true
+  },
+  "triggers": {
+    "concepts": [
+      "gratitude",
+      "hope",
+      "acceptance"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Seligman, Steen, Park, Peterson 2005, Positive psychology progress: empirical validation of interventions",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16045394/",
+      "checked": "2026-12-16"
+    }
+  ]
+}

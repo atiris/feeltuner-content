@@ -1,0 +1,58 @@
+{
+  "id": "behavioural_activation",
+  "goal": "redirect",
+  "for": "self",
+  "intent": {
+    "lowDays": true
+  },
+  "triggers": {
+    "concepts": [
+      "apathy",
+      "emptiness",
+      "dejection",
+      "discouraged",
+      "tired_of_it",
+      "numb"
+    ],
+    "districts": [
+      "lowlands"
+    ],
+    "intensity": [
+      1,
+      4
+    ]
+  },
+  "avoid_when": {
+    "concepts": [
+      "hopelessness"
+    ]
+  },
+  "steps": [
+    "pick",
+    "plan",
+    "do",
+    "notice"
+  ],
+  "variants": [
+    "gentle",
+    "short",
+    "practical"
+  ],
+  "sources": [
+    {
+      "title": "Ekers et al. 2014, Behavioural activation for depression: an update of meta-analysis (PLoS One)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24936656/",
+      "checked": "2026-12-16"
+    },
+    {
+      "title": "Stein et al. 2021, Looking beyond depression: a meta-analysis of behavioral activation (Psychological Medicine)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32138802/",
+      "checked": "2026-12-16"
+    },
+    {
+      "title": "Cuijpers, van Straten, Warmerdam 2007, Behavioral activation treatments of depression: a meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17184887/",
+      "checked": "2026-12-16"
+    }
+  ]
+}

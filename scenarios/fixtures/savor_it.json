@@ -1,0 +1,18 @@
+{
+  "must": [
+    {
+      "name": "joy",
+      "feelings": {
+        "joy": 3
+      }
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "sadness",
+      "feelings": {
+        "sadness": 3
+      }
+    }
+  ]
+}

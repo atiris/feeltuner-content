@@ -1,0 +1,48 @@
+{
+  "id": "focus_timer",
+  "goal": "redirect",
+  "for": "self",
+  "intent": {
+    "openThoughts": true
+  },
+  "triggers": {
+    "concepts": [
+      "impatience",
+      "under_pressure"
+    ],
+    "areas": [
+      "work"
+    ],
+    "intensity": [
+      1,
+      3
+    ]
+  },
+  "avoid_when": {
+    "concepts": [
+      "panic"
+    ]
+  },
+  "steps": [
+    "one",
+    "timer",
+    "work",
+    "break"
+  ],
+  "variants": [
+    "practical",
+    "short"
+  ],
+  "sources": [
+    {
+      "title": "Biwer et al. 2023, Understanding effort regulation: comparing 'Pomodoro' breaks and self-regulated breaks",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36859717/",
+      "checked": "2026-12-16"
+    },
+    {
+      "title": "Smits, Wenzel, de Bruin 2025, Self-regulated, Pomodoro and Flowtime break-taking among students",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12292963/",
+      "checked": "2026-12-16"
+    }
+  ]
+}

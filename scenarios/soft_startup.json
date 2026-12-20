@@ -1,0 +1,38 @@
+{
+  "id": "soft_startup",
+  "goal": "express",
+  "for": "self",
+  "intent": {
+    "relNeedMissed": true
+  },
+  "triggers": {
+    "concepts": [
+      "resentment"
+    ],
+    "areas": [
+      "partner"
+    ]
+  },
+  "avoid_when": {
+    "concepts": [
+      "panic",
+      "fear"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "article": "when-talk-gets-tense",
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Gottman, Coan, Carrere, Swanson 1998, Predicting marital happiness and stability from newlywed interactions (J. Marriage and Family)",
+      "url": "https://doi.org/10.2307/353438",
+      "checked": "2026-12-17"
+    }
+  ]
+}

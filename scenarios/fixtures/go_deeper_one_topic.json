@@ -1,0 +1,21 @@
+{
+  "must": [
+    {
+      "name": "lonely, a talk with a friend",
+      "feelings": {
+        "distant": 3
+      },
+      "areas": [
+        "friends"
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "quiet joy",
+      "feelings": {
+        "joy": 3
+      }
+    }
+  ]
+}

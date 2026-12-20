@@ -1,0 +1,158 @@
+# FeelTuner content
+
+The advice, support scenarios, articles, conversation questions, help pages and the
+emotion model of [FeelTuner](https://github.com/atiris/feeltuner), an app that helps
+people notice and name how they feel. Everything here is plain files; no code is needed
+to change it. Every text exists in English and Slovak. Fictional data only.
+
+Comment on a text in an issue; change it in a pull request. The app pins one version of
+this repository, so a merged change reaches it with the next app release.
+
+Texts are licensed [CC BY 4.0](LICENSE).
+
+## Files
+
+- `model.json` - the language-neutral emotion model (concepts, body and need states,
+  question graph, blends, districts, what-now step goals). Its types and validator
+  live in the app (`src/domain/model.ts`).
+- `locales/<lang>.json` - every content text, flat keys: the model texts under the keys
+  the app builds from the model ids (`concept.<id>.label`, `advice.concept.<id>.step.<goal>`, ...),
+  and every `advice.*`, `scenario.*` and `help.*` key. `concept.<id>.aliases` is a
+  comma-separated list used for search and quick log. The interface texts stay in the app.
+- `scenarios/<id>.json` - one support scenario per file; `scenarios/fixtures/<id>.json`
+  its test histories.
+- `articles/<code>/<lang>.md` - one article per language.
+- `questions/<category>/<lang>.md` - one conversation question category per language.
+
+## How to add a support scenario
+
+A scenario is one JSON file, `scenarios/<id>.json`, with a lowercase `id` equal to the file name. The type is `Scenario` in the app's `src/domain/model.ts`. Minimal example:
+
+```json
+{
+  "id": "tea_break",
+  "goal": "redirect",
+  "for": "self",
+  "intent": {},
+  "triggers": { "concepts": ["frustration"], "areas": ["work"], "intensity": [2, 5] },
+  "steps": ["1", "2"],
+  "variants": ["short"],
+  "sources": [{ "title": "Where the idea comes from", "url": "https://example.org/paper", "checked": "2026-12-17" }]
+}
+```
+
+Its fixtures, `scenarios/fixtures/tea_break.json`:
+
+```json
+{
+  "must": [{ "name": "frustrated", "feelings": { "frustration": 3 }, "areas": ["work"] }],
+  "mustNot": [{ "name": "joyful", "feelings": { "joy": 3 } }]
+}
+```
+
+- `goal`: `body`, `understand`, `express`, `redirect`, `anchor` or `reconnect`. `for`: `self`, `close` or `child`.
+- `triggers` (concept, family, body state, district, area, intensity ...) say when it fits the moment; `intent` names patterns over the week (tension, missed needs, long stay in a district ...); `avoid_when` rules it out.
+- `variants`: `short`, `gentle`, `practical`; the first is the rules' pick. `pacer: true` draws the breathing pacer.
+- `article`: the code of an article (see below) that the card links to.
+- Fixtures: fictional histories that must and must not put the scenario in the rule engine's top 3. Add enough detail (an area, an intensity) that it beats the existing scenarios.
+- Texts go to `locales/en.json` and `sk.json`, one title and one text per step and variant:
+
+```json
+"scenario.tea_break.short.title": "A tea break",
+"scenario.tea_break.short.step.1": "Step away from the screen.",
+"scenario.tea_break.short.step.2": "Hold something warm for five minutes."
+```
+
+The app's `npm test` checks the schema, the texts and the fixtures; its `npm run eval:scenarios` runs the optional model evaluation.
+
+## How to add an article
+
+An article is a short markdown page, `articles/<code>/<lang>.md` - one file per language, same `code` (lowercase words joined by `-`) as the folder:
+
+```markdown
+---
+code: tea-break
+title: The tea break
+summary: A short pause with a warm drink can take the edge off a frustrating hour.
+tags: [calm]
+activation:
+  concepts: [frustration]
+  scenarios: [tea_break]
+  keywords: [tea, break]
+---
+# The tea break
+
+Step away for five minutes. Hold something warm and notice it.
+
+See also [[article:when-talk-gets-tense|when a talk gets tense]].
+```
+
+- The body uses the help subset: a `# ` title first, `##`/`###` headings, paragraphs, `- ` and `1. ` lists, `**bold**`, `*italic*`, links to `#/...` or `https://...`. No HTML, code or tables.
+- `activation` says when Misty may offer the article, each list matching one thing: `concepts` (feelings of the record), `families`, `districts`, `areas` (life areas), `kinds` (record types), `scenarios` (a suggested scenario) and `keywords` (words in the note, any language, lowercase). Concepts and areas weigh most; an article is offered when the matches reach a threshold, at most once in two weeks and never after two dismissals.
+- `tags` and `activation` must be equal in every language; only title, summary and body are translated.
+- `[[article:<code>]]` or `[[article:<code>|text]]` links to another article; a scenario links to one with its `article` field.
+
+The app's `npm test` checks the files, ids and links.
+
+## How to add conversation questions
+
+A category is `questions/<category>/<lang>.md`: a front matter and one question per line.
+
+```markdown
+---
+category: tea-time
+title: Tea time
+audience: all
+partner: false
+intimate: false
+default: true
+---
+What is your favourite warm drink?
+Where would you drink it, if you could choose anywhere?
+... (at least 15 in all)
+```
+
+- `audience`: `all`, `adult` or `kid`. `partner: true` keeps it to the partner mode (not listed in Fine-tuning); `intimate: true` shows it only with "record sex" on; `default` is the Fine-tuning switch until the person chooses.
+- A category needs at least 15 distinct questions per language (the example shows two). Flags must be equal in every language. The app's `npm test` checks them; the spice and trust level of each partner question are set in the app (`src/content/questions/levels.ts`).
+
+## Slovak wording (2026-12-15)
+
+`locales/sk.json` is written natively. It speaks to adults and kids with "ty", in the generic
+masculine where Slovak grammar needs a gender ("vyskúšal si"); advice for someone close
+refers to them as "on" ("pomôž mu"). Labels that would need a gendered adjective or
+participle ("milovaný/á") are short gender-free phrases instead. Where no 1:1 word
+exists, the label is the nearest native word and the gloss carries the nuance:
+
+| Concept | EN | SK | Note |
+|---|---|---|---|
+| `worry` | Worry | Obavy | plural is the natural form; "starosti" is an alias |
+| `resentment` | Resentment | Zatrpknutosť | "krivda" is the wrong done, "zášť" too hostile; both are aliases |
+| `grief` | Grief | Žiaľ | "smútok" also covers mourning; žiaľ marks the deep, long one |
+| `embarrassment` | Embarrassment | Rozpaky | "trápnosť" describes the situation, not the feeling |
+| `inadequacy` | Not good enough | Nestačím | "nie som dosť dobrý" is gendered; "menejcennosť" is too heavy |
+| `anticipation` | Anticipation | Tešenie sa | "očakávanie" is neutral and can be anxious |
+| `awe` | Awe | Úžas | úžas also means amazement; the gloss adds the feeling of being small |
+| `acceptance` | Acceptance | Zmierenie | "prijatie" would clash with `felt_accepted` |
+| `nostalgia` | Nostalgia | Clivota | native word for the sweet ache; "nostalgia" is an alias |
+| `ambivalence` | Ambivalence | Rozpoltenosť | native word, no loan |
+| `felt_loved` | Loved | Ľúbia ma | gender-free; "ľúbiť" is warmer than "milovať" |
+| `felt_accepted` | Accepted | Patrím sem | belonging, gender-free |
+| `felt_heard` | Heard | Vypočuli ma | gender-free |
+| `felt_safe` | Safe | V bezpečí | gender-free |
+| `felt_rejected` | Rejected | Odmietli ma | gender-free |
+| `felt_overlooked` | Overlooked | Prehliadli ma | gender-free |
+| `felt_misunderstood` | Misunderstood | Nerozumejú mi | gender-free |
+| `betrayed` | Betrayed | Zradili ma | gender-free |
+| body states | Tired, Hungry, Overloaded, Restless | Únava, Hlad, Zahltenie, Nepokoj v tele | nouns instead of gendered adjectives |
+| `need_heard` | Need to be heard | Potrebujem sa vyrozprávať | the natural phrase for wanting a listener |
+| blend `sublime` | Sublime | Posvätná hrôza | the Slovak idiom for wonder mixed with fear |
+| blend `spur` | Spur | Hnací motor | "ostroha" is not used figuratively |
+
+## Help
+
+`help.<topic>` holds one markdown page per topic (`how`, `system`, `mixed`, `city`,
+`what_now`, `questions`, `kids`, `sharing`, `data`, `language`). Allowed subset, checked
+by the app's tests: a `# ` title on the first line, `##`/`###` headings, paragraphs,
+`- ` and `1. ` lists, `**bold**`, `*italic*` and links to `#/...` or `https://...`. No HTML, code, tables or quotes.
+The five universal questions (`help.questions`) follow the question graph's root order:
+pleasant, energy, direction (toward, against, away, missing), control, focus and time.

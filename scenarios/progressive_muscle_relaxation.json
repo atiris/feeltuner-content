@@ -1,0 +1,46 @@
+{
+  "id": "progressive_muscle_relaxation",
+  "goal": "body",
+  "for": "self",
+  "intent": {
+    "calmLow": true,
+    "sources": [
+      {
+        "tag": "sleep",
+        "sign": "-"
+      }
+    ]
+  },
+  "triggers": {
+    "concepts": [
+      "under_pressure",
+      "stress"
+    ],
+    "bodyStates": [
+      "restless",
+      "overloaded"
+    ],
+    "intensity": [
+      1,
+      4
+    ]
+  },
+  "steps": [
+    "sit",
+    "tense",
+    "release",
+    "move",
+    "notice"
+  ],
+  "variants": [
+    "gentle",
+    "short"
+  ],
+  "sources": [
+    {
+      "title": "NHS inform: Progressive muscle relaxation",
+      "url": "https://www.nhsinform.scot/healthy-living/mental-wellbeing/breathing-and-relaxation-exercises/progressive-muscle-relaxation",
+      "checked": "2026-12-16"
+    }
+  ]
+}

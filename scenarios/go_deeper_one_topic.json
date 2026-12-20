@@ -1,0 +1,33 @@
+{
+  "id": "go_deeper_one_topic",
+  "goal": "reconnect",
+  "for": "self",
+  "intent": {},
+  "triggers": {
+    "concepts": [
+      "distant",
+      "longing",
+      "felt_overlooked"
+    ],
+    "areas": [
+      "friends"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "article": "keep-the-talk-going",
+  "variants": [
+    "gentle",
+    "short"
+  ],
+  "sources": [
+    {
+      "title": "Kardas, Kumar, Epley 2022, Overly shallow? Miscalibrated expectations create a barrier to deeper conversation (JPSP)",
+      "url": "https://doi.org/10.1037/pspa0000281",
+      "checked": "2026-12-17"
+    }
+  ]
+}

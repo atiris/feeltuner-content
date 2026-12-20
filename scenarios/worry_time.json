@@ -1,0 +1,39 @@
+{
+  "id": "worry_time",
+  "goal": "understand",
+  "for": "self",
+  "intent": {
+    "calmLow": true,
+    "openThoughts": true
+  },
+  "triggers": {
+    "concepts": [
+      "worry",
+      "anxiety"
+    ],
+    "intensity": [
+      1,
+      3
+    ]
+  },
+  "avoid_when": {
+    "concepts": [
+      "panic"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Scullin et al. 2018, The effects of bedtime writing on difficulty falling asleep (J Exp Psychol Gen)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5758411/",
+      "checked": "2026-12-16"
+    }
+  ]
+}

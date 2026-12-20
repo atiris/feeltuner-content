@@ -1,0 +1,45 @@
+{
+  "id": "self_compassion_break",
+  "goal": "understand",
+  "for": "self",
+  "intent": {},
+  "triggers": {
+    "concepts": [
+      "self_blame",
+      "like_a_failure",
+      "inferior",
+      "remorse",
+      "worthlessness"
+    ],
+    "districts": [
+      "mirror"
+    ]
+  },
+  "steps": [
+    "notice",
+    "common",
+    "hand",
+    "kind"
+  ],
+  "variants": [
+    "gentle",
+    "short"
+  ],
+  "sources": [
+    {
+      "title": "Neff: Exercise 2, Self-compassion break (self-compassion.org)",
+      "url": "https://self-compassion.org/exercises/exercise-2-self-compassion-break/",
+      "checked": "2026-12-16"
+    },
+    {
+      "title": "Greater Good in Action (UC Berkeley): Self-compassion break",
+      "url": "https://ggia.berkeley.edu/practice/self_compassion_break",
+      "checked": "2026-12-16"
+    },
+    {
+      "title": "Ferrari et al. 2019, Self-compassion interventions and psychosocial outcomes: a meta-analysis of RCTs (Mindfulness)",
+      "url": "https://link.springer.com/10.1007/s12671-019-01134-6",
+      "checked": "2026-12-16"
+    }
+  ]
+}

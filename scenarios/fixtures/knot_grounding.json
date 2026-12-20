@@ -1,0 +1,26 @@
+{
+  "must": [
+    {
+      "name": "worry, butterflies",
+      "feelings": {
+        "worry": 3
+      },
+      "body": [
+        {
+          "region": "stomach",
+          "sensations": [
+            "butterflies"
+          ]
+        }
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "worry, no body mark",
+      "feelings": {
+        "worry": 3
+      }
+    }
+  ]
+}

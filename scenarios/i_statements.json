@@ -1,0 +1,42 @@
+{
+  "id": "i_statements",
+  "goal": "express",
+  "for": "self",
+  "intent": {},
+  "triggers": {
+    "concepts": [
+      "resentment"
+    ],
+    "areas": [
+      "partner",
+      "family"
+    ]
+  },
+  "avoid_when": {
+    "concepts": [
+      "panic",
+      "fear"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "article": "when-talk-gets-tense",
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Simmons, Gordon, Chambless 2005, Pronouns in marital interaction (Psychological Science)",
+      "url": "https://petercgordon.web.unc.edu/wp-content/uploads/sites/17516/2018/08/SimmonsGordonChamblessPsychSci2005.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "title": "Center for Nonviolent Communication, What is NVC",
+      "url": "https://www.cnvc.org/learn/what-is-nvc",
+      "checked": "2026-12-17"
+    }
+  ]
+}

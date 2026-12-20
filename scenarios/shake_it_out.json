@@ -1,0 +1,44 @@
+{
+  "id": "shake_it_out",
+  "goal": "body",
+  "for": "self",
+  "intent": {
+    "sources": [
+      {
+        "tag": "movement",
+        "sign": "+"
+      }
+    ]
+  },
+  "triggers": {
+    "concepts": [
+      "anger",
+      "irritation",
+      "frustration"
+    ],
+    "intensity": [
+      3,
+      5
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Exercise for depression",
+      "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/exercise-for-depression/",
+      "checked": "2026-12-17"
+    },
+    {
+      "title": "NHS: Anger",
+      "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anger/",
+      "checked": "2026-12-17"
+    }
+  ]
+}

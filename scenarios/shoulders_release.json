@@ -1,0 +1,39 @@
+{
+  "id": "shoulders_release",
+  "goal": "body",
+  "for": "self",
+  "intent": {
+    "calmLow": true
+  },
+  "triggers": {
+    "body": [
+      {
+        "regions": [
+          "shoulders",
+          "back",
+          "head"
+        ],
+        "sensations": [
+          "heavy",
+          "tight",
+          "ache"
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "NHS inform: Progressive muscle relaxation",
+      "url": "https://www.nhsinform.scot/healthy-living/mental-wellbeing/breathing-and-relaxation-exercises/progressive-muscle-relaxation",
+      "checked": "2026-12-16"
+    }
+  ]
+}

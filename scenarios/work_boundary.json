@@ -1,0 +1,42 @@
+{
+  "id": "work_boundary",
+  "goal": "express",
+  "for": "self",
+  "intent": {
+    "tension": [
+      "work"
+    ]
+  },
+  "triggers": {
+    "areas": [
+      "work"
+    ],
+    "areasOften": {
+      "areas": [
+        "work"
+      ],
+      "min": 4
+    }
+  },
+  "avoid_when": {
+    "concepts": [
+      "panic",
+      "fear"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Get help with stress",
+      "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/stress/",
+      "checked": "2026-12-17"
+    }
+  ]
+}

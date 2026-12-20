@@ -1,0 +1,35 @@
+{
+  "id": "savor_it",
+  "goal": "anchor",
+  "for": "self",
+  "intent": {
+    "lowDays": true
+  },
+  "triggers": {
+    "concepts": [
+      "joy",
+      "contentment",
+      "relief",
+      "pride"
+    ],
+    "districts": [
+      "bright",
+      "harbor"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Cullen, Murphy, Di Blasi, Bryant 2024, Savouring interventions in adult clinical populations: a systematic review",
+      "url": "https://research.ucc.ie/en/publications/the-effectiveness-of-savouring-interventions-in-adult-clinical-po/",
+      "checked": "2026-12-16"
+    }
+  ]
+}

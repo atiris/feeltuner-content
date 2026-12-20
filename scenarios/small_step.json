@@ -1,0 +1,43 @@
+{
+  "id": "small_step",
+  "goal": "redirect",
+  "for": "self",
+  "intent": {
+    "lowDays": true
+  },
+  "triggers": {
+    "concepts": [
+      "boredom",
+      "emptiness",
+      "helplessness",
+      "sadness"
+    ],
+    "districts": [
+      "lowlands"
+    ],
+    "intensity": [
+      1,
+      3
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Ekers et al. 2014, Behavioural activation for depression: an update of meta-analysis (PLoS One)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24936656/",
+      "checked": "2026-12-16"
+    },
+    {
+      "title": "Cuijpers, van Straten, Warmerdam 2007, Behavioral activation treatments of depression: a meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17184887/",
+      "checked": "2026-12-16"
+    }
+  ]
+}

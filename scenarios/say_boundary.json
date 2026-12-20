@@ -1,0 +1,38 @@
+{
+  "id": "say_boundary",
+  "goal": "express",
+  "for": "self",
+  "intent": {},
+  "triggers": {
+    "concepts": [
+      "resentment",
+      "irritation",
+      "disapproval",
+      "contempt"
+    ]
+  },
+  "avoid_when": {
+    "concepts": [
+      "panic",
+      "fear"
+    ],
+    "families": [
+      "threat"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Get help with stress",
+      "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/stress/",
+      "checked": "2026-12-17"
+    }
+  ]
+}

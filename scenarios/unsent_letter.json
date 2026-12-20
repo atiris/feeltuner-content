@@ -1,0 +1,33 @@
+{
+  "id": "unsent_letter",
+  "goal": "express",
+  "for": "self",
+  "intent": {},
+  "triggers": {
+    "concepts": [
+      "anger",
+      "resentment",
+      "grief"
+    ]
+  },
+  "avoid_when": {
+    "concepts": [
+      "panic"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Frattaroli 2006, Experimental disclosure and its moderators: a meta-analysis (Psychological Bulletin)",
+      "url": "https://doi.org/10.1037/0033-2909.132.6.823",
+      "checked": "2026-12-16"
+    }
+  ]
+}

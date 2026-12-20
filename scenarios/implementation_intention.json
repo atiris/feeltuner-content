@@ -1,0 +1,37 @@
+{
+  "id": "implementation_intention",
+  "goal": "redirect",
+  "for": "self",
+  "intent": {
+    "valueLow": true
+  },
+  "triggers": {
+    "concepts": [
+      "hesitant",
+      "determined",
+      "discouraged"
+    ]
+  },
+  "steps": [
+    "goal",
+    "when",
+    "then",
+    "snag"
+  ],
+  "variants": [
+    "practical",
+    "short"
+  ],
+  "sources": [
+    {
+      "title": "Gollwitzer and Sheeran 2006, Implementation intentions and goal achievement: a meta-analysis",
+      "url": "https://www.socmot.uni-konstanz.de/publications/implementation-intentions-and-goal-achievement-meta-analysis-effects-and-processes",
+      "checked": "2026-12-16"
+    },
+    {
+      "title": "US National Cancer Institute: Implementation intentions (behavioral research constructs)",
+      "url": "https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions",
+      "checked": "2026-12-16"
+    }
+  ]
+}

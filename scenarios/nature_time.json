@@ -1,0 +1,52 @@
+{
+  "id": "nature_time",
+  "goal": "redirect",
+  "for": "self",
+  "intent": {
+    "env": [
+      "nature"
+    ],
+    "sources": [
+      {
+        "tag": "nature",
+        "sign": "+"
+      }
+    ]
+  },
+  "triggers": {
+    "concepts": [
+      "melancholy",
+      "tired_of_it",
+      "boredom"
+    ],
+    "areas": [
+      "nature"
+    ],
+    "intensity": [
+      1,
+      4
+    ]
+  },
+  "avoid_when": {
+    "concepts": [
+      "panic"
+    ]
+  },
+  "steps": [
+    "where",
+    "go",
+    "notice",
+    "week"
+  ],
+  "variants": [
+    "gentle",
+    "practical"
+  ],
+  "sources": [
+    {
+      "title": "White et al. 2019, Spending at least 120 minutes a week in nature is associated with good health and wellbeing (Scientific Reports)",
+      "url": "https://ore.exeter.ac.uk/repository/handle/10871/37706",
+      "checked": "2026-12-16"
+    }
+  ]
+}

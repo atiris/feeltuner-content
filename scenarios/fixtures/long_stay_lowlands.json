@@ -1,0 +1,29 @@
+{
+  "must": [
+    {
+      "name": "two weeks in the lowlands",
+      "district": "lowlands",
+      "dwellDays": 14
+    },
+    {
+      "name": "a month in the lowlands, sad",
+      "feelings": {
+        "sadness": 3
+      },
+      "district": "lowlands",
+      "dwellDays": 30
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "a week in the lowlands",
+      "district": "lowlands",
+      "dwellDays": 7
+    },
+    {
+      "name": "two weeks in the harbor",
+      "district": "harbor",
+      "dwellDays": 20
+    }
+  ]
+}

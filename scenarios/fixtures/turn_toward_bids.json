@@ -1,0 +1,24 @@
+{
+  "must": [
+    {
+      "name": "partner, felt overlooked",
+      "feelings": {
+        "felt_overlooked": 3
+      },
+      "areas": [
+        "partner"
+      ],
+      "partnerNeeds": [
+        "heard"
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "quiet joy",
+      "feelings": {
+        "joy": 3
+      }
+    }
+  ]
+}

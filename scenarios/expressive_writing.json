@@ -1,0 +1,41 @@
+{
+  "id": "expressive_writing",
+  "goal": "express",
+  "for": "self",
+  "intent": {},
+  "triggers": {
+    "concepts": [
+      "hurt",
+      "betrayed",
+      "regret",
+      "vulnerability",
+      "grief"
+    ],
+    "intensity": [
+      1,
+      4
+    ]
+  },
+  "avoid_when": {
+    "concepts": [
+      "panic"
+    ]
+  },
+  "steps": [
+    "open",
+    "write",
+    "stop",
+    "close"
+  ],
+  "variants": [
+    "gentle",
+    "short"
+  ],
+  "sources": [
+    {
+      "title": "Frattaroli 2006, Experimental disclosure and its moderators: a meta-analysis (Psychological Bulletin)",
+      "url": "https://doi.org/10.1037/0033-2909.132.6.823",
+      "checked": "2026-12-16"
+    }
+  ]
+}

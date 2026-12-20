@@ -1,0 +1,40 @@
+{
+  "must": [
+    {
+      "name": "melancholy without nature",
+      "feelings": {
+        "melancholy": 3
+      },
+      "env": [
+        "screens"
+      ]
+    },
+    {
+      "name": "tired of it where nature helped before",
+      "feelings": {
+        "tired_of_it": 2
+      },
+      "district": "lowlands",
+      "plus": [
+        {
+          "tag": "nature",
+          "district": "harbor"
+        }
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "furious",
+      "feelings": {
+        "furious": 3
+      }
+    },
+    {
+      "name": "melancholy at its strongest",
+      "feelings": {
+        "melancholy": 5
+      }
+    }
+  ]
+}

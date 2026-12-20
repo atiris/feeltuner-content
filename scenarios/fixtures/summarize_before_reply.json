@@ -1,0 +1,25 @@
+{
+  "must": [
+    {
+      "name": "misunderstood in the family",
+      "feelings": {
+        "felt_misunderstood": 3
+      },
+      "areas": [
+        "family"
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "misunderstood but panic",
+      "feelings": {
+        "felt_misunderstood": 3,
+        "panic": 4
+      },
+      "areas": [
+        "family"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "grounding_five_senses",
+  "goal": "body",
+  "for": "self",
+  "intent": {
+    "calmLow": true,
+    "openThoughts": true
+  },
+  "triggers": {
+    "concepts": [
+      "panic",
+      "hopelessness",
+      "anxiety",
+      "fear",
+      "worry"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Breathing exercises for stress",
+      "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/",
+      "checked": "2026-12-17"
+    },
+    {
+      "title": "NHS: Get help with stress",
+      "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/stress/",
+      "checked": "2026-12-17"
+    }
+  ]
+}

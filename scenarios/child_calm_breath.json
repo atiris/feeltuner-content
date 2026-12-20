@@ -1,0 +1,35 @@
+{
+  "id": "child_calm_breath",
+  "goal": "body",
+  "for": "child",
+  "intent": {},
+  "triggers": {
+    "concepts": [
+      "fear",
+      "anxiety",
+      "anger",
+      "worry"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "pacer": true,
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Anxiety in children",
+      "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-in-children/",
+      "checked": "2026-12-17"
+    },
+    {
+      "title": "NHS: Breathing exercises for stress",
+      "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/",
+      "checked": "2026-12-17"
+    }
+  ]
+}

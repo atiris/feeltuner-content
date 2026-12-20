@@ -1,0 +1,41 @@
+{
+  "id": "emotion_coach_child",
+  "goal": "reconnect",
+  "for": "self",
+  "intent": {},
+  "triggers": {
+    "concepts": [
+      "frustration",
+      "sadness",
+      "helplessness",
+      "worry"
+    ],
+    "areas": [
+      "kids"
+    ],
+    "intensity": [
+      1,
+      4
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Gottman, Katz, Hooven 1996, Parental meta-emotion philosophy and the emotional life of families (J. Family Psychology)",
+      "url": "https://doi.org/10.1037/0893-3200.10.3.243",
+      "checked": "2026-12-17"
+    },
+    {
+      "title": "CDC, Communicating with your child",
+      "url": "https://www.cdc.gov/parenting-toddlers/communication/index.html",
+      "checked": "2026-12-17"
+    }
+  ]
+}

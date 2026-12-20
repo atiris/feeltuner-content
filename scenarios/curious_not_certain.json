@@ -1,0 +1,31 @@
+{
+  "id": "curious_not_certain",
+  "goal": "express",
+  "for": "self",
+  "intent": {
+    "tension": [
+      "work"
+    ]
+  },
+  "triggers": {
+    "concepts": [
+      "felt_misunderstood",
+      "disrespected"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Stone, Patton, Heen, Difficult Conversations",
+      "url": "https://www.penguinrandomhouse.com/books/331191/difficult-conversations-by-douglas-stone-bruce-patton-and-sheila-heen-foreword-by-roger-fisher/",
+      "checked": "2026-12-17"
+    }
+  ]
+}

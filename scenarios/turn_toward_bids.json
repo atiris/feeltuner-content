@@ -1,0 +1,38 @@
+{
+  "id": "turn_toward_bids",
+  "goal": "reconnect",
+  "for": "self",
+  "intent": {
+    "relNeedMissed": true
+  },
+  "triggers": {
+    "concepts": [
+      "distant",
+      "felt_overlooked"
+    ],
+    "areas": [
+      "partner"
+    ]
+  },
+  "avoid_when": {
+    "concepts": [
+      "panic",
+      "fear"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "The Gottman Institute, Turn toward instead of away",
+      "url": "https://www.gottman.com/blog/turn-toward-instead-of-away/",
+      "checked": "2026-12-17"
+    }
+  ]
+}

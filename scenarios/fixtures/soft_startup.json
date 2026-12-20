@@ -1,0 +1,31 @@
+{
+  "must": [
+    {
+      "name": "partner, irritated, a missed need",
+      "feelings": {
+        "resentment": 3
+      },
+      "areas": [
+        "partner"
+      ],
+      "partnerNeeds": [
+        "time_together"
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "irritated, panic",
+      "feelings": {
+        "resentment": 3,
+        "panic": 4
+      },
+      "areas": [
+        "partner"
+      ],
+      "partnerNeeds": [
+        "time_together"
+      ]
+    }
+  ]
+}

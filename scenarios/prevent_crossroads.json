@@ -1,0 +1,32 @@
+{
+  "id": "prevent_crossroads",
+  "goal": "understand",
+  "for": "self",
+  "intent": {
+    "driftToward": [
+      "crossroads"
+    ]
+  },
+  "triggers": {},
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "practical",
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Cook et al. 2012, A randomized controlled trial of effects of Wellness Recovery Action Planning on depression, anxiety, and recovery (Psychiatric Services)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22508435/",
+      "checked": "2026-12-16"
+    },
+    {
+      "title": "Powers et al. 2009, Acceptance and commitment therapy: a meta-analytic review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19142046/",
+      "checked": "2026-12-16"
+    }
+  ]
+}

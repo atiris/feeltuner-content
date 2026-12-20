@@ -1,0 +1,32 @@
+{
+  "must": [
+    {
+      "name": "blaming myself",
+      "feelings": {
+        "self_blame": 3
+      }
+    },
+    {
+      "name": "a failure in the mirror",
+      "feelings": {
+        "like_a_failure": 2
+      },
+      "district": "mirror"
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "joy",
+      "feelings": {
+        "joy": 3
+      }
+    },
+    {
+      "name": "a child blaming itself",
+      "feelings": {
+        "self_blame": 3
+      },
+      "audience": "child"
+    }
+  ]
+}

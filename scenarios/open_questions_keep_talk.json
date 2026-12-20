@@ -1,0 +1,32 @@
+{
+  "id": "open_questions_keep_talk",
+  "goal": "reconnect",
+  "for": "self",
+  "intent": {},
+  "triggers": {
+    "concepts": [
+      "self_conscious",
+      "embarrassment"
+    ],
+    "areas": [
+      "friends"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "article": "keep-the-talk-going",
+  "variants": [
+    "gentle",
+    "short"
+  ],
+  "sources": [
+    {
+      "title": "Huang, Yeomans, Brooks, Minson, Gino 2017, It doesn't hurt to ask: question-asking increases liking (JPSP)",
+      "url": "https://doi.org/10.1037/pspi0000097",
+      "checked": "2026-12-17"
+    }
+  ]
+}

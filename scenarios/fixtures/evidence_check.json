@@ -1,0 +1,19 @@
+{
+  "must": [
+    {
+      "name": "inadequacy",
+      "feelings": {
+        "inadequacy": 3
+      }
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "inadequacy with hopelessness",
+      "feelings": {
+        "inadequacy": 3,
+        "hopelessness": 3
+      }
+    }
+  ]
+}

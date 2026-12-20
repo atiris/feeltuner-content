@@ -1,0 +1,30 @@
+{
+  "id": "save_what_worked",
+  "goal": "anchor",
+  "for": "self",
+  "intent": {
+    "lowDays": true
+  },
+  "triggers": {
+    "concepts": [
+      "relief",
+      "confidence",
+      "pride"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Cook et al. 2012, A randomized controlled trial of effects of Wellness Recovery Action Planning on depression, anxiety, and recovery (Psychiatric Services)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22508435/",
+      "checked": "2026-12-16"
+    }
+  ]
+}

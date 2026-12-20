@@ -1,0 +1,32 @@
+{
+  "id": "rest_or_doctor",
+  "goal": "body",
+  "for": "self",
+  "intent": {},
+  "triggers": {
+    "areas": [
+      "health"
+    ],
+    "areasOften": {
+      "areas": [
+        "health"
+      ],
+      "min": 3
+    }
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Get help with low mood, sadness or depression",
+      "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/low-mood-sadness-depression/",
+      "checked": "2026-12-17"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "must": [
+    {
+      "name": "the week drifts toward the lowlands",
+      "district": "crossroads",
+      "driftToward": "lowlands"
+    },
+    {
+      "name": "drifting down from the mirror street",
+      "district": "mirror",
+      "driftToward": "lowlands"
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "drifting toward the storm",
+      "district": "crossroads",
+      "driftToward": "storm"
+    },
+    {
+      "name": "sad without a drift",
+      "feelings": {
+        "sadness": 3
+      }
+    }
+  ]
+}

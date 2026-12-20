@@ -1,0 +1,30 @@
+{
+  "must": [
+    {
+      "name": "hurt",
+      "feelings": {
+        "hurt": 3
+      }
+    },
+    {
+      "name": "betrayed",
+      "feelings": {
+        "betrayed": 3
+      }
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "fresh grief at its strongest",
+      "feelings": {
+        "grief": 5
+      }
+    },
+    {
+      "name": "calm",
+      "feelings": {
+        "calm": 3
+      }
+    }
+  ]
+}

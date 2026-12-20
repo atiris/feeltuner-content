@@ -1,0 +1,40 @@
+{
+  "id": "child_squeeze_release",
+  "goal": "body",
+  "for": "child",
+  "intent": {},
+  "triggers": {
+    "concepts": [
+      "anger",
+      "frustration",
+      "stress",
+      "nervous",
+      "worry"
+    ],
+    "bodyStates": [
+      "restless"
+    ]
+  },
+  "steps": [
+    "lemon",
+    "drop",
+    "turtle",
+    "notice"
+  ],
+  "variants": [
+    "gentle",
+    "short"
+  ],
+  "sources": [
+    {
+      "title": "Oxford Health NHS FT (CAMHS): Progressive muscle relaxation for young people",
+      "url": "https://oxfordhealth.nhs.uk/camhs/self-care/sleep/relaxation/progressive-muscle-relaxation/",
+      "checked": "2026-12-16"
+    },
+    {
+      "title": "NHS inform: Progressive muscle relaxation",
+      "url": "https://www.nhsinform.scot/healthy-living/mental-wellbeing/breathing-and-relaxation-exercises/progressive-muscle-relaxation",
+      "checked": "2026-12-16"
+    }
+  ]
+}

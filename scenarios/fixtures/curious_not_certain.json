@@ -1,0 +1,21 @@
+{
+  "must": [
+    {
+      "name": "work, disrespected, tension",
+      "feelings": {
+        "disrespected": 3
+      },
+      "tension": [
+        "work"
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "quiet joy",
+      "feelings": {
+        "joy": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "must": [
+    {
+      "name": "partner, missed closeness",
+      "feelings": {
+        "sadness": 3
+      },
+      "areas": [
+        "partner"
+      ],
+      "partnerNeeds": [
+        "closeness"
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "sadness, no area",
+      "feelings": {
+        "sadness": 3
+      }
+    }
+  ]
+}

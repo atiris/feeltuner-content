@@ -1,0 +1,36 @@
+{
+  "id": "hello_to_stranger",
+  "goal": "reconnect",
+  "for": "self",
+  "intent": {
+    "tension": [
+      "neighbours"
+    ]
+  },
+  "triggers": {
+    "concepts": [
+      "felt_excluded"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "article": "reaching-out-when-lonely",
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Epley, Schroeder 2014, Mistakenly seeking solitude (J. Experimental Psychology: General)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25019381/",
+      "checked": "2026-12-17"
+    },
+    {
+      "title": "Sandstrom, Dunn 2014, Social interactions and well-being: the surprising power of weak ties (PSPB)",
+      "url": "https://doi.org/10.1177/0146167214529799",
+      "checked": "2026-12-17"
+    }
+  ]
+}

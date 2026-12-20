@@ -1,0 +1,30 @@
+{
+  "must": [
+    {
+      "name": "isolated",
+      "feelings": {
+        "isolated": 3
+      }
+    },
+    {
+      "name": "left out",
+      "feelings": {
+        "felt_excluded": 3
+      }
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "joy",
+      "feelings": {
+        "joy": 3
+      }
+    },
+    {
+      "name": "amused",
+      "feelings": {
+        "amusement": 3
+      }
+    }
+  ]
+}

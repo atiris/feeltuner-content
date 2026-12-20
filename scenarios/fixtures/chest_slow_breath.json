@@ -1,0 +1,34 @@
+{
+  "must": [
+    {
+      "name": "anxiety, tight chest",
+      "feelings": {
+        "anxiety": 3
+      },
+      "body": [
+        {
+          "region": "chest",
+          "sensations": [
+            "tight"
+          ]
+        }
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "anxiety, warm chest",
+      "feelings": {
+        "anxiety": 3
+      },
+      "body": [
+        {
+          "region": "chest",
+          "sensations": [
+            "warm"
+          ]
+        }
+      ]
+    }
+  ]
+}

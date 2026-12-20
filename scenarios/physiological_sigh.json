@@ -1,0 +1,47 @@
+{
+  "id": "physiological_sigh",
+  "goal": "body",
+  "for": "self",
+  "intent": {
+    "calmLow": true
+  },
+  "triggers": {
+    "concepts": [
+      "stress",
+      "nervous",
+      "overwhelmed",
+      "under_pressure",
+      "anxiety"
+    ],
+    "bodyStates": [
+      "restless",
+      "overloaded"
+    ],
+    "intensity": [
+      2,
+      5
+    ]
+  },
+  "steps": [
+    "in",
+    "top",
+    "out",
+    "repeat"
+  ],
+  "variants": [
+    "short",
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Balban et al. 2023, Brief structured respiration practices enhance mood and reduce physiological arousal (Cell Reports Medicine)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36630953/",
+      "checked": "2026-12-16"
+    },
+    {
+      "title": "Stanford Medicine 2023: Cyclic sighing can help breathe away anxiety",
+      "url": "https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html",
+      "checked": "2026-12-16"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "must": [
+    {
+      "name": "hesitant",
+      "feelings": {
+        "hesitant": 3
+      }
+    },
+    {
+      "name": "determined",
+      "feelings": {
+        "determined": 3
+      }
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "grief",
+      "feelings": {
+        "grief": 3
+      }
+    },
+    {
+      "name": "contentment",
+      "feelings": {
+        "contentment": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "social_support",
+  "goal": "reconnect",
+  "for": "self",
+  "intent": {
+    "sources": [
+      {
+        "tag": "people_close",
+        "sign": "+"
+      }
+    ]
+  },
+  "triggers": {
+    "concepts": [
+      "isolated",
+      "distant",
+      "felt_excluded",
+      "homesick"
+    ]
+  },
+  "steps": [
+    "who",
+    "what",
+    "ask",
+    "thank"
+  ],
+  "variants": [
+    "gentle",
+    "practical"
+  ],
+  "sources": [
+    {
+      "title": "Holt-Lunstad, Smith, Layton 2010, Social relationships and mortality risk: a meta-analytic review (PLoS Medicine)",
+      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1000316",
+      "checked": "2026-12-16"
+    }
+  ]
+}

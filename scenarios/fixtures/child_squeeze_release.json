@@ -1,0 +1,31 @@
+{
+  "must": [
+    {
+      "name": "angry child",
+      "feelings": {
+        "anger": 3
+      }
+    },
+    {
+      "name": "restless child",
+      "bodyStates": [
+        "restless"
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "own anger",
+      "feelings": {
+        "anger": 3
+      },
+      "audience": "self"
+    },
+    {
+      "name": "happy child",
+      "feelings": {
+        "joy": 3
+      }
+    }
+  ]
+}

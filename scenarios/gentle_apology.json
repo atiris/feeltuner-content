@@ -1,0 +1,32 @@
+{
+  "id": "gentle_apology",
+  "goal": "express",
+  "for": "self",
+  "intent": {},
+  "triggers": {
+    "concepts": [
+      "guilt",
+      "embarrassment"
+    ]
+  },
+  "avoid_when": {
+    "concepts": [
+      "panic"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Holt-Lunstad, Smith, Layton 2010, Social relationships and mortality risk: a meta-analytic review (PLoS Medicine)",
+      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1000316",
+      "checked": "2026-12-16"
+    }
+  ]
+}

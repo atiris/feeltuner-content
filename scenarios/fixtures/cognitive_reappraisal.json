@@ -1,0 +1,31 @@
+{
+  "must": [
+    {
+      "name": "let down",
+      "feelings": {
+        "let_down": 2
+      }
+    },
+    {
+      "name": "misunderstood",
+      "feelings": {
+        "felt_misunderstood": 3
+      }
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "let down in fresh grief",
+      "feelings": {
+        "let_down": 2,
+        "grief": 3
+      }
+    },
+    {
+      "name": "disrespected at full strength",
+      "feelings": {
+        "disrespected": 5
+      }
+    }
+  ]
+}

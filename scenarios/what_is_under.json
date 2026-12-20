@@ -1,0 +1,38 @@
+{
+  "id": "what_is_under",
+  "goal": "understand",
+  "for": "self",
+  "intent": {},
+  "triggers": {
+    "concepts": [
+      "anger",
+      "irritation",
+      "resentment"
+    ]
+  },
+  "avoid_when": {
+    "concepts": [
+      "panic"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Lieberman et al. 2007, Putting feelings into words: affect labeling disrupts amygdala activity (Psychological Science)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17576282/",
+      "checked": "2026-12-17"
+    },
+    {
+      "title": "NHS: Anger",
+      "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anger/",
+      "checked": "2026-12-17"
+    }
+  ]
+}

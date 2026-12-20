@@ -1,0 +1,37 @@
+{
+  "id": "box_breathing",
+  "goal": "body",
+  "for": "self",
+  "intent": {
+    "calmLow": true,
+    "openThoughts": true
+  },
+  "triggers": {
+    "concepts": [
+      "panic",
+      "anxiety",
+      "stress",
+      "fear"
+    ],
+    "intensity": [
+      3,
+      5
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "pacer": true,
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Balban et al. 2023, Brief structured respiration practices enhance mood and reduce physiological arousal (Cell Reports Medicine)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36630953/",
+      "checked": "2026-12-16"
+    }
+  ]
+}

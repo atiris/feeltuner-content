@@ -1,0 +1,31 @@
+{
+  "must": [
+    {
+      "name": "regret on a loop",
+      "feelings": {
+        "regret": 2
+      }
+    },
+    {
+      "name": "insecure",
+      "feelings": {
+        "insecure": 3
+      }
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "insecure in panic",
+      "feelings": {
+        "insecure": 3,
+        "panic": 3
+      }
+    },
+    {
+      "name": "dread at full strength",
+      "feelings": {
+        "dread": 5
+      }
+    }
+  ]
+}

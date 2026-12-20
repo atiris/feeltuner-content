@@ -1,0 +1,27 @@
+{
+  "must": [
+    {
+      "name": "irritation at work, tension around",
+      "feelings": {
+        "irritation": 2
+      },
+      "areas": [
+        "work"
+      ],
+      "tension": [
+        "work"
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "work with fear",
+      "feelings": {
+        "fear": 2
+      },
+      "areas": [
+        "work"
+      ]
+    }
+  ]
+}

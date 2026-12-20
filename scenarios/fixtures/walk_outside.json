@@ -1,0 +1,37 @@
+{
+  "must": [
+    {
+      "name": "mild sadness",
+      "feelings": {
+        "sadness": 2
+      }
+    },
+    {
+      "name": "joy after days indoors",
+      "feelings": {
+        "joy": 3
+      },
+      "env": [
+        "screens",
+        "daylight"
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "heavy sadness",
+      "feelings": {
+        "sadness": 5
+      }
+    },
+    {
+      "name": "joy after a day outside",
+      "feelings": {
+        "joy": 3
+      },
+      "env": [
+        "nature"
+      ]
+    }
+  ]
+}

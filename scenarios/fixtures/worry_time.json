@@ -1,0 +1,19 @@
+{
+  "must": [
+    {
+      "name": "mild worry",
+      "feelings": {
+        "worry": 2
+      }
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "worry with panic",
+      "feelings": {
+        "worry": 2,
+        "panic": 2
+      }
+    }
+  ]
+}

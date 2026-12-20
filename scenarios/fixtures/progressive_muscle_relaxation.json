@@ -1,0 +1,39 @@
+{
+  "must": [
+    {
+      "name": "restless under pressure",
+      "feelings": {
+        "under_pressure": 3
+      },
+      "bodyStates": [
+        "restless"
+      ]
+    },
+    {
+      "name": "stress after poor sleep",
+      "feelings": {
+        "stress": 2
+      },
+      "sources": [
+        {
+          "tag": "sleep",
+          "sign": "-"
+        }
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "joy",
+      "feelings": {
+        "joy": 3
+      }
+    },
+    {
+      "name": "stress at full strength",
+      "feelings": {
+        "stress": 5
+      }
+    }
+  ]
+}

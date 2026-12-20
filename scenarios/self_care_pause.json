@@ -1,0 +1,42 @@
+{
+  "id": "self_care_pause",
+  "goal": "redirect",
+  "for": "self",
+  "intent": {
+    "sources": [
+      {
+        "tag": "music",
+        "sign": "+"
+      }
+    ]
+  },
+  "triggers": {
+    "areas": [
+      "self"
+    ],
+    "intensity": [
+      1,
+      4
+    ]
+  },
+  "avoid_when": {
+    "concepts": [
+      "panic"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Get help with stress",
+      "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/stress/",
+      "checked": "2026-12-17"
+    }
+  ]
+}

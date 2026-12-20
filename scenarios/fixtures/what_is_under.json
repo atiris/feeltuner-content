@@ -1,0 +1,19 @@
+{
+  "must": [
+    {
+      "name": "mild irritation",
+      "feelings": {
+        "irritation": 2
+      }
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "irritation with panic",
+      "feelings": {
+        "irritation": 2,
+        "panic": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "must": [
+    {
+      "name": "lonely, neighbours tense",
+      "feelings": {
+        "felt_excluded": 3
+      },
+      "tension": [
+        "neighbours"
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "quiet joy",
+      "feelings": {
+        "joy": 3
+      }
+    }
+  ]
+}

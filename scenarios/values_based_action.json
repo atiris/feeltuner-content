@@ -1,0 +1,42 @@
+{
+  "id": "values_based_action",
+  "goal": "anchor",
+  "for": "self",
+  "intent": {
+    "valueLow": true
+  },
+  "triggers": {
+    "concepts": [
+      "ambivalence",
+      "torn",
+      "disillusioned"
+    ]
+  },
+  "steps": [
+    "value",
+    "tiny",
+    "when",
+    "after"
+  ],
+  "variants": [
+    "practical",
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Powers et al. 2009, Acceptance and commitment therapy: a meta-analytic review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19142046/",
+      "checked": "2026-12-16"
+    },
+    {
+      "title": "Title IV-E Prevention Services Clearinghouse: Acceptance and Commitment Therapy (US ACF)",
+      "url": "https://preventionservices.acf.hhs.gov/programs/403/show",
+      "checked": "2026-12-16"
+    },
+    {
+      "title": "Ekers et al. 2014, Behavioural activation for depression: an update of meta-analysis (PLoS One)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24936656/",
+      "checked": "2026-12-16"
+    }
+  ]
+}

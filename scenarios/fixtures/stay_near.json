@@ -1,0 +1,18 @@
+{
+  "must": [
+    {
+      "name": "someone close in strong fear",
+      "feelings": {
+        "fear": 4
+      }
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "someone close a little afraid",
+      "feelings": {
+        "fear": 2
+      }
+    }
+  ]
+}

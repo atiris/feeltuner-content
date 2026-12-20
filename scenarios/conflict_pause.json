@@ -1,0 +1,44 @@
+{
+  "id": "conflict_pause",
+  "goal": "express",
+  "for": "self",
+  "intent": {},
+  "triggers": {
+    "concepts": [
+      "anger",
+      "irritation",
+      "resentment"
+    ],
+    "areas": [
+      "partner",
+      "family"
+    ],
+    "intensity": [
+      4,
+      5
+    ]
+  },
+  "avoid_when": {
+    "concepts": [
+      "panic",
+      "fear"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "article": "when-talk-gets-tense",
+  "variants": [
+    "gentle",
+    "short"
+  ],
+  "sources": [
+    {
+      "title": "The Gottman Institute, Flooding",
+      "url": "https://www.gottman.com/blog/flooding/",
+      "checked": "2026-12-17"
+    }
+  ]
+}

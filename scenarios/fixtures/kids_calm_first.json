@@ -1,0 +1,21 @@
+{
+  "must": [
+    {
+      "name": "anger with the kids",
+      "feelings": {
+        "anger": 3
+      },
+      "areas": [
+        "kids"
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "anger, no area",
+      "feelings": {
+        "anger": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "must": [
+    {
+      "name": "awkward with friends",
+      "feelings": {
+        "self_conscious": 3
+      },
+      "areas": [
+        "friends"
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "quiet joy",
+      "feelings": {
+        "joy": 3
+      }
+    }
+  ]
+}

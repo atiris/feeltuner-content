@@ -1,0 +1,46 @@
+{
+  "id": "cognitive_reappraisal",
+  "goal": "understand",
+  "for": "self",
+  "intent": {},
+  "triggers": {
+    "concepts": [
+      "frustration",
+      "disappointment",
+      "let_down",
+      "disrespected",
+      "felt_misunderstood",
+      "wronged"
+    ],
+    "intensity": [
+      1,
+      3
+    ]
+  },
+  "avoid_when": {
+    "concepts": [
+      "panic",
+      "fear",
+      "grief",
+      "shocked",
+      "hopelessness"
+    ]
+  },
+  "steps": [
+    "situation",
+    "story",
+    "other",
+    "keep"
+  ],
+  "variants": [
+    "gentle",
+    "practical"
+  ],
+  "sources": [
+    {
+      "title": "Webb, Miles, Sheeran 2012, Dealing with feeling: a meta-analysis of emotion regulation strategies (Psychological Bulletin)",
+      "url": "https://www.socmot.uni-konstanz.de/node/89",
+      "checked": "2026-12-16"
+    }
+  ]
+}
