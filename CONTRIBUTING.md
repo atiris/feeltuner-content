@@ -2,6 +2,11 @@
 
 Thank you for reading the texts. You can comment on them or change them; no code is needed.
 
+This repository mirrors the `content/` folder of the app's repository, where every change is
+made. Issues are welcome. A pull request is not merged here: the maintainer applies it in the
+app's repository, keeping you as its author, it comes back through the mirror, and the pull
+request is then closed.
+
 ## Suggest a change
 
 Open an [issue](https://github.com/atiris/feeltuner-content/issues/new/choose): "Comment on a
@@ -15,7 +20,8 @@ which text, what is wrong and what you would write instead.
 2. Run `npm test` (Node 24 or newer, nothing to install). It checks every reference, every
    key in English and Slovak, the markdown subset and the scenario test histories, and prints
    what to fix. The same check runs on every pull request.
-3. Open a pull request. Say why the change helps; for a new scenario add the sources.
+3. Open a pull request. Say why the change helps; for a new scenario add the sources. It is
+   applied in the app's repository and arrives here through the mirror.
 
 ## Rules for the texts
 

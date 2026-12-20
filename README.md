@@ -5,9 +5,12 @@ emotion model of [FeelTuner](https://github.com/atiris/feeltuner), an app that h
 people notice and name how they feel. Everything here is plain files; no code is needed
 to change it. Every text exists in English and Slovak. Fictional data only.
 
-Comment on a text in an issue; change it in a pull request ([CONTRIBUTING.md](CONTRIBUTING.md)).
-`npm test` (Node 24+, nothing to install) checks every file. The app pins one version of
-this repository, so a merged change reaches it with the next app release.
+This repository is a mirror of the `content/` folder of the app's repository: every change
+is made there and pushed here with its history. Comment on a text in an issue; propose a
+change in a pull request ([CONTRIBUTING.md](CONTRIBUTING.md)). The maintainer applies it in
+the app's repository, it comes back here through the mirror, and the pull request is closed.
+`npm test` (Node 24+, nothing to install) checks every file; a change reaches the app with
+its next release.
 
 Texts are licensed [CC BY 4.0](LICENSE).
 
