@@ -60,6 +60,7 @@ Its fixtures, `scenarios/fixtures/tea_break.json`:
 - `goal`: `body`, `understand`, `express`, `redirect`, `anchor` or `reconnect`. `for`: `self`, `close` or `child`.
 - `triggers` (concept, family, body state, district, area, intensity ...) say when it fits the moment; `intent` names patterns over the week (tension, missed needs, long stay in a district ...); `avoid_when` rules it out.
 - `variants`: `short`, `gentle`, `practical`; the first is the rules' pick. `pacer: true` draws the breathing pacer.
+- `actions`: optional, step id -> what the card offers under that step's text: `parking` (Park your thoughts), `diary` (a new diary page) or `timer:<minutes>` (1-60, a countdown inside the card). Where the variants' texts differ, give one per variant: `{ "short": "timer:10", "practical": "timer:25" }`. An action whose feature is off, or in a child's or guest's session, is not shown, so the text must work alone.
 - `article`: the code of an article (see below) that the card links to.
 - Fixtures: fictional histories that must and must not put the scenario in the rule engine's top 3. Add enough detail (an area, an intensity) that it beats the existing scenarios.
 - Texts go to `locales/en.json` and `sk.json`, one title and one text per step and variant:

@@ -249,6 +249,10 @@ export interface ScenarioFixture {
 }
 
 const STEP_ID = /^[a-z0-9_]+$/;
+/** What a step can do in the app besides its text; a timer counts 1-60 minutes. */
+export type StepAction = 'parking' | 'diary' | `timer:${number}`;
+const STEP_ACTION = /^(parking|diary|timer:([1-9]|[1-5]\d|60))$/;
+
 export const scenarioTitleKey = (id: string, variant: Variant): string => `scenario.${id}.${variant}.title`;
 export const scenarioStepKey = (id: string, variant: Variant, step: string): string => `scenario.${id}.${variant}.step.${step}`;
 
@@ -277,6 +281,8 @@ export interface Scenario {
   };
   /** Ordered ids of the guided steps; every variant has a text for each. */
   steps: string[];
+  /** Step id -> its action, one for all variants or per variant where their texts differ. */
+  actions?: Record<string, StepAction | Partial<Record<Variant, StepAction>>>;
   /** Draw the breathing pacer beside the steps. */
   pacer?: boolean;
   /** The code of an article to read about it; the card links to it. */
@@ -450,6 +456,11 @@ export const textKeys = {
     s.variants.flatMap((v) => [scenarioTitleKey(s.id, v), ...s.steps.map((step) => scenarioStepKey(s.id, v, step))]),
 };
 
+export function stepAction(s: Scenario, variant: Variant, step: string): StepAction | undefined {
+  const action = s.actions?.[step];
+  return typeof action === 'object' ? action[variant] : action;
+}
+
 /** Every locale key the model needs. */
 export function modelTextKeys(model: Model): string[] {
   return [
@@ -615,6 +626,12 @@ export function modelErrors(m: Model): string[] {
     if (!['self', 'close', 'child'].includes(s.for)) err(`${at}: unknown audience`);
     if (s.steps.length < 2 || s.steps.length > 5) err(`${at}: needs 2-5 steps`);
     if (new Set(s.steps).size !== s.steps.length || !s.steps.every((id) => STEP_ID.test(id))) err(`${at}: bad step ids`);
+    for (const [step, action] of Object.entries(s.actions ?? {})) {
+      if (!s.steps.includes(step)) err(`${at}: action for unknown step "${step}"`);
+      if (typeof action === 'object' && !Object.keys(action).every((v) => (s.variants as string[]).includes(v))) err(`${at}: action for unknown variant`);
+      for (const a of typeof action === 'object' ? Object.values(action) : [action])
+        if (!STEP_ACTION.test(a)) err(`${at}: unknown action "${a}"`);
+    }
     if (!s.variants.length || new Set(s.variants).size !== s.variants.length || !s.variants.every((v) => VARIANTS.includes(v)))
       err(`${at}: bad variants`);
     for (const id of [...(s.triggers.concepts ?? []), ...(s.avoid_when?.concepts ?? [])])

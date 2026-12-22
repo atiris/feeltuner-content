@@ -29,6 +29,12 @@
     "work",
     "break"
   ],
+  "actions": {
+    "timer": {
+      "practical": "timer:25",
+      "short": "timer:10"
+    }
+  },
   "variants": [
     "practical",
     "short"

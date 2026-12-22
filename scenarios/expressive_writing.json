@@ -27,6 +27,9 @@
     "stop",
     "close"
   ],
+  "actions": {
+    "write": "diary"
+  },
   "variants": [
     "gentle",
     "short"

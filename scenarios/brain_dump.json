@@ -24,6 +24,9 @@
     "pick",
     "park"
   ],
+  "actions": {
+    "all": "parking"
+  },
   "variants": [
     "short",
     "practical"

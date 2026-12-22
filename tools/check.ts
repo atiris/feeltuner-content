@@ -158,7 +158,7 @@ function checkLocales(m: Model): Record<string, string> {
 }
 
 const DAY = /^\d{4}-\d{2}-\d{2}$/;
-const KEYS = ['id', 'goal', 'for', 'intent', 'triggers', 'avoid_when', 'steps', 'pacer', 'article', 'variants', 'sources'];
+const KEYS = ['id', 'goal', 'for', 'intent', 'triggers', 'avoid_when', 'steps', 'actions', 'pacer', 'article', 'variants', 'sources'];
 const INTENT_KEYS = ['tension', 'relNeedMissed', 'sources', 'env', 'calmLow', 'openThoughts', 'valueLow', 'lowDays', 'driftToward', 'longStay'];
 const FIXTURE_KEYS = [
   'name',
