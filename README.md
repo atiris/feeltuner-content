@@ -27,6 +27,8 @@ Texts are licensed [CC BY 4.0](LICENSE).
   its test histories.
 - `articles/<code>/<lang>.md` - one article per language.
 - `questions/<category>/<lang>.md` - one conversation question category per language.
+- `safety/<lang>.json` - phrases that show a person may be in danger, see "Serious sentences";
+  `safety/fixtures/<lang>.json` their test sentences.
 - `tools/` - the checks (`check.ts`), the model types and validator (`model.ts`), the file
   readers (`files.ts`) and the ids a file may name (`vocab.ts`). The app imports them, so
   the app and the check cannot disagree.
@@ -122,6 +124,24 @@ Where would you drink it, if you could choose anywhere?
 
 - `audience`: `all`, `adult` or `kid`. `partner: true` keeps it to the partner mode (not listed in Fine-tuning); `intimate: true` shows it only with "record sex" on; `default` is the Fine-tuning switch until the person chooses.
 - A category needs at least 15 distinct questions per language (the example shows two). Flags must be equal in every language. `npm test` checks them; the spice and trust level of each partner question are set in the app (`src/content/questions/levels.ts`).
+
+## Serious sentences
+
+`safety/<lang>.json` lists phrases a person may write about themselves in the present. The app compares
+its user's own words with the lists of all languages, on the device, and then offers help lines. Case,
+accents and apostrophes do not matter ("dont").
+
+- `clear` counts at once ("want to die"), `unclear` only the second time within 7 days ("cant go on").
+  When in doubt: `unclear`. A `clear` phrase inside a longer `unclear` one is unclear.
+- `not` lists what does not count: figures of speech, quotes, the past, other people.
+  - `live in/with` rules out a phrase it overlaps ("want to live in Spain"), unless the phrase holds all of it.
+  - `he said I …` rules out a phrase right after it, `… of laughter` one right before it.
+  - `… in the film …` rules out its part of the sentence, up to the next comma.
+  - Nothing reaches across a comma, except before a joining word ("that", "že", "aby", "či", "ako", "keby", "čo", ...). Text in quotation marks never counts.
+- `filler` lists words that may stand between the words of a phrase ("I really just want to die").
+- `a/b` is a choice of words, `*` any one word, `*ing` any word with that ending.
+- Fixtures: `clear`, `unclear` and `none` sentences with the level they must get, and `missed`, serious
+  ones the list does not catch. Write them as people write, do not copy the list.
 
 ## Slovak wording (2026-12-15)
 

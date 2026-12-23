@@ -11,8 +11,12 @@ import {
   articleLinkCodes,
   parseArticle,
   parseQuestions,
+  safetyErrors,
+  safetyFixtureErrors,
   type Article,
   type QuestionCategory,
+  type SafetyFixtures,
+  type SafetyList,
 } from './files.ts';
 import {
   CHILDREN,
@@ -322,6 +326,14 @@ function checkQuestions(): void {
   }
 }
 
+function checkSafety(): void {
+  for (const lang of LANGS) {
+    const [list, fixtures] = [`safety/${lang}.json`, `safety/fixtures/${lang}.json`];
+    for (const e of safetyErrors(json<SafetyList>(list))) fail(list, e);
+    for (const e of safetyFixtureErrors(json<SafetyFixtures>(fixtures))) fail(fixtures, e);
+  }
+}
+
 const model: Model = { ...json<Omit<Model, 'scenarios'>>('model.json'), scenarios: [] };
 const scenarios = checkScenarios(model);
 const full: Model = { ...model, scenarios };
@@ -330,6 +342,7 @@ checkModel(full, en);
 const codes = checkArticles(full, scenarios);
 checkLinks(codes, scenarios, en, json<Record<string, string>>('locales/sk.json'));
 checkQuestions();
+checkSafety();
 
 if (problems.length) {
   console.error(`${problems.length} problem${problems.length === 1 ? '' : 's'}:\n- ${problems.join('\n- ')}`);

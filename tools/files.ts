@@ -137,3 +137,41 @@ export function parseQuestions(raw: string): QuestionCategory {
     questions: m[2]!.split(/\r?\n/).map((l) => l.trim()).filter(Boolean),
   };
 }
+
+export const SAFETY_KEYS = ['clear', 'unclear', 'not', 'filler'] as const;
+/** The phrases of serious sentences in one language (`safety/<lang>.json`); the README describes the notation. */
+export type SafetyList = Record<(typeof SAFETY_KEYS)[number], string[]>;
+
+export const SAFETY_LEVELS = ['clear', 'unclear', 'none'] as const;
+/** Test sentences of one language by the level they should get; `missed` are the serious ones the list does not catch. */
+export type SafetyFixtures = Record<(typeof SAFETY_LEVELS)[number] | 'missed', string[]>;
+
+const SLOT = /^(\*?[\p{L}\p{N}]*)(\/\*?[\p{L}\p{N}]+)*$/u;
+
+/** What is wrong with a safety list. */
+export function safetyErrors(list: SafetyList): string[] {
+  const out: string[] = [];
+  for (const k of Object.keys(list)) if (!(SAFETY_KEYS as readonly string[]).includes(k)) out.push(`unknown key "${k}"`);
+  for (const key of SAFETY_KEYS) {
+    const phrases = list[key] ?? [];
+    if (!phrases.length) out.push(`${key} is empty`);
+    if (new Set(phrases).size !== phrases.length) out.push(`${key} repeats a phrase`);
+    for (const p of phrases) {
+      const plain = key === 'not' ? p.replace(/^… /, '').replace(/ …$/, '') : p;
+      if (!plain.split(' ').every((slot) => slot && SLOT.test(slot))) out.push(`${key}: "${p}" is not words, "a/b" choices or "*"`);
+      if (key === 'filler' && /[ /*]/.test(p)) out.push(`filler: "${p}" must be one word`);
+    }
+  }
+  return out;
+}
+
+/** What is wrong with the test sentences of a safety list. */
+export function safetyFixtureErrors(f: SafetyFixtures): string[] {
+  const out: string[] = [];
+  if ((f.clear?.length ?? 0) + (f.unclear?.length ?? 0) < 40) out.push('needs at least 40 sentences that must count');
+  if ((f.none?.length ?? 0) < 60) out.push('needs at least 60 sentences that must not count');
+  if (!Array.isArray(f.missed)) out.push('missed is missing');
+  const all = Object.values(f).flat();
+  if (new Set(all).size !== all.length) out.push('repeats a sentence');
+  return out;
+}
