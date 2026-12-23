@@ -1,6 +1,13 @@
 {
   "must": [
     {
+      "name": "short sleep has gone with harder days",
+      "feelings": {
+        "impatience": 2
+      },
+      "poorSleep": true
+    },
+    {
       "name": "tired",
       "bodyStates": [
         "tired"

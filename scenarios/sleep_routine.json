@@ -3,6 +3,7 @@
   "goal": "body",
   "for": "self",
   "intent": {
+    "poorSleep": true,
     "sources": [
       {
         "tag": "sleep",

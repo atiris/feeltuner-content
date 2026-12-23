@@ -200,6 +200,8 @@ export interface ScenarioIntent {
   sources?: Source[];
   /** Environment chips whose absence over the recorded days it answers. */
   env?: EnvChip[];
+  /** Short or poor sleep has gone with the person's harder days. */
+  poorSleep?: boolean;
   /** Calm of 3 or less on 2 of the last 3 days. */
   calmLow?: boolean;
   /** Many open parked thoughts. */
@@ -241,6 +243,7 @@ export interface ScenarioFixture {
   /** The profile's top `+` tags with the district they went with. */
   plus?: { tag: string; district: string }[];
   env?: EnvChip[];
+  poorSleep?: boolean;
   valueLow?: ValueId;
   /** Consecutive days in the current district (`trajectory`); `district` names it. */
   dwellDays?: number;

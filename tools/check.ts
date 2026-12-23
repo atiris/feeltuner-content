@@ -163,7 +163,7 @@ function checkLocales(m: Model): Record<string, string> {
 
 const DAY = /^\d{4}-\d{2}-\d{2}$/;
 const KEYS = ['id', 'goal', 'for', 'intent', 'triggers', 'avoid_when', 'steps', 'actions', 'pacer', 'article', 'variants', 'sources'];
-const INTENT_KEYS = ['tension', 'relNeedMissed', 'sources', 'env', 'calmLow', 'openThoughts', 'valueLow', 'lowDays', 'driftToward', 'longStay'];
+const INTENT_KEYS = ['tension', 'relNeedMissed', 'sources', 'env', 'poorSleep', 'calmLow', 'openThoughts', 'valueLow', 'lowDays', 'driftToward', 'longStay'];
 const FIXTURE_KEYS = [
   'name',
   'feelings',
@@ -181,6 +181,7 @@ const FIXTURE_KEYS = [
   'sources',
   'plus',
   'env',
+  'poorSleep',
   'valueLow',
   'dwellDays',
   'driftToward',
@@ -210,6 +211,7 @@ function fixtureErrors(m: Model, fx: ScenarioFixture): string[] {
   if (!(fx.sources ?? []).every(isSource)) err('bad source');
   if (!(fx.plus ?? []).every((p) => isSource({ tag: p.tag, sign: '+' }) && m.districts.some((d) => d.id === p.district))) err('bad plus');
   if (!within(fx.env, ENV_CHIPS)) err('bad env chip');
+  if (fx.poorSleep !== undefined && fx.poorSleep !== true) err('poorSleep must be true when set');
   if (fx.valueLow !== undefined && !(VALUES as readonly string[]).includes(fx.valueLow)) err('bad value');
   if (fx.dwellDays !== undefined && (!digit(fx.dwellDays, 1, 365) || fx.district === undefined)) err('bad dwellDays');
   if (fx.driftToward !== undefined && !m.districts.some((d) => d.id === fx.driftToward)) err('bad driftToward');
@@ -227,7 +229,7 @@ function scenarioErrors(m: Model, s: Scenario, fixtures: ScenarioFixtures | unde
     if (!within(i.tension, GROUPS)) err('intent: bad tension group');
     if (!within(i.env, ENV_CHIPS)) err('intent: bad env chip');
     if (!(i.sources ?? []).every(isSource)) err('intent: bad source');
-    for (const k of ['relNeedMissed', 'calmLow', 'openThoughts', 'valueLow', 'lowDays'] as const)
+    for (const k of ['relNeedMissed', 'poorSleep', 'calmLow', 'openThoughts', 'valueLow', 'lowDays'] as const)
       if (i[k] !== undefined && i[k] !== true) err(`intent: ${k} must be true when set`);
     for (const k of ['driftToward', 'longStay'] as const) if (i[k] !== undefined && !i[k].length) err(`intent: ${k} is empty`);
   }
