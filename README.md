@@ -73,7 +73,7 @@ Its fixtures, `scenarios/fixtures/tea_break.json`:
 "scenario.tea_break.short.step.2": "Hold something warm for five minutes."
 ```
 
-`npm test` here checks the schema, the texts and the shape of the fixtures; the app's own tests run the fixtures through the rule engine, and its `npm run eval:scenarios` runs the optional model evaluation.
+`npm test` here checks the schema, the texts and the shape of the fixtures; the app's own tests run the fixtures through the rule engine.
 
 ## How to add an article
 

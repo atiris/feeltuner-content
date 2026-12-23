@@ -217,7 +217,7 @@ export interface ScenarioIntent {
 }
 
 /**
- * A fictional compact history for the fixture test (and the dev model eval): the state of
+ * A fictional compact history for the fixture test: the state of
  * the moment plus the signals, which `fixtureInput` in `support.ts` turns into a `SupportInput`.
  */
 export interface ScenarioFixture {
