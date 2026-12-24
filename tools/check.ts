@@ -10,10 +10,12 @@ import {
   QUESTION_CATEGORY,
   articleLinkCodes,
   parseArticle,
+  parseEvening,
   parseQuestions,
   safetyErrors,
   safetyFixtureErrors,
   type Article,
+  type Evening,
   type QuestionCategory,
   type SafetyFixtures,
   type SafetyList,
@@ -327,6 +329,25 @@ function checkQuestions(): void {
     for (const f of rest) if (!same({ ...f, title: '', questions: [], followUps: [] }, { ...first!, title: '', questions: [], followUps: [] })) fail(`questions/${category}`, 'flags differ between languages');
     for (const f of rest) if (f.questions.length !== first!.questions.length) fail(`questions/${category}`, 'every language needs the same number of questions');
   }
+}
+
+function checkEvening(): void {
+  const all: Evening[] = [];
+  for (const lang of LANGS) {
+    const path = `evening/${lang}.md`;
+    try {
+      const e = parseEvening(read(path));
+      all.push(e);
+      if (e.openings.length !== 8) fail(path, 'needs 8 openings');
+      if (e.activities.length < 20) fail(path, 'needs at least 20 activities');
+      if (e.activities.filter((a) => a.spice === 0).length < 14) fail(path, 'needs at least 14 innocent activities');
+      if (new Set(e.activities.map((a) => a.id)).size !== e.activities.length) fail(path, 'repeats an id');
+    } catch (e) {
+      fail(path, (e as Error).message);
+    }
+  }
+  const shape = (e: Evening): unknown => e.activities.map(({ id, minutes, place, spice }) => ({ id, minutes, place, spice }));
+  for (const e of all.slice(1)) if (!same(shape(e), shape(all[0]!))) fail('evening', 'ids, minutes, places or spice differ between languages');
 }
 
 function checkSafety(): void {

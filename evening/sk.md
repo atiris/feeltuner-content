@@ -1,0 +1,189 @@
+## openings
+- Dnes sa mi na tebe páčilo, ako si ...
+- Ďakujem ti za ...
+- Veľa pre mňa znamená, že ...
+- Všímam si, že ..., a vážim si to.
+- Pri tebe môžem ...
+- Nechcem prísť o to, ako ...
+- V poslednom čase mi veľmi pomohlo, keď ...
+- Teší ma, že spolu ...
+
+## cooking-blind
+title: Varenie naslepo
+minutes: 45
+place: home
+spice: 0
+- Vyberte jednoduchý recept z toho, čo máte doma.
+- Jeden varí so zavretými očami, druhý ho vedie iba slovami. Pri sporáku a s nožom ostaňte blízko.
+- V polovici sa vymeňte a potom si pochutnajte.
+
+## drawing-as-one
+title: Kreslenie vo dvojici
+minutes: 20
+place: home
+spice: 0
+- Chyťte spolu jednu ceruzku nad jedným papierom.
+- Bez slova nakreslite dom, strom a psa.
+- Povedzte si, kto podľa vás viedol.
+
+## shaping-by-touch
+title: Modelovanie hmatom
+minutes: 30
+place: home
+spice: 0
+- Vezmite hlinu alebo cesto.
+- Jeden niečo vymodeluje, druhý to so zavretými očami ohmatá a urobí kópiu.
+- Porovnajte oba výtvory a vymeňte sa.
+
+## shared-playlist
+title: Spoločný playlist
+minutes: 30
+place: home
+spice: 0
+- Každý pridá tri piesne, ktoré mu pripomínajú niečo, čo ste zažili spolu.
+- Púšťajte ich na striedačku.
+- Ku každej povedzte, čo sa vám s ňou spája.
+
+## photo-stories
+title: Staré fotky
+minutes: 45
+place: home
+spice: 0
+- Každý vyberie päť starých fotiek, vytlačených alebo v telefóne.
+- Ukazujte si ich po jednej a povedzte, čo sa dialo tesne predtým, ako vznikli.
+- Vyberte jednu, ktorú by ste chceli mať na stene.
+
+## blanket-fort
+title: Bunker z diek
+minutes: 40
+place: home
+spice: 0
+- Zo stoličiek, diek a vankúšov postavte bunker.
+- Vezmite si dnu niečo teplé na pitie a jedno malé svetlo.
+- Ostaňte vnútri a porozprávajte si zážitky z detstva.
+
+## map-of-wishes
+title: Mapa želaní
+minutes: 40
+place: home
+spice: 0
+- Pripravte si veľký papier a perá.
+- Každý nakreslí miesta, veci a zážitky, ktoré by chcel v najbližšom roku.
+- Zakrúžkujte jednu vec, ktorú spolu stihnete ešte tento mesiac.
+
+## story-by-turns
+title: Príbeh na striedačku
+minutes: 20
+place: home
+spice: 0
+- Jeden začne príbeh jedinou vetou.
+- Striedajte sa po jednej vete a nadväzujte na tú predošlú.
+- Po dvadsiatich vetách ho spolu uzavrite.
+
+## kitchen-dance
+title: Tanec v kuchyni
+minutes: 20
+place: home
+spice: 0
+- Odsuňte stoličky a stlmte svetlo.
+- Každý vyberie dve piesne.
+- Tancujte, ako chcete, pokojne aj nemotorne.
+
+## teach-me
+title: Nauč ma niečo
+minutes: 40
+place: home
+spice: 0
+- Každý vyberie maličkosť, ktorú ovláda a druhý nie: uzol, tanečný krok, vetu v cudzom jazyku.
+- Štvrťhodinu ju trpezlivo učte toho druhého.
+- Potom sa vymeňte.
+
+## letters-to-later
+title: List do budúcnosti
+minutes: 30
+place: home
+spice: 0
+- Každý napíše krátky list pre vás dvoch, ktorý si prečítate o rok.
+- Oba vložte do jednej obálky a napíšte na ňu, kedy ju otvoríte.
+- Dohodnite sa, kam ho odložíte.
+
+## evening-walk
+title: Prechádzka bez cieľa
+minutes: 45
+place: outside
+spice: 0
+- Telefóny nechajte vo vrecku.
+- Na križovatkách sa striedajte v tom, kto vyberie cestu.
+- Cestou späť si povedzte, čo ste si dnes všimli, hoci to inokedy prehliadate.
+
+## night-sky
+title: Pohľad na oblohu
+minutes: 30
+place: outside
+spice: 0
+- Vezmite deku na balkón, do záhrady alebo na lavičku.
+- Ľahnite si alebo si sadnite blízko seba a chvíľu mlčky pozerajte na oblohu.
+- Jeden pomenuje tvar, ktorý vidí, a druhý ho hľadá.
+
+## colour-hunt
+title: Lov na farby
+minutes: 40
+place: outside
+spice: 0
+- Každý si vyberie jednu farbu.
+- Na prechádzke odfoťte po desať vecí vo svojej farbe.
+- Ukážte si ich a vyberte tri najlepšie.
+
+## bench-watching
+title: Pozorovanie z lavičky
+minutes: 30
+place: outside
+spice: 0
+- Sadnite si na lavičku, okolo ktorej chodia ľudia.
+- Potichu vymýšľajte láskavé príbehy o tom, kto kam ide.
+- Povedzte si, v ktorom z nich by ste sa chceli ocitnúť.
+
+## hand-massage
+title: Masáž rúk
+minutes: 20
+place: home
+spice: 1
+- Zohrejte v dlaniach trochu krému alebo oleja.
+- Jeden pomaly masíruje ruky a predlaktia, druhý len prijíma a hovorí, čo je príjemné.
+- Vymeňte sa.
+
+## close-up-portraits
+title: Oči a tváre
+minutes: 20
+place: home
+spice: 1
+- Sadnite si kolenami k sebe a dve minúty sa na seba mlčky pozerajte.
+- Potom každý nakreslí tvár toho druhého bez pohľadu na papier.
+- Ukážte si kresby a povedzte si jednu vec, ktorá sa vám páči na tej skutočnej tvári.
+
+## slow-dance
+title: Pomalý tanec
+minutes: 20
+place: home
+spice: 1
+- Zapáľte sviečku alebo zasvieťte malú lampu.
+- Vyberte tri pomalé piesne.
+- Tancujte blízko a pri jednej nechajte viesť toho druhého.
+
+## blindfold-taste
+title: Ochutnávka so zavretými očami
+minutes: 30
+place: home
+spice: 2
+- Pripravte malé sústa z toho, čo máte doma, a najprv sa spýtajte na alergie.
+- Jeden zavrie oči, druhý ho pomaly kŕmi po jednom súste.
+- Hádajte, čo to bolo, a potom sa vymeňte.
+
+## back-massage
+title: Masáž chrbta
+minutes: 40
+place: home
+spice: 2
+- Vyhrejte izbu a rozprestrite uterák na posteľ alebo na zem.
+- Jeden štvrťhodinu masíruje druhému chrbát a plecia a pýta sa, či netlačí priveľmi.
+- Vymeňte sa a potom ešte chvíľu ostaňte ležať blízko seba.

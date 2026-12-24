@@ -67,6 +67,57 @@ export const articleLinkCodes = (text: string): string[] =>
 export const QUESTION_AUDIENCES = ['all', 'adult', 'kid'] as const;
 export type QuestionAudience = (typeof QUESTION_AUDIENCES)[number];
 
+export const EVENING_PLACES = ['home', 'outside'] as const;
+
+/** Something the two can do together in "Our evening". */
+export interface Activity {
+  id: string;
+  title: string;
+  /** About how long it takes. */
+  minutes: number;
+  place: (typeof EVENING_PLACES)[number];
+  /** 0 innocent - 3 bold, kept under the couple's limit. */
+  spice: number;
+  steps: string[];
+}
+
+export interface Evening {
+  /** The beginnings of the sentence of thanks. */
+  openings: string[];
+  activities: Activity[];
+}
+
+/** `## openings` with a list, then one `## <id>` block per activity: `title`, `minutes`, `place`, `spice` and its steps as a list. */
+export function parseEvening(raw: string): Evening {
+  const blocks = raw.replace(/^\uFEFF/, '').split(/^## /m).filter((b) => b.trim());
+  const evening: Evening = { openings: [], activities: [] };
+  for (const block of blocks) {
+    const [id, ...lines] = block.split(/\r?\n/).map((l) => l.trim()).filter(Boolean) as [string, ...string[]];
+    const items = lines.filter((l) => l.startsWith('- ')).map((l) => l.slice(2).trim());
+    if (id === 'openings') {
+      evening.openings = items;
+      continue;
+    }
+    const flat: Record<string, string> = {};
+    for (const line of lines.filter((l) => !l.startsWith('- '))) {
+      const kv = /^(\w+):\s*(.*)$/.exec(line);
+      if (!kv) throw new Error(`evening: cannot read "${line}"`);
+      flat[kv[1]!] = kv[2]!;
+    }
+    const minutes = Number(flat.minutes);
+    const spice = Number(flat.spice);
+    const place = flat.place as Activity['place'];
+    if (!/^[a-z]+(-[a-z]+)*$/.test(id)) throw new Error(`evening: bad id "${id}"`);
+    if (!flat.title) throw new Error(`evening: ${id}: title missing`);
+    if (!Number.isInteger(minutes) || minutes < 10 || minutes > 120) throw new Error(`evening: ${id}: bad minutes`);
+    if (!EVENING_PLACES.includes(place)) throw new Error(`evening: ${id}: bad place`);
+    if (!inRange(spice, SPICE_RANGE)) throw new Error(`evening: ${id}: bad spice`);
+    if (items.length < 2 || items.length > 4) throw new Error(`evening: ${id}: needs 2 to 4 steps`);
+    evening.activities.push({ id, title: flat.title, minutes, place, spice, steps: items });
+  }
+  return evening;
+}
+
 export interface QuestionCategory {
   category: string;
   title: string;

@@ -27,6 +27,8 @@ Texts are licensed [CC BY 4.0](LICENSE).
   its test histories.
 - `articles/<code>/<lang>.md` - one article per language.
 - `questions/<category>/<lang>.md` - one conversation question category per language.
+- `evening/<lang>.md` - "Our evening": the openings of the thank-you (`## openings`), then one `## <id>` block per
+  activity (`title`, `minutes`, `place` home or outside, `spice` 0-3, 2-4 steps); the same ids in every language.
 - `safety/<lang>.json` - phrases that show a person may be in danger, see "Serious sentences";
   `safety/fixtures/<lang>.json` their test sentences.
 - `tools/` - the checks (`check.ts`), the model types and validator (`model.ts`), the file

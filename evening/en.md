@@ -1,0 +1,189 @@
+## openings
+- Today I liked how you ...
+- Thank you for ...
+- It means a lot to me that you ...
+- I noticed that you ... and I appreciated it.
+- With you I can ...
+- One thing about you I would not want to lose is ...
+- Lately you made my day easier when you ...
+- I am glad we ...
+
+## cooking-blind
+title: Cooking blind
+minutes: 45
+place: home
+spice: 0
+- Pick a simple recipe from what you have at home.
+- One cooks with eyes closed, the other guides with words only. Stay close at the stove and the knife.
+- Swap halfway, then eat what you made.
+
+## drawing-as-one
+title: Drawing as one
+minutes: 20
+place: home
+spice: 0
+- Hold one pencil together over one sheet of paper.
+- Without a word, draw a house, a tree and a dog.
+- Tell each other who you think was leading.
+
+## shaping-by-touch
+title: Shaping by touch
+minutes: 30
+place: home
+spice: 0
+- Take clay or dough.
+- One of you shapes something, the other feels it with eyes closed and makes a copy.
+- Compare the two, then swap.
+
+## shared-playlist
+title: A shared playlist
+minutes: 30
+place: home
+spice: 0
+- Each of you adds three songs tied to a memory of you two.
+- Play them in turn.
+- Tell the story behind each one.
+
+## photo-stories
+title: Old photos
+minutes: 45
+place: home
+spice: 0
+- Each of you picks five old photos, printed or on the phone.
+- Show them one at a time and tell what was happening just before the shutter.
+- Choose one you would like to have on the wall.
+
+## blanket-fort
+title: A blanket den
+minutes: 40
+place: home
+spice: 0
+- Build a den from chairs, blankets and cushions.
+- Take in something warm to drink and one small light.
+- Stay inside and tell each other a story from when you were small.
+
+## map-of-wishes
+title: A map of wishes
+minutes: 40
+place: home
+spice: 0
+- Take a large sheet of paper and pens.
+- Each draws places, things and experiences they would like in the coming year.
+- Circle one you can do together this month.
+
+## story-by-turns
+title: A story in turns
+minutes: 20
+place: home
+spice: 0
+- One starts a story with a single sentence.
+- Take turns adding one sentence each, going on from the last.
+- End it together after twenty sentences.
+
+## kitchen-dance
+title: A dance in the kitchen
+minutes: 20
+place: home
+spice: 0
+- Push the chairs aside and dim the light.
+- Each picks two songs.
+- Dance however you like, badly is fine.
+
+## teach-me
+title: Teach me something
+minutes: 40
+place: home
+spice: 0
+- Each picks a small thing they can do and the other cannot: a knot, a dance step, a phrase.
+- Teach it patiently for fifteen minutes.
+- Swap roles.
+
+## letters-to-later
+title: A letter to later
+minutes: 30
+place: home
+spice: 0
+- Each writes a short letter to the two of you a year from now.
+- Put both into one envelope and write the date to open it.
+- Agree where to keep it.
+
+## evening-walk
+title: A walk with no goal
+minutes: 45
+place: outside
+spice: 0
+- Leave your phones in your pockets.
+- At each crossing take turns choosing the way.
+- On the way back, say what you noticed that you usually miss.
+
+## night-sky
+title: Looking up
+minutes: 30
+place: outside
+spice: 0
+- Take a blanket to a balcony, a garden or a bench.
+- Lie or sit close and look at the sky for a while in silence.
+- Name a shape you see and let the other find it.
+
+## colour-hunt
+title: A colour hunt
+minutes: 40
+place: outside
+spice: 0
+- Each picks a colour.
+- On a walk, photograph ten things in your colour.
+- Show each other and pick the best three.
+
+## bench-watching
+title: People watching
+minutes: 30
+place: outside
+spice: 0
+- Sit on a bench where people pass by.
+- Quietly invent kind stories about who is going where.
+- Decide which story you would like to be in.
+
+## hand-massage
+title: A hand massage
+minutes: 20
+place: home
+spice: 1
+- Warm a little cream or oil in your palms.
+- One gives a slow massage of hands and forearms, the other just receives and says what feels good.
+- Swap.
+
+## close-up-portraits
+title: Eyes and faces
+minutes: 20
+place: home
+spice: 1
+- Sit knee to knee and look at each other for two minutes without talking.
+- Then each draws the other's face without looking at the paper.
+- Show the drawings and say one thing you like about the real one.
+
+## slow-dance
+title: A slow dance
+minutes: 20
+place: home
+spice: 1
+- Light one candle or a small lamp.
+- Choose three slow songs.
+- Stay close and let the other lead for one of them.
+
+## blindfold-taste
+title: Tasting with eyes closed
+minutes: 30
+place: home
+spice: 2
+- Prepare small bites from what you have at home and ask about allergies first.
+- One closes their eyes, the other feeds them one bite at a time, slowly.
+- Guess what it was, then swap.
+
+## back-massage
+title: A back massage
+minutes: 40
+place: home
+spice: 2
+- Warm the room and lay a towel on the bed or the floor.
+- One massages the other's back and shoulders for fifteen minutes, asking about pressure.
+- Swap, and stay lying close for a while afterwards.
