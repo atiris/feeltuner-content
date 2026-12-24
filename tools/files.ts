@@ -71,7 +71,7 @@ export interface QuestionCategory {
   category: string;
   title: string;
   audience: QuestionAudience;
-  /** Only in the partner mode, not listed in Fine-tuning. */
+  /** Only in the partner mode, not listed under "What I use". */
   partner: boolean;
   /** Only with "record sex" on. */
   intimate: boolean;
@@ -79,7 +79,7 @@ export interface QuestionCategory {
   friends: boolean;
   /** How personal the questions are, 1 light to 3 deep; the family and friends games draw up to the chosen depth. */
   depth: number;
-  /** On or off in Fine-tuning until the person chooses. */
+  /** On or off under "What I use" until the person chooses. */
   default: boolean;
   questions: string[];
   /** Partner categories: the level of each question, in the order of `questions`. */

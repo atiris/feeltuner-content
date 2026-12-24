@@ -122,7 +122,7 @@ Where would you drink it, if you could choose anywhere?
 ... (at least 15 in all)
 ```
 
-- `audience`: `all`, `adult` or `kid`. `partner: true` keeps it to the partner mode (not listed in Fine-tuning); `intimate: true` shows it only with "record sex" on; `default` is the Fine-tuning switch until the person chooses.
+- `audience`: `all`, `adult` or `kid`. `partner: true` keeps it to the partner mode (not listed under "What I use"); `intimate: true` shows it only with "record sex" on; `default` is the "What I use" switch until the person chooses.
 - A category needs at least 15 distinct questions per language (the example shows two). Flags must be equal in every language. `npm test` checks them; the spice and trust level of each partner question are set in the app (`src/content/questions/levels.ts`).
 
 ## Serious sentences
