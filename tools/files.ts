@@ -77,11 +77,15 @@ export interface QuestionCategory {
   intimate: boolean;
   /** Only in the Friends game. */
   friends: boolean;
+  /** Only in the Date game; the lines are in the order of depth, a third of them for each. */
+  date: boolean;
   /** How personal the questions are, 1 light to 3 deep; the family and friends games draw up to the chosen depth. */
   depth: number;
   /** On or off under "What I use" until the person chooses. */
   default: boolean;
   questions: string[];
+  /** Date categories: the idea how to ask further, in the order of `questions`. */
+  followUps?: string[];
   /** Partner categories: the level of each question, in the order of `questions`. */
   levels?: readonly QuestionLevel[];
 }
@@ -125,6 +129,12 @@ export function parseQuestions(raw: string): QuestionCategory {
   if (!QUESTION_AUDIENCES.includes(audience)) throw new Error(`questions: bad audience ${audience}`);
   const depth = Number(flat.depth ?? 1);
   if (!inRange(depth, DEPTH_RANGE)) throw new Error(`questions: bad depth ${flat.depth}`);
+  const date = flag(flat.date, 'date');
+  const lines = m[2]!.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+  const parts = lines.map((l) => l.split('|').map((p) => p.trim()));
+  for (const [i, p] of parts.entries())
+    if (date ? p.length !== 2 || !p[0] || !p[1] : p.length !== 1)
+      throw new Error(`questions: ${date ? 'a date line is "question | follow-up"' : 'only a date line has "|"'}: "${lines[i]}"`);
   return {
     category: flat.category!,
     title: flat.title!,
@@ -132,9 +142,11 @@ export function parseQuestions(raw: string): QuestionCategory {
     partner: flag(flat.partner, 'partner'),
     intimate: flag(flat.intimate, 'intimate'),
     friends: flag(flat.friends, 'friends'),
+    date,
     depth,
     default: flag(flat.default ?? 'true', 'default'),
-    questions: m[2]!.split(/\r?\n/).map((l) => l.trim()).filter(Boolean),
+    questions: parts.map((p) => p[0]!),
+    ...(date ? { followUps: parts.map((p) => p[1]!) } : {}),
   };
 }
 

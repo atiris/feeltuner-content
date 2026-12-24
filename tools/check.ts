@@ -317,13 +317,14 @@ function checkQuestions(): void {
         if (f.category !== category) fail(path, `category "${f.category}" differs from the folder`);
         if (f.questions.length < 15) fail(path, 'needs at least 15 questions');
         if (new Set(f.questions).size !== f.questions.length) fail(path, 'repeats a question');
-        if ((f.partner || f.intimate) && f.audience !== 'adult') fail(path, 'partner and intimate categories are for adults');
+        if ((f.partner || f.intimate || f.date) && f.audience !== 'adult') fail(path, 'partner, intimate and date categories are for adults');
+        if (f.date && f.questions.length !== 60) fail(path, 'a date category needs 60 questions, 20 per depth');
       } catch (e) {
         fail(path, e instanceof Error ? e.message : String(e));
       }
     }
     const [first, ...rest] = parsed;
-    for (const f of rest) if (!same({ ...f, title: '', questions: [] }, { ...first!, title: '', questions: [] })) fail(`questions/${category}`, 'flags differ between languages');
+    for (const f of rest) if (!same({ ...f, title: '', questions: [], followUps: [] }, { ...first!, title: '', questions: [], followUps: [] })) fail(`questions/${category}`, 'flags differ between languages');
     for (const f of rest) if (f.questions.length !== first!.questions.length) fail(`questions/${category}`, 'every language needs the same number of questions');
   }
 }
