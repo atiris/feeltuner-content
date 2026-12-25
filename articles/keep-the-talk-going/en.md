@@ -36,4 +36,4 @@ A pause is not a failure. You can go back: "You mentioned your sister earlier, h
 
 ## Where this comes from
 
-A plain summary of conversation research (Kardas, Kumar and Epley on deeper talks; Huang and colleagues on asking questions), not a rule. Sources are listed in the project's research notes.
+A plain summary of conversation research (Kardas, Kumar and Epley on deeper talks, and Huang and colleagues on asking questions), not a rule. Sources are listed in the project's research notes.

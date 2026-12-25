@@ -35,4 +35,4 @@ If loneliness weighs on you every day, or dark thoughts come with it, talk to a 
 
 ## Where this comes from
 
-A plain summary of social connection research (Liu and colleagues on reaching out; Epley and Schroeder, Sandstrom and Dunn on small interactions), not a promise. Sources are listed in the project's research notes.
+A plain summary of social connection research (Liu and colleagues on reaching out, and Epley and Schroeder, Sandstrom and Dunn on small interactions), not a promise. Sources are listed in the project's research notes.

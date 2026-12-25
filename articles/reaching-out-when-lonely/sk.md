@@ -35,4 +35,4 @@ Ak ťa osamelosť ťaží každý deň alebo s ňou prichádzajú tmavé myšlie
 
 ## Odkiaľ to je
 
-Stručné zhrnutie výskumu o spojení s ľuďmi (Liu a kolegovia o ozvaní sa; Epley a Schroeder, Sandstrom a Dunn o malých stretnutiach), nie sľub. Zdroje sú v poznámkach výskumu projektu.
+Stručné zhrnutie výskumu o spojení s ľuďmi (Liu a kolegovia o ozvaní sa, Epley a Schroeder, Sandstrom a Dunn o malých stretnutiach), nie sľub. Zdroje sú v poznámkach výskumu projektu.

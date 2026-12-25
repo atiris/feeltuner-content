@@ -156,6 +156,7 @@ function checkLocales(m: Model): Record<string, string> {
     for (const [key, text] of Object.entries(cat)) {
       if (!isContent(key)) fail(where, `"${key}" is not a content key`);
       if (typeof text !== 'string' || !text.trim()) fail(where, `"${key}" is empty`);
+      if (text.includes(';')) fail(where, `"${key}" has a semicolon: write short sentences`);
       if (key.startsWith('help.')) for (const p of markdownProblems(text)) fail(where, `${key}: ${p}`);
       if (lang !== 'en' && MODEL_KEY_PREFIXES.some((p) => key.startsWith(p)) && text === en[key]) fail(where, `"${key}" is still the English text`);
     }
@@ -277,6 +278,7 @@ function checkArticles(m: Model, scenarios: Scenario[]): Set<string> {
       const path = `articles/${code}/${lang}.md`;
       let a: Article;
       try {
+        if (read(path).includes(';')) fail(path, 'has a semicolon: write short sentences');
         a = parseArticle(read(path));
       } catch (e) {
         fail(path, e instanceof Error ? e.message : String(e));

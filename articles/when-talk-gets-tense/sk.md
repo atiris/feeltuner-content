@@ -31,7 +31,7 @@ Keď ti búši srdce a už nevládzeš počúvať, povedz „Potrebujem pauzu, p
 
 ## Návrat
 
-Aj malá náprava sa počíta: „Bol som príkry, prepáč. Skúsime to znova?“ Veľa párov sa háda a ostáva si blízko; náprava je dôležitejšia než to, či sa nehádate nikdy.
+Aj malá náprava sa počíta: „Bol som príkry, prepáč. Skúsime to znova?“ Veľa párov sa háda a ostáva si blízko. Náprava je dôležitejšia než to, či sa nehádate nikdy.
 
 ## Keď je to viac než hádka
 
@@ -39,4 +39,4 @@ Ak sa druhého človeka bojíš, ubližuje ti, vyhráža sa alebo ťa ovláda, t
 
 ## Odkiaľ to je
 
-Stručné zhrnutie výskumu a praxe párov (Gottman a kolegovia; nenásilná komunikácia; štúdie aktívneho počúvania), nie terapia. Zdroje sú v poznámkach výskumu projektu.
+Stručné zhrnutie výskumu a praxe párov (Gottman a kolegovia, nenásilná komunikácia, štúdie aktívneho počúvania), nie terapia. Zdroje sú v poznámkach výskumu projektu.

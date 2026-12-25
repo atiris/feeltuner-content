@@ -31,7 +31,7 @@ When your heart races and you cannot listen any more, say "I need a break, let's
 
 ## Coming back
 
-A small repair counts: "I was harsh, sorry. Can we try again?" Many couples quarrel and stay close; repair matters more than never quarrelling.
+A small repair counts: "I was harsh, sorry. Can we try again?" Many couples quarrel and stay close. Repair matters more than never quarrelling.
 
 ## When it is more than a quarrel
 
@@ -39,4 +39,4 @@ If you feel afraid of the other person, or are hurt, threatened or controlled, t
 
 ## Where this comes from
 
-A plain summary of couple research and practice (Gottman and colleagues; nonviolent communication; active listening studies), not therapy. Sources are listed in the project's research notes.
+A plain summary of couple research and practice (Gottman and colleagues, nonviolent communication, and active listening studies), not therapy. Sources are listed in the project's research notes.

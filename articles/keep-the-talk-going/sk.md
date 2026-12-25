@@ -36,4 +36,4 @@ Pauza nie je zlyhanie. Môžeš sa vrátiť: „Spomínal si sestru, ako sa má?
 
 ## Odkiaľ to je
 
-Stručné zhrnutie výskumu rozhovorov (Kardas, Kumar a Epley o hlbších rozhovoroch; Huang a kolegovia o kladení otázok), nie pravidlo. Zdroje sú v poznámkach výskumu projektu.
+Stručné zhrnutie výskumu rozhovorov (Kardas, Kumar a Epley o hlbších rozhovoroch, Huang a kolegovia o kladení otázok), nie pravidlo. Zdroje sú v poznámkach výskumu projektu.
