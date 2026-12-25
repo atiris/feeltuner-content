@@ -9,7 +9,7 @@ request is then closed.
 
 ## Suggest a change
 
-Open an [issue](https://github.com/atiris/feeltuner-content/issues/new/choose): "Comment on a
+Open an [issue](https://github.com/atiris/feeltuner-content/issues/new/choose): "Bug" or "Feature idea" for the app, "Comment on a
 text" for advice, scenarios and articles, "Translation" for a wording or a new language. Say
 which text, what is wrong and what you would write instead.
 

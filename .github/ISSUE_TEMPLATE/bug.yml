@@ -1,0 +1,25 @@
+name: Bug
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please never paste real diary entries or personal data here. Describe the problem in your own words.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what you saw instead.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: Pixel 8, Chrome 148
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language of the app
+      options: [English, Slovak, Other]
