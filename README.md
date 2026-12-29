@@ -102,6 +102,7 @@ See also [[article:when-talk-gets-tense|when a talk gets tense]].
 - The body uses the help subset: a `# ` title first, `##`/`###` headings, paragraphs, `- ` and `1. ` lists, `**bold**`, `*italic*`, links to `#/...` or `https://...`. No HTML, code or tables.
 - `activation` says when the app may offer the article, each list matching one thing: `concepts` (feelings of the record), `families`, `districts`, `areas` (life areas), `kinds` (record types), `scenarios` (a suggested scenario) and `keywords` (words in the note, any language, lowercase). Concepts and areas weigh most; an article is offered when the matches reach a threshold, at most once in two weeks and never after two dismissals.
 - `tags` and `activation` must be equal in every language; only title, summary and body are translated.
+- The tags put the article into the groups of the Study (`ARTICLE_TAG_GROUPS` in `tools/files.ts`); a new tag needs a group there.
 - `[[article:<code>]]` or `[[article:<code>|text]]` links to another article; a scenario links to one with its `article` field.
 
 `npm test` checks the files, ids and links.

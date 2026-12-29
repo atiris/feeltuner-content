@@ -22,6 +22,24 @@ export interface Article extends ArticleMeta {
   body: string;
 }
 
+/** The groups of the Study, in the order they are shown. */
+export const STUDY_GROUPS = ['app', 'emotions', 'communication', 'crisis', 'couple', 'parenting', 'people'] as const;
+export type StudyGroup = (typeof STUDY_GROUPS)[number];
+
+/** The group each article tag puts an article in; a tag without a group is refused by the check. */
+export const ARTICLE_TAG_GROUPS: Readonly<Partial<Record<string, StudyGroup>>> = {
+  communication: 'communication',
+  conversation: 'communication',
+  conflict: 'crisis',
+  frustration: 'crisis',
+  partner: 'couple',
+  kids: 'parenting',
+  parenting: 'parenting',
+  friends: 'people',
+  loneliness: 'people',
+  family: 'people',
+};
+
 export const ARTICLE_CODE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 
 const list = (v: string): string[] => {

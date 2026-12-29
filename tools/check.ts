@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import {
   ACTIVATION_KEYS,
   ARTICLE_CODE,
+  ARTICLE_TAG_GROUPS,
   QUESTION_CATEGORY,
   articleLinkCodes,
   parseArticle,
@@ -291,6 +292,7 @@ function checkArticles(m: Model, scenarios: Scenario[]): Set<string> {
       for (const link of articleLinkCodes(a.body)) if (!codes.includes(link)) fail(path, `links to unknown article "${link}"`);
     }
     const [first, ...rest] = parsed;
+    for (const tag of first?.tags ?? []) if (!ARTICLE_TAG_GROUPS[tag]) fail(`articles/${code}`, `tag "${tag}" has no Study group`);
     for (const a of rest) {
       if (!same(a.activation, first!.activation)) fail(`articles/${code}`, 'activation differs between languages');
       if (!same(a.tags, first!.tags)) fail(`articles/${code}`, 'tags differ between languages');
