@@ -3,8 +3,7 @@
   "goal": "understand",
   "for": "self",
   "intent": {
-    "calmLow": true,
-    "openThoughts": true
+    "calmLow": true
   },
   "triggers": {
     "concepts": [
@@ -22,10 +21,10 @@
     "open",
     "all",
     "pick",
-    "park"
+    "rest"
   ],
   "actions": {
-    "all": "parking"
+    "all": "diary"
   },
   "variants": [
     "short",

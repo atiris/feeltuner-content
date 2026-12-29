@@ -204,8 +204,6 @@ export interface ScenarioIntent {
   poorSleep?: boolean;
   /** Calm of 3 or less on 2 of the last 3 days. */
   calmLow?: boolean;
-  /** Many open parked thoughts. */
-  openThoughts?: boolean;
   /** A value of the latest compass at 3 or below. */
   valueLow?: boolean;
   /** Low days lately without an anchor or a win. */
@@ -237,7 +235,6 @@ export interface ScenarioFixture {
   anchorDays?: number;
   /** Calm digits of the day records, today first. */
   calm?: number[];
-  parked?: number;
   /** Source tags of the last 3 days. */
   sources?: Source[];
   /** The profile's top `+` tags with the district they went with. */
@@ -253,8 +250,8 @@ export interface ScenarioFixture {
 
 const STEP_ID = /^[a-z0-9_]+$/;
 /** What a step can do in the app besides its text; a timer counts 1-60 minutes. */
-export type StepAction = 'parking' | 'diary' | `timer:${number}`;
-const STEP_ACTION = /^(parking|diary|timer:([1-9]|[1-5]\d|60))$/;
+export type StepAction = 'diary' | `timer:${number}`;
+const STEP_ACTION = /^(diary|timer:([1-9]|[1-5]\d|60))$/;
 
 export const scenarioTitleKey = (id: string, variant: Variant): string => `scenario.${id}.${variant}.title`;
 export const scenarioStepKey = (id: string, variant: Variant, step: string): string => `scenario.${id}.${variant}.step.${step}`;

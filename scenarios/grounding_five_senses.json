@@ -3,8 +3,7 @@
   "goal": "body",
   "for": "self",
   "intent": {
-    "calmLow": true,
-    "openThoughts": true
+    "calmLow": true
   },
   "triggers": {
     "concepts": [

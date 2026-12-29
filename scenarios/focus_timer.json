@@ -2,9 +2,7 @@
   "id": "focus_timer",
   "goal": "redirect",
   "for": "self",
-  "intent": {
-    "openThoughts": true
-  },
+  "intent": {},
   "triggers": {
     "concepts": [
       "impatience",
