@@ -10,7 +10,7 @@ activation:
 ---
 # When kids push you to the edge
 
-Feeling frustrated with your children does not make you a bad parent. It is one of the most common feelings of family life, and it usually grows when you are tired, rushed or alone with it.
+Feeling frustrated with your children does not make you a bad parent. It is one of the most common emotions of family life, and it usually grows when you are tired, rushed or alone with it.
 
 ## What tends to help
 

@@ -10,7 +10,7 @@ activation:
 ---
 # Keď ťa deti privedú na hranu
 
-Že ťa deti frustrujú, ešte neznamená, že si zlý rodič. Je to jeden z najbežnejších pocitov rodinného života a rastie, keď si unavený, v zhone alebo na to sám.
+Že ťa deti frustrujú, ešte neznamená, že si zlý rodič. Je to jedna z najbežnejších emócií rodinného života a rastie, keď si unavený, v zhone alebo na to sám.
 
 ## Čo zvykne pomôcť
 
