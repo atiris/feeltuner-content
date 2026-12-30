@@ -85,7 +85,7 @@ export const VALUES = [
 ] as const;
 
 /** The record types beside feelings; `mind` is the plain feeling entry. */
-export const RECORD_KINDS = ['body', 'partner', 'people', 'day', 'intimate'] as const;
+export const RECORD_KINDS = ['body', 'partner', 'people', 'needs', 'day', 'intimate'] as const;
 
 /** The languages every content text exists in. */
 export const LANGS = ['en', 'sk'] as const;
