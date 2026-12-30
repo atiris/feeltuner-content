@@ -175,8 +175,7 @@ exists, the label is the nearest native word and the gloss carries the nuance:
 | `felt_overlooked` | Overlooked | Prehliadli ma | gender-free |
 | `felt_misunderstood` | Misunderstood | Nerozumejú mi | gender-free |
 | `betrayed` | Betrayed | Zradili ma | gender-free |
-| body states | Tired, Hungry, Overloaded, Restless | Únava, Hlad, Zahltenie, Nepokoj v tele | nouns instead of gendered adjectives |
-| `need_heard` | Need to be heard | Potrebujem sa vyrozprávať | the natural phrase for wanting a listener |
+| body states | Content, Rested, Tired, Hungry, Overloaded, Restless | Spokojnosť, Oddýchnuté, Únava, Hlad, Zahltenie, Nepokoj v tele | nouns instead of gendered adjectives |
 | blend `sublime` | Sublime | Posvätná hrôza | the Slovak idiom for wonder mixed with fear |
 | blend `spur` | Spur | Hnací motor | "ostroha" is not used figuratively |
 

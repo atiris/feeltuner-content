@@ -109,10 +109,8 @@ export const MAX_DEPTH = 4;
 /** Children one parent may have: never a lone child, at most one screen at 390 px. */
 export const CHILDREN = { min: 2, max: 12 } as const;
 
-export type BodyKind = 'body' | 'need';
 export interface BodyState {
   id: string;
-  kind: BodyKind;
 }
 
 /**
@@ -558,10 +556,6 @@ export function modelErrors(m: Model): string[] {
   const sections: readonly string[] = [...FAMILY_IDS, 'body'];
   if (m.ring.length !== sections.length || !sections.every((s) => m.ring.includes(s as RingSection)))
     err('ring must hold every family and "body" once');
-
-  for (const b of m.bodyStates) {
-    if (b.kind !== 'body' && b.kind !== 'need') err(`body state "${b.id}": unknown kind`);
-  }
 
   for (const [aud, id] of Object.entries(m.roots)) {
     const q = m.questions.find((x) => x.id === id);

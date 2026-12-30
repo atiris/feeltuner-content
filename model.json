@@ -218,14 +218,13 @@
   ],
   "ring": ["threat", "obstacle", "rejection", "social", "loss", "body", "calm", "connection", "approach", "mixed"],
   "bodyStates": [
-    { "id": "tired", "kind": "body" },
-    { "id": "hungry", "kind": "body" },
-    { "id": "unwell", "kind": "body" },
-    { "id": "overloaded", "kind": "body" },
-    { "id": "restless", "kind": "body" },
-    { "id": "need_heard", "kind": "need" },
-    { "id": "need_space", "kind": "need" },
-    { "id": "need_closeness", "kind": "need" }
+    { "id": "content" },
+    { "id": "rested" },
+    { "id": "tired" },
+    { "id": "hungry" },
+    { "id": "unwell" },
+    { "id": "overloaded" },
+    { "id": "restless" }
   ],
   "roots": { "adult": "pleasant", "kid": "kid_weather" },
   "basic": ["joy", "calm", "in_between", "out_of_sorts", "sadness", "fear", "anger", "disgust"],
