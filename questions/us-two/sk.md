@@ -6,17 +6,17 @@ partner: true
 default: true
 ---
 Čo drobné robím, čo na mne oceňuješ?
-Kedy si sa za posledný mesiac cítil mne najbližšie?
+Ktorá chvíľa za posledný mesiac ťa so mnou najviac zblížila?
 Čo by spravilo naše večery lepšími?
 Akú chvíľu z našich začiatkov máš v pamäti s láskou?
 Čo potrebuješ odo mňa, keď máš ťažký deň?
-V čom sme ako pár dobrí?
-Čo by si chcel, aby sme spolu vyskúšali?
+V čom je náš pár silný?
+Čo máš chuť so mnou vyskúšať?
 Ako chceš, aby sa ti poďakovalo?
-Čo ti pomáha cítiť sa vypočutý, keď sa rozprávame?
-Aký náš malý rituál by si chcel zachovať?
-Kedy si pri mne najviac sám sebou?
-Čo si mi chcel povedať, ale nenašiel si moment?
-Čo si sa o mne tento rok naučil?
+Čo ti pri rozhovore dáva pocit, že ťa naozaj počujem?
+Aký náš malý rituál ti stojí za zachovanie?
+Kedy pri mne najviac cítiš, že nemusíš nič hrať?
+Čo mi chceš povedať, ale ešte na to neprišla chvíľa?
+Čo nové o mne vieš vďaka tomuto roku?
 Ako by vyzeral náš dokonalý lenivý deň?
-Čo by som tento týždeň mohol spraviť, aby sa ti žilo ľahšie?
+Čím ti tento týždeň môžem uľahčiť život?

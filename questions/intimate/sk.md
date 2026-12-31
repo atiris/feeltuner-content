@@ -6,18 +6,18 @@ partner: true
 intimate: true
 default: true
 ---
-Čo ti dáva pocit, že ťa niekto túži?
+Čo ti dáva pocit, že po tebe niekto túži?
 Aký dotyk ti teraz robí najlepšie?
-Čo by si chcel, aby sme skúsili pomalšie?
+Čo máš chuť skúsiť pomalšie?
 Kedy sa so mnou v posteli cítiš najuvoľnenejšie?
-Čo by si chcel, aby som sa ťa pýtala častejšie?
+Na čo sa ťa mám pýtať častejšie?
 Aká nálada alebo prostredie ti pomáha cítiť blízkosť?
 Na ktorý náš moment spomínaš s láskou?
-Čo ti pomáha odložiť stres skôr, než sme si blízki?
-Ako sa rád rozprávaš o tom, čo nás teší?
-Čo by si chcel jemne zmeniť?
-Ako rád začínaš a ako chceš, aby som začínala ja?
-Čo potrebuješ potom, aby si sa cítil blízko?
+Čo ti pomáha odložiť stres skôr, než sa zblížime?
+Ako ti vyhovuje rozprávať sa o tom, čo nás teší?
+Čo ti napadá jemne zmeniť?
+Ako ti vyhovuje začínať a ako mám začínať ja?
+Čo potrebuješ potom, aby blízkosť pokračovala?
 Čo nové ťa láka a ako by sme to mohli skúsiť bezpečne?
-Ako rád povieš nie alebo teraz nie a ako mám reagovať?
+Ako ti je najľahšie povedať nie alebo teraz nie a ako mám reagovať?
 Čo by spravilo náš spoločný čas nenáhlivým?
