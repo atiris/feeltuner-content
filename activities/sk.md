@@ -324,7 +324,7 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Opýtaj sa: „Čo by ti dnes dobre padlo odo mňa počuť?“ A povedz to po svojom.
+- Opýtaj sa: „Čo by ti dnes dobre padlo počuť odo mňa?“ A povedz to po svojom.
 
 ## words-one-sentence
 title: Jedna veta o dnešku
@@ -346,7 +346,7 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Pomenuj jednu vlastnosť, ktorú si na svojej polovičke vážiš a ktorá nesúvisí s úlohami.
+- Pomenuj jednu vlastnosť, ktorú si na svojej polovičke vážiš a ktorá nesúvisí s povinnosťami.
 
 ## words-note
 title: Lístok na nečakanom mieste
@@ -357,7 +357,7 @@ effort: 1
 place: home
 spice: 0
 tip: true
-- Napíš dva riadky na papierik a nechaj ho tam, kde naň vaša druhá polovica narazí.
+- Napíš dva riadky na papierik a nechaj ho tam, kde naň tvoja polovička narazí.
 
 ## words-letter
 title: List o troch chvíľach hrdosti
@@ -368,7 +368,7 @@ effort: 3
 place: home
 spice: 0
 tip: true
-- Napíš stranu o troch chvíľach, pri ktorých cítiš hrdosť na svoju polovičku. Odovzdaj ju v pokojnej chvíli.
+- Napíš list na jednu stranu o troch chvíľach, ktoré v tebe vzbudili hrdosť na tvoju polovičku. Odovzdaj ho v pokojnej chvíli.
 
 ## words-from-others
 title: Milé slová od blízkych
@@ -379,10 +379,10 @@ effort: 3
 place: anywhere
 spice: 0
 tip: true
-- Popros dvoch blízkych ľudí o jednu milú vetu a spoj ich do jedného odkazu.
+- Popros dvoch ľudí, ktorí majú tvoju polovičku radi, o jednu milú vetu. Obe vety spoj do jedného odkazu.
 
 ## ask-time-together
-title: Opýtaj sa, aký čas spolu pomôže
+title: Opýtaj sa, ako stráviť spoločný čas
 need: time_together
 who: couple
 minutes: 3
@@ -390,7 +390,7 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Opýtaj sa: „Čo by ti dnes spolu so mnou dobre padlo?“
+- Opýtaj sa: „Čo by sme mohli robiť spolu, keď si nájdeme chvíľu?“
 
 ## time-together-one-cup
 title: Šálka bez telefónu
@@ -401,10 +401,10 @@ effort: 1
 place: home
 spice: 0
 tip: true
-- Odlož telefón do inej miestnosti a posedte si spolu pri jednej šálke.
+- Odlož telefón do inej miestnosti a poseďte si spolu pri šálke čaju alebo kávy.
 
 ## time-together-on-your-mind
-title: Opýtaj sa, čo sa honí hlavou
+title: Opýtaj sa a počkaj na odpoveď
 need: time_together
 who: couple
 minutes: 5
@@ -423,7 +423,7 @@ effort: 1
 place: outside
 spice: 0
 tip: true
-- Odprevaď svoju polovičku kúsok cestou, ktorou aj tak treba ísť.
+- Keď sa tvoja polovička niekam chystá, ponúkni sa, že pôjdete kúsok cesty spolu.
 
 ## time-together-half-day
 title: Voľné popoludnie pre vás dvoch
@@ -434,7 +434,7 @@ effort: 3
 place: anywhere
 spice: 0
 tip: true
-- Priprav pol dňa len pre vás dvoch aj s postaraním o deti a domácnosť. Potom to ponúkni.
+- Naplánuj pol dňa len pre vás dvoch a vopred zariaď deti aj domácnosť. Potom to ponúkni.
 
 ## time-together-weekly-hour
 title: Jedna hodina týždenne počas mesiaca
@@ -456,10 +456,10 @@ effort: 1
 place: home
 spice: 0
 tip: true
-- Opýtaj sa: „Pomôže objatie, poškrabkanie na chrbte, alebo teraz nič?“ Každá odpoveď je v poriadku.
+- Opýtaj sa: „Pomohlo by ti objatie, masáž ramien, alebo teraz radšej nič?“ Každá odpoveď je v poriadku.
 
 ## touch-long-hug
-title: Objatie s koncom podľa druhej strany
+title: Objatie tak dlho, ako treba
 need: touch
 who: couple
 minutes: 1
@@ -467,10 +467,10 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Ponúkni objatie a nechaj na druhej strane, kedy sa skončí.
+- Ponúkni objatie a nechaj na svojej polovičke, kedy sa skončí.
 
 ## touch-shoulders
-title: Krátke pomasírovanie ramien
+title: Krátka masáž ramien
 need: touch
 who: couple
 minutes: 5
@@ -481,7 +481,7 @@ tip: true
 - Ponúkni pár minút masáže ramien a opýtaj sa, aký silný tlak je príjemný.
 
 ## touch-side-by-side
-title: Posedieť si tesne vedľa seba
+title: Tesne vedľa seba
 need: touch
 who: couple
 minutes: 5
@@ -489,7 +489,7 @@ effort: 1
 place: home
 spice: 0
 tip: true
-- Sadnite si tak, aby ste sa dotýkali, hoci každý robí svoje. Len ak je to príjemné.
+- Sadnite si tak, aby ste sa dotýkali, aj keď si každý robí svoje. Len ak je to obom príjemné.
 
 ## touch-unhurried-massage
 title: Masáž bez náhlenia
@@ -500,10 +500,10 @@ effort: 3
 place: home
 spice: 0
 tip: true
-- Najprv sa opýtaj, či je na to chuť. Potom priprav teplú a tichú polhodinu masáže.
+- Najprv sa opýtaj, či by masáž dobre padla. Potom si na ňu vyhraď pol hodiny v teple a tichu.
 
 ## touch-learn-likes
-title: Objaviť príjemné dotyky
+title: Ktoré dotyky sú príjemné
 need: touch
 who: couple
 minutes: 30
@@ -511,10 +511,10 @@ effort: 3
 place: home
 spice: 0
 tip: true
-- Skúste spolu pár druhov dotyku. Nech zaznie, ktoré sú príjemné a ktoré nie, a zapamätaj si to.
+- Skúste spolu pár druhov dotyku. Pýtaj sa, ktoré sú príjemné a ktoré nie, a zapamätaj si to.
 
 ## ask-help
-title: Opýtaj sa, čo odľahčí deň
+title: Opýtaj sa, čo uľahčí deň
 need: help
 who: couple
 minutes: 3
@@ -522,10 +522,10 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Opýtaj sa: „Čo by ti dnes odľahčilo deň?“ A urob práve to.
+- Opýtaj sa: „Čo by ti dnes uľahčilo deň?“ A urob práve to.
 
 ## help-quiet-job
-title: Jedna drobnosť bez oznamovania
+title: Jedna drobnosť bez veľkých rečí
 need: help
 who: couple
 minutes: 5
@@ -533,10 +533,10 @@ effort: 1
 place: home
 spice: 0
 tip: true
-- Urob jednu vec, ktorú zvyčajne robí druhá strana, a neoznamuj to.
+- Urob jednu vec, ktorú zvyčajne robí tvoja polovička, a nerob okolo toho rozruch.
 
 ## help-bring-drink
-title: Priniesť niečo na pitie
+title: Niečo na pitie
 need: help
 who: couple
 minutes: 3
@@ -547,7 +547,7 @@ tip: true
 - Prines pohár vody alebo čaj bez toho, aby ťa o to niekto prosil.
 
 ## help-clear-space
-title: Upratané jedno miesto
+title: Jedno upratané miesto
 need: help
 who: couple
 minutes: 5
@@ -555,10 +555,10 @@ effort: 1
 place: home
 spice: 0
 tip: true
-- Uprac jedno malé miesto, ktoré vaša druhá polovica používa, napríklad stôl alebo predsieň.
+- Uprac jedno malé miesto, ktoré tvoja polovička používa, napríklad stôl alebo predsieň.
 
 ## help-whole-matter
-title: Celá jedna oblasť na týždeň
+title: Jedna celá oblasť na týždeň
 need: help
 who: couple
 minutes: 60
@@ -566,7 +566,7 @@ effort: 3
 place: home
 spice: 0
 tip: true
-- Prevezmi na týždeň jednu celú oblasť aj s tým, že si všímaš, čo treba, a plánuješ to.
+- Vezmi si na týždeň na starosť jednu celú oblasť, napríklad nákupy. Aj s plánovaním a myslením na to, čo treba.
 
 ## help-postponed-task
 title: Odkladaná úloha
@@ -591,7 +591,7 @@ tip: true
 - Opýtaj sa: „Aká maličkosť by ti dnes urobila radosť?“
 
 ## gifts-attention-photo
-title: Fotka, pri ktorej myslíš na vás
+title: Fotka, ktorá povie: myslím na teba
 need: gifts_attention
 who: couple
 minutes: 2
@@ -599,7 +599,7 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Pošli fotku niečoho, pri čom ti napadne tvoja polovička.
+- Pošli fotku niečoho, čo ti pripomenulo tvoju polovičku.
 
 ## gifts-attention-small-find
 title: Drobnosť z prechádzky
@@ -610,10 +610,10 @@ effort: 1
 place: outside
 spice: 0
 tip: true
-- Vezmi niečo pekné, list, kamienok alebo kvet, a daruj to.
+- Prines z prechádzky niečo pekné, napríklad kamienok, farebný list alebo kvet.
 
 ## gifts-attention-yesterday
-title: Opýtať sa na včerajšiu starosť
+title: Otázka na včerajšiu starosť
 need: gifts_attention
 who: couple
 minutes: 3
@@ -621,7 +621,7 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Opýtaj sa, ako dopadlo to, čo včera trápilo.
+- Opýtaj sa, ako dopadla vec, ktorá tvoju polovičku včera trápila.
 
 ## gifts-attention-handmade
 title: Darček vlastnými rukami
@@ -632,7 +632,7 @@ effort: 3
 place: home
 spice: 0
 tip: true
-- Vyrob vlastnými rukami maličkosť, napríklad pozdrav, záložku alebo pohár niečoho dobrého, a daruj ju.
+- Vyrob maličkosť, napríklad pozdrav, záložku alebo domáci džem, a daruj ju.
 
 ## gifts-attention-remembered
 title: Večer podľa dávnej zmienky
@@ -643,10 +643,10 @@ effort: 3
 place: home
 spice: 0
 tip: true
-- Priprav večer okolo maličkosti, ktorá zaznela pred týždňami.
+- Spomeň si na niečo, o čom bola pred pár týždňami reč, a priprav podľa toho večer.
 
 ## ask-closeness
-title: Opýtaj sa, čo priblíži
+title: Opýtaj sa, čo vás dnes zblíži
 need: closeness
 who: couple
 minutes: 3
@@ -665,7 +665,7 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Povedz jednu vec zo svojho dňa, ktorú nehovoríš hocikomu.
+- Povedz jednu vec zo svojho dňa, ktorú nepovieš hocikomu.
 
 ## closeness-curious-question
 title: Zvedavá otázka a ešte jedna
@@ -687,10 +687,10 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Pripomeň vtip, ktorému rozumiete len vy dvaja.
+- Pripomeň vtip, ktorému nerozumie nikto okrem vás.
 
 ## closeness-hopes
-title: Tichá hodina o nádejach
+title: Pokojná hodina o prianiach
 need: closeness
 who: couple
 minutes: 60
@@ -709,10 +709,10 @@ effort: 3
 place: home
 spice: 0
 tip: true
-- Zapíš si, ako si pamätáš vaše zblíženie, a prečítaj to nahlas.
+- Napíš, ako ste sa podľa teba zblížili, a prečítaj to svojej polovičke.
 
 ## ask-romance
-title: Opýtaj sa, čo poteší srdce
+title: Opýtaj sa, čo by bolo romantické
 need: romance
 who: couple
 minutes: 3
@@ -720,7 +720,7 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Opýtaj sa: „Čo malé by z dneška urobilo náš deň?“
+- Opýtaj sa: „Aká maličkosť by z dnešného dňa spravila náš deň?“
 
 ## romance-invitation
 title: Pozvanie na dnešný večer
@@ -742,7 +742,7 @@ effort: 1
 place: home
 spice: 0
 tip: true
-- Prestaň na chvíľu s tým, čo robíš, a privítaj sa poriadnym bozkom.
+- Nechaj na chvíľu všetko tak a privítaj svoju polovičku poriadnym bozkom.
 
 ## romance-your-song
 title: Vaša pieseň
@@ -808,7 +808,7 @@ effort: 3
 place: home
 spice: 0
 tip: true
-- Prevezmi na celé popoludnie všetko, aby nebolo treba nič riešiť.
+- Prevezmi na celé popoludnie všetko, aby tvoja polovička nemusela nič riešiť.
 
 ## ask-heard
 title: Opýtaj sa: počúvať, alebo pomôcť?
@@ -830,10 +830,10 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Skôr než odpovieš, povedz vlastnými slovami, čo zaznelo, a opýtaj sa, či to sedí.
+- Skôr než odpovieš, povedz vlastnými slovami, ako tomu rozumieš, a opýtaj sa, či to sedí.
 
 ## heard-turn-to-them
-title: Odlož a otoč sa
+title: Odlož všetko a počúvaj
 need: heard
 who: couple
 minutes: 5
@@ -841,10 +841,10 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Odlož, čo máš v rukách, a počas rozprávania venuj celú pozornosť.
+- Odlož, čo máš v rukách, a venuj rozhovoru celú pozornosť.
 
 ## heard-one-more
-title: Opýtaj sa, či je toho viac
+title: Opýtaj sa, či je ešte niečo
 need: heard
 who: couple
 minutes: 5
@@ -852,7 +852,7 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Keď nastane ticho, opýtaj sa: „Je toho ešte viac?“ A počkaj.
+- Keď nastane ticho, opýtaj sa: „Je ešte niečo, čo mi chceš povedať?“ A počkaj.
 
 ## heard-twenty-minutes
 title: Dvadsať pokojných minút
@@ -863,10 +863,10 @@ effort: 3
 place: home
 spice: 0
 tip: true
-- Nech si druhá strana vyberie tému. Počúvaj dvadsať minút bez obhajovania a opravovania.
+- Nechaj svoju polovičku vybrať tému a dvadsať minút len počúvaj. Bez obhajovania sa a bez hotových riešení.
 
 ## heard-come-back
-title: Vrátiť sa o deň
+title: Vráť sa k tomu na druhý deň
 need: heard
 who: couple
 minutes: 10
@@ -874,10 +874,10 @@ effort: 3
 place: anywhere
 spice: 0
 tip: true
-- O deň sa opýtaj, ako je to teraz s tým, o čom bola reč.
+- Na druhý deň sa opýtaj, ako to vyzerá s tým, o čom bola reč.
 
 ## ask-fun
-title: Opýtaj sa, čo zabaví
+title: Opýtaj sa, čo by vás zabavilo
 need: fun
 who: couple
 minutes: 3
@@ -907,7 +907,7 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Obaja nakreslite to isté zviera za dve minúty a porovnajte si ho.
+- Nakreslite každý to isté zviera za dve minúty a obrázky si porovnajte.
 
 ## fun-one-song-dance
 title: Tanec na jednu pieseň
@@ -929,7 +929,7 @@ effort: 3
 place: home
 spice: 0
 tip: true
-- Priprav desať otázok o vašom spoločnom živote a zahrajte si ich pri niečom dobrom.
+- Priprav desať otázok o vašom spoločnom živote a zahrajte si kvíz pri niečom dobrom.
 
 ## fun-mystery-outing
 title: Tajný výlet zadarmo
@@ -951,10 +951,10 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Opýtaj sa: „Pomôže, ak budem len nablízku?“
+- Opýtaj sa: „Mám si k tebe sadnúť, alebo stačí, že som nablízku?“
 
 ## presence-sit-near
-title: Byť vedľa bez veľkých slov
+title: Byť pri sebe bez veľkých slov
 need: presence
 who: couple
 minutes: 5
@@ -962,7 +962,7 @@ effort: 1
 place: home
 spice: 0
 tip: true
-- Posaď sa nablízko a nechaj ticho tak. Nič netreba riešiť.
+- Sadni si nablízko a nechaj ticho tichom. Nič netreba riešiť.
 
 ## presence-small-task-beside
 title: Tichá činnosť v tej istej izbe
@@ -1006,7 +1006,7 @@ effort: 3
 place: home
 spice: 0
 tip: true
-- Presuň svoje plány tak, aby bol ten večer pokojný a patril domovu.
+- Presuň svoje plány a stráv ten večer doma bez náhlenia.
 
 ## ask-reassure
 title: Opýtaj sa, čo upokojí
@@ -1017,10 +1017,10 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Opýtaj sa: „Čo by ti teraz pomohlo počuť?“
+- Opýtaj sa: „Čo by ti teraz pomohlo počuť odo mňa?“
 
 ## reassure-we-are-ok
-title: Povedz, že sme v poriadku
+title: Povedz, že je medzi vami dobre
 need: reassure
 who: couple
 minutes: 2
@@ -1061,10 +1061,10 @@ effort: 3
 place: home
 spice: 0
 tip: true
-- Vypočuj si, čo trápi, a dohodnite sa na jednom malom zvyku, ktorý pomôže.
+- Vypočuj si, čo tvoju polovičku trápi, a dohodnite sa na jednom malom zvyku, ktorý pomôže.
 
 ## reassure-note-box
-title: Krabička lístkov na ťažké dni
+title: Krabička s lístkami na ťažké dni
 need: reassure
 who: couple
 minutes: 60
@@ -1083,7 +1083,7 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Opýtaj sa: „Čo z toho, čo sa ti v poslednom čase podarilo, mám viac vidieť?“
+- Opýtaj sa: „Čo sa ti v poslednom čase podarilo a zaslúži si viac pozornosti?“
 
 ## appreciation-thanks-for-one
 title: Vďaka za samozrejmosť
@@ -1094,10 +1094,10 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Poďakuj za niečo, čo sa deje tak často, že o tom nikto nehovorí.
+- Poďakuj za niečo, čo tvoja polovička robí tak často, že o tom už nikto nehovorí.
 
 ## appreciation-tell-effort
-title: Uznaj námahu
+title: Oceň námahu
 need: appreciation
 who: couple
 minutes: 3
@@ -1105,7 +1105,7 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Nehovor len o výsledku. Povedz: „Vidím, koľko ťa to stálo.“
+- Nehovor len o výsledku. Povedz: „Vidím, koľko námahy ťa to stálo.“
 
 ## appreciation-in-front
 title: Pochvala pred inými
@@ -1116,10 +1116,10 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Povedz o svojej polovičke niečo pekné tak, aby to bolo počuť. Ak to nevadí.
+- Pochváľ svoju polovičku pred inými, keď ste tam spolu. Len ak taká pochvala poteší.
 
 ## appreciation-thanks-list
-title: Zoznam dvadsiatich ďakujem
+title: Dvadsať malých poďakovaní
 need: appreciation
 who: couple
 minutes: 30
@@ -1127,7 +1127,7 @@ effort: 3
 place: home
 spice: 0
 tip: true
-- Zapíš dvadsať maličkostí, za ktoré cítiš vďaku, a odovzdaj ho.
+- Napíš zoznam dvadsiatich maličkostí, za ktoré cítiš vďaku, a odovzdaj ho.
 
 ## appreciation-thank-you-evening
 title: Večer ako poďakovanie
@@ -1138,10 +1138,10 @@ effort: 3
 place: home
 spice: 0
 tip: true
-- Priprav obľúbené jedlo a pri stole povedz, za čo ďakuješ.
+- Priprav obľúbené jedlo svojej polovičky a pri stole povedz, za čo ďakuješ.
 
 ## ask-fairness
-title: Opýtaj sa, čo môžeš prevziať z hlavy
+title: Opýtaj sa, na čo môžeš myslieť ty
 need: fairness
 who: couple
 minutes: 3
@@ -1149,10 +1149,10 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Opýtaj sa: „Čo nosíš v hlave a ja to môžem prevziať?“
+- Opýtaj sa: „Na čo všetko musíš myslieť a čo z toho môžem prevziať ja?“
 
 ## fairness-running-out
-title: Jedna vec, ktorá dochádza
+title: Jedna vec, ktorá sa míňa
 need: fairness
 who: couple
 minutes: 5
@@ -1160,7 +1160,7 @@ effort: 1
 place: home
 spice: 0
 tip: true
-- Všimni si jednu vec, ktorá dochádza, a postaraj sa o ňu.
+- Všimni si, čo sa doma míňa, a pripíš to na nákupný zoznam.
 
 ## fairness-shared-list
 title: Pozri sa na spoločný zoznam
@@ -1171,7 +1171,7 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Skontroluj spoločný zoznam a niečo z neho zober skôr, než o tom padne reč.
+- Pozri si spoločný zoznam a niečo si z neho vezmi skôr, než o tom padne reč.
 
 ## fairness-small-routine
 title: Malá rutina na tento týždeň
@@ -1182,7 +1182,7 @@ effort: 1
 place: home
 spice: 0
 tip: true
-- Povedz, ktorú drobnú opakujúcu sa vec beriem tento týždeň na seba.
+- Povedz, ktorú drobnú pravidelnú vec si tento týždeň berieš na starosť.
 
 ## fairness-who-holds-what
 title: Kto má čo na starosti
@@ -1193,7 +1193,7 @@ effort: 3
 place: home
 spice: 0
 tip: true
-- Spíšte si, kto na čo myslí, a jednu vec si natrvalo vezmi.
+- Spíšte si, kto na čo myslí, a jednu z tých vecí si natrvalo vezmi na starosť.
 
 ## fairness-next-event
 title: Celé plánovanie ďalšej akcie
@@ -1204,4 +1204,4 @@ effort: 3
 place: home
 spice: 0
 tip: true
-- Vezmi si na starosť celé plánovanie ďalšej oslavy alebo výletu, nielen kúsok.
+- Vezmi si na starosť celé plánovanie najbližšej oslavy alebo výletu, nielen jeho časť.

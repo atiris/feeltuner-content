@@ -423,7 +423,7 @@ effort: 1
 place: outside
 spice: 0
 tip: true
-- Walk with them a part of the way they are going anyway.
+- When they are going somewhere, offer to walk part of the way together.
 
 ## time-together-half-day
 title: Arrange a free half day
@@ -547,7 +547,7 @@ tip: true
 - Bring them water or tea without being asked.
 
 ## help-clear-space
-title: Clear one spot that bothers them
+title: Clear one spot they use
 need: help
 who: couple
 minutes: 5
@@ -907,7 +907,7 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Each draws the same animal in two minutes and you compare.
+- Each of you draws the same animal in two minutes, then you compare.
 
 ## fun-one-song-dance
 title: Dance to one song
@@ -951,7 +951,7 @@ effort: 1
 place: anywhere
 spice: 0
 tip: true
-- Ask: "Would it help if I just stayed near?"
+- Ask: "Shall I sit with you, or is it enough that I am near?"
 
 ## presence-sit-near
 title: Sit near without talking much
@@ -1141,7 +1141,7 @@ tip: true
 - Cook a favourite meal and say at the table what the thanks is for.
 
 ## ask-fairness
-title: Ask what is on their mind to remember
+title: Ask what you could keep in mind instead
 need: fairness
 who: couple
 minutes: 3
@@ -1152,7 +1152,7 @@ tip: true
 - Ask: "What are you keeping in your head that I could take over?"
 
 ## fairness-running-out
-title: Deal with one thing running out
+title: Spot one thing running out
 need: fairness
 who: couple
 minutes: 5
@@ -1160,7 +1160,7 @@ effort: 1
 place: home
 spice: 0
 tip: true
-- Notice one thing that is running out and take care of it.
+- Notice one thing that is running out and put it on the shopping list.
 
 ## fairness-shared-list
 title: Look at the shared list first
