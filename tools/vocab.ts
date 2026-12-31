@@ -57,6 +57,16 @@ export type Play = (typeof PLAYS)[number];
 /** The mechanics whose players write everything themselves, so they have no cards. */
 export const PLAYS_WITHOUT_CARDS: readonly Play[] = ['hidden'];
 
+/**
+ * What the one who sees a `secret-card` does with it: draws it on the other's skin, strokes the weather they
+ * picked, acts a feeling, or explains a word without the forbidden ones.
+ */
+export const DEALS = ['draw', 'weather', 'act', 'words'] as const;
+export type Deal = (typeof DEALS)[number];
+
+/** A feeling nobody is asked to act. */
+export const UNACTED_FEELINGS: readonly string[] = ['panic', 'shame', 'grief'];
+
 /** The simple drawings a `secret-card` can show, each easy to draw with a finger. */
 export const CARD_SHAPES = [
   'circle',
@@ -79,6 +89,10 @@ export const CARD_SHAPES = [
   'spiral',
   'zigzag',
   'ladder',
+  'rain',
+  'wind',
+  'snow',
+  'rainbow',
 ] as const;
 export type CardShape = (typeof CARD_SHAPES)[number];
 

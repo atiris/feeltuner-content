@@ -310,9 +310,54 @@ effort: 1
 place: anywhere
 spice: 0
 play: secret-card
+deal: draw
 - Komu sa bude kresliť, vyberie si chrbát, dlaň alebo predlaktie. Alebo povie „Dnes nie“.
 - Druhý potajomky uvidí kartu a nakreslí ju tam prstom.
 - Prvý háda. Potom sa vymeňte.
+- Stop platí vždy.
+
+## feeling-charades
+title: Pocitová pantomíma
+groups: fun
+who: family
+minutes: 15
+effort: 1
+place: anywhere
+spice: 0
+play: secret-card
+deal: act
+- Jeden potajomky uvidí pocit a predvedie ho bez slov.
+- Ostatní hádajú.
+- Potom môže povedať, kedy ten pocit prišiel. Vynechať to je v poriadku.
+- Telefón podajte ďalšiemu.
+
+## forbidden-word
+title: Zakázané slovo
+groups: fun
+who: family, friends
+minutes: 10
+effort: 1
+place: anywhere
+spice: 0
+play: secret-card
+deal: words
+- Jeden vysvetlí slovo bez troch slov, ktoré sú pod ním.
+- Ostatní hádajú spolu.
+- Máte minútu. Potom vysvetľuje ďalší.
+
+## back-weather
+title: Počasie na chrbte
+groups: touch
+who: family, couple
+minutes: 5
+effort: 1
+place: anywhere
+spice: 0
+play: secret-card
+deal: weather
+- Komu sa bude kresliť, vyberie počasie. Alebo povie „Dnes nie“.
+- Druhý uvidí ťahy a urobí to počasie na jeho chrbte.
+- Namiesto ruky môže hrať plyšová hračka.
 - Stop platí vždy.
 
 ## ask-words

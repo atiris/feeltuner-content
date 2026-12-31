@@ -310,9 +310,54 @@ effort: 1
 place: anywhere
 spice: 0
 play: secret-card
+deal: draw
 - The one to be touched picks the back, the palm or the forearm. Or says "Not today".
 - The other sees a card in secret and draws it there with a finger.
 - The first one guesses. Then swap.
+- Stop always holds.
+
+## feeling-charades
+title: Feeling charades
+groups: fun
+who: family
+minutes: 15
+effort: 1
+place: anywhere
+spice: 0
+play: secret-card
+deal: act
+- One sees a feeling in secret and acts it without words.
+- The others guess.
+- Then the actor may say when they felt it. Passing is fine.
+- Pass the phone to the next one.
+
+## forbidden-word
+title: Forbidden word
+groups: fun
+who: family, friends
+minutes: 10
+effort: 1
+place: anywhere
+spice: 0
+play: secret-card
+deal: words
+- One explains a word without the three words under it.
+- All the others guess together.
+- You have one minute. Then the next one explains.
+
+## back-weather
+title: Back weather
+groups: touch
+who: family, couple
+minutes: 5
+effort: 1
+place: anywhere
+spice: 0
+play: secret-card
+deal: weather
+- The one to be touched picks the weather. Or says "Not today".
+- The other sees the strokes and makes that weather on their back.
+- A soft toy may play instead of a hand.
 - Stop always holds.
 
 ## ask-words

@@ -39,7 +39,9 @@ Texts are licensed [CC BY 4.0](LICENSE).
   and none that asks. A tip is an idea, never a duty: no blame, no sex, no danger, no apology, no checking on the partner,
   nothing to buy in an easy one, in Slovak without gendered forms of either person.
 - `activities/cards/<id>/<lang>.md` - the cards of an activity with `play`, one per line, as many in every language (none for `hidden`).
-  A card of `secret-card` may end with ` | <shape>` (`CARD_SHAPES`): it shows as that drawing, and only such cards are played with the family.
+  A `secret-card` names its `deal` (`DEALS`), which sets its cards: `draw` is `word` or `word | <shape>` (`CARD_SHAPES`, the family and a child get only these),
+  `weather` is `name | <shape> | how to stroke` (at least 5), `act` is the id of a feeling of the child vocabulary (not in `UNACTED_FEELINGS`), `words` is
+  `word | three, words, to avoid` with ` | kid` after the easy ones (the family and a child get only these).
 - `safety/<lang>.json` - phrases that show a person may be in danger, see "Serious sentences";
   `safety/fixtures/<lang>.json` their test sentences.
 - `tools/` - the checks (`check.ts`), the model types and validator (`model.ts`), the file

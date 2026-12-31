@@ -57,6 +57,7 @@ import {
   MODEL_KEY_PREFIXES,
   MORE_AREAS,
   PLAYS_WITHOUT_CARDS,
+  UNACTED_FEELINGS,
   RECORD_KINDS,
   RELATIONSHIP_NEEDS,
   SOURCE_TAGS,
@@ -364,18 +365,28 @@ function checkActivities(): void {
 
 /** Every activity played from cards has them in every language, and no cards are left without one. */
 function checkCards(activities: Activity[]): void {
+  const model = json<Model>('model.json');
+  const acted = (id: string): boolean => !UNACTED_FEELINGS.includes(id) && model.concepts.some((c) => c.id === id) && visibleTo(id, 'kid', model);
   const played = activities.filter((a) => a.play && !PLAYS_WITHOUT_CARDS.includes(a.play));
   for (const id of dirs('activities/cards')) if (!played.some((a) => a.id === id)) fail(`activities/cards/${id}`, 'no activity played from cards has this id');
-  for (const { id, play } of played) {
+  for (const { id, deal } of played) {
     const shapes: string[] = [];
     const counts = LANGS.map((lang) => {
       const path = `activities/cards/${id}/${lang}.md`;
       try {
         const cards = parseCards(read(path));
-        if (cards.length < 15) fail(path, 'needs at least 15 cards');
+        // The weathers are picked from a list, the rest are dealt.
+        const least = deal === 'weather' ? 5 : 15;
+        if (cards.length < least) fail(path, `needs at least ${least} cards`);
         if (new Set(cards).size !== cards.length) fail(path, 'repeats a card');
         if (cards.some((c) => c.includes(';'))) fail(path, 'no semicolon in a text for users');
-        if (play === 'secret-card') shapes.push(cards.map((c) => readSecretCard(c).shape ?? '').join());
+        if (deal) {
+          const read = cards.map((c) => readSecretCard(c, deal));
+          // What must be the same in every language: the drawings, the feelings, or how many are for a child.
+          if (deal === 'words') shapes.push(String(read.filter((c) => c.kid).length));
+          else shapes.push(read.map((c) => (deal === 'act' ? c.word : (c.shape ?? ''))).join());
+          if (deal === 'act') for (const { word } of read) if (!acted(word)) fail(path, `${word} is not a feeling to act`);
+        }
         return cards.length;
       } catch (e) {
         fail(path, (e as Error).message);
@@ -383,7 +394,7 @@ function checkCards(activities: Activity[]): void {
       }
     });
     if (new Set(counts).size > 1) fail(`activities/cards/${id}`, 'every language needs the same number of cards');
-    if (new Set(shapes).size > 1) fail(`activities/cards/${id}`, 'the shapes differ between languages');
+    if (new Set(shapes).size > 1) fail(`activities/cards/${id}`, 'the cards differ between languages in more than their words');
   }
 }
 

@@ -1,4 +1,4 @@
-import { ACTIVITY_PLACES, ACTIVITY_WHO, CARD_SHAPES, NEED_GROUPS, PLAYS, TIP_NEEDS, type CardShape, type NeedGroup, type Play, type TipNeed } from './vocab.ts';
+import { ACTIVITY_PLACES, ACTIVITY_WHO, CARD_SHAPES, DEALS, NEED_GROUPS, PLAYS, TIP_NEEDS, type CardShape, type Deal, type NeedGroup, type Play, type TipNeed } from './vocab.ts';
 /**
  * Readers of the content files that are not JSON: articles (`articles/<code>/<lang>.md`)
  * and question categories (`questions/<category>/<lang>.md`). Both are a small front
@@ -102,6 +102,8 @@ export interface Activity {
   spice: number;
   /** The mechanic it is played with. */
   play?: Play;
+  /** With `secret-card`, and only with it. */
+  deal?: Deal;
   /** Only with `turns`: the minutes one talks; without it the listeners ask from the cards. */
   turn?: number;
   /** A tip for the partner: what to do when they share `need`. */
@@ -117,7 +119,7 @@ export interface Activities {
   activities: Activity[];
 }
 
-const ACTIVITY_KEYS = ['title', 'groups', 'who', 'minutes', 'effort', 'place', 'spice', 'play', 'turn', 'tip', 'need'];
+const ACTIVITY_KEYS = ['title', 'groups', 'who', 'minutes', 'effort', 'place', 'spice', 'play', 'turn', 'deal', 'tip', 'need'];
 
 export const TIP_TITLE_MAX = 60;
 /** How many tips a need has of each effort (1 easy, 3 demanding). `space` has fewer: all it takes is to leave room. */
@@ -188,6 +190,8 @@ export function parseActivities(raw: string): Activities {
     if (spice > 0 && who.some((w) => w !== 'couple' && w !== 'alone')) fail('spice is for a couple or one alone');
     if (flat.play !== undefined && !(PLAYS as readonly string[]).includes(flat.play)) fail('unknown play');
     if (flat.turn !== undefined && (flat.play !== 'turns' || !inRange(Number(flat.turn), [1, 10]))) fail('turn is 1 to 10 minutes of the play turns');
+    if ((flat.play === 'secret-card') !== (flat.deal !== undefined)) fail('a secret-card names its deal, nothing else does');
+    if (flat.deal !== undefined && !(DEALS as readonly string[]).includes(flat.deal)) fail('unknown deal');
     if (items.length < 1 || items.length > 4) fail('needs 1 to 4 steps');
     if (tip) {
       if (who.join() !== 'couple' || spice !== 0 || items.length !== 1 || flat.play !== undefined) fail('a tip is for a couple, spice 0, one step, not played');
@@ -205,6 +209,7 @@ export function parseActivities(raw: string): Activities {
       spice,
       ...(flat.play ? { play: flat.play as Play } : {}),
       ...(flat.turn ? { turn: Number(flat.turn) } : {}),
+      ...(flat.deal ? { deal: flat.deal as Deal } : {}),
       ...(tip ? { tip: true as const, need: need! } : {}),
       steps: items,
     });
@@ -215,18 +220,35 @@ export function parseActivities(raw: string): Activities {
 /** The cards of a played activity (`activities/cards/<id>/<lang>.md`), one per line. */
 export const parseCards = (raw: string): string[] => raw.replace(/^\uFEFF/, '').split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
 
-/** A card somebody sees in secret: `<word>`, or `<word> | <shape>` shown as a drawing, for a child who cannot read too. */
+/**
+ * One line of the cards of a `secret-card`, by its deal: `draw` "word" or "word | shape", `weather`
+ * "word | shape | how to stroke", `act` the id of a feeling, `words` "word | three, words, to avoid" with
+ * "| kid" after those for a child.
+ */
 export interface SecretCard {
   word: string;
   shape?: CardShape;
+  how?: string;
+  avoid?: string[];
+  kid?: boolean;
 }
 
-export function readSecretCard(line: string): SecretCard {
-  const [word, shape, ...more] = line.split('|').map((p) => p.trim());
-  if (!word || more.length) throw new Error(`cards: cannot read "${line}"`);
-  if (shape === undefined) return { word };
-  if (!(CARD_SHAPES as readonly string[]).includes(shape)) throw new Error(`cards: unknown shape ${shape}`);
-  return { word, shape: shape as CardShape };
+export function readSecretCard(line: string, deal: Deal): SecretCard {
+  const [word, second, third, ...more] = line.split('|').map((s) => s.trim());
+  const bad = (): never => {
+    throw new Error(`cards: cannot read "${line}"`);
+  };
+  if (!word || more.length) bad();
+  if (deal === 'act') return second === undefined ? { word: word! } : bad();
+  if (deal === 'words') {
+    const avoid = second?.split(',').map((s) => s.trim()).filter(Boolean) ?? [];
+    if (avoid.length !== 3 || (third !== undefined && third !== 'kid')) bad();
+    return { word: word!, avoid, ...(third ? { kid: true } : {}) };
+  }
+  if ((third !== undefined) !== (deal === 'weather') || (deal === 'weather' && !third)) bad();
+  if (second === undefined) return { word: word! };
+  if (!(CARD_SHAPES as readonly string[]).includes(second)) throw new Error(`cards: unknown shape ${second}`);
+  return { word: word!, shape: second as CardShape, ...(third ? { how: third } : {}) };
 }
 
 export interface QuestionCategory {
