@@ -14,6 +14,7 @@ import {
   parseActivities,
   parseCards,
   parseQuestions,
+  readSecretCard,
   safetyErrors,
   safetyFixtureErrors,
   type Article,
@@ -54,6 +55,7 @@ import {
   MAIN_AREAS,
   MODEL_KEY_PREFIXES,
   MORE_AREAS,
+  PLAYS_WITHOUT_CARDS,
   RECORD_KINDS,
   RELATIONSHIP_NEEDS,
   SOURCE_TAGS,
@@ -357,11 +359,12 @@ function checkActivities(): void {
   checkCards(all[0]?.activities ?? []);
 }
 
-/** Every played activity has its cards in every language, and no cards are left without one. */
+/** Every activity played from cards has them in every language, and no cards are left without one. */
 function checkCards(activities: Activity[]): void {
-  const played = activities.filter((a) => a.play).map((a) => a.id);
-  for (const id of dirs('activities/cards')) if (!played.includes(id)) fail(`activities/cards/${id}`, 'no activity with a play has this id');
-  for (const id of played) {
+  const played = activities.filter((a) => a.play && !PLAYS_WITHOUT_CARDS.includes(a.play));
+  for (const id of dirs('activities/cards')) if (!played.some((a) => a.id === id)) fail(`activities/cards/${id}`, 'no activity played from cards has this id');
+  for (const { id, play } of played) {
+    const shapes: string[] = [];
     const counts = LANGS.map((lang) => {
       const path = `activities/cards/${id}/${lang}.md`;
       try {
@@ -369,6 +372,7 @@ function checkCards(activities: Activity[]): void {
         if (cards.length < 15) fail(path, 'needs at least 15 cards');
         if (new Set(cards).size !== cards.length) fail(path, 'repeats a card');
         if (cards.some((c) => c.includes(';'))) fail(path, 'no semicolon in a text for users');
+        if (play === 'secret-card') shapes.push(cards.map((c) => readSecretCard(c).shape ?? '').join());
         return cards.length;
       } catch (e) {
         fail(path, (e as Error).message);
@@ -376,6 +380,7 @@ function checkCards(activities: Activity[]): void {
       }
     });
     if (new Set(counts).size > 1) fail(`activities/cards/${id}`, 'every language needs the same number of cards');
+    if (new Set(shapes).size > 1) fail(`activities/cards/${id}`, 'the shapes differ between languages');
   }
 }
 

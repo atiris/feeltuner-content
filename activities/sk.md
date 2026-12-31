@@ -287,3 +287,30 @@ play: quiet
 - Položte telefón displejom nahor medzi seba. Obrazovka stmavne a vy sa venujte jeden druhému.
 - Každých pár minút sa na nej ukáže malá úloha alebo otázka pre všetkých. Potom sama zmizne.
 - Čo sa vám nehodí, pokojne preskočte.
+
+## secret-noticer
+title: Tajný všímač
+groups: seen
+who: couple, family
+minutes: 5
+effort: 1
+place: anywhere
+spice: 0
+play: hidden
+- Každý potajomky napíše jednu vec, ktorú niekto z vás v poslednom čase urobil a bežne si ju nikto nevšimne. Telefón povie, o kom píšeš.
+- Potom telefón podaj ďalej. Nikto nevidí, čo napísali ostatní.
+- Na konci sa všetko ukáže naraz a čítate nahlas. Kto nechal lístok prázdny, môže to povedať.
+
+## back-drawing
+title: Kresba na chrbte
+groups: touch
+who: couple, family
+minutes: 10
+effort: 1
+place: anywhere
+spice: 0
+play: secret-card
+- Komu sa bude kresliť, vyberie si chrbát, dlaň alebo predlaktie. Alebo povie „Dnes nie“.
+- Druhý potajomky uvidí kartu a nakreslí ju tam prstom.
+- Prvý háda. Potom sa vymeňte.
+- Stop platí vždy.

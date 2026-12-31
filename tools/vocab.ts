@@ -48,8 +48,35 @@ export type NeedGroup = (typeof NEED_GROUPS)[number];
 export const ACTIVITY_WHO = ['couple', 'alone', 'family', 'friends'] as const;
 export const ACTIVITY_PLACES = ['home', 'outside', 'anywhere'] as const;
 /** The mechanics an activity can be played with; without one it is plain steps. */
-export const PLAYS = ['turns', 'quiet'] as const;
+export const PLAYS = ['turns', 'quiet', 'hidden', 'secret-card'] as const;
 export type Play = (typeof PLAYS)[number];
+/** The mechanics whose players write everything themselves, so they have no cards. */
+export const PLAYS_WITHOUT_CARDS: readonly Play[] = ['hidden'];
+
+/** The simple drawings a `secret-card` can show, each easy to draw with a finger. */
+export const CARD_SHAPES = [
+  'circle',
+  'square',
+  'triangle',
+  'heart',
+  'star',
+  'sun',
+  'moon',
+  'cloud',
+  'house',
+  'tree',
+  'flower',
+  'fish',
+  'boat',
+  'snail',
+  'snowman',
+  'umbrella',
+  'smile',
+  'spiral',
+  'zigzag',
+  'ladder',
+] as const;
+export type CardShape = (typeof CARD_SHAPES)[number];
 
 /** The built-in energy sources: what gave (+) or took (-) energy. */
 export const SOURCE_TAGS = [

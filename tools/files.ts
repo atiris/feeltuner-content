@@ -1,4 +1,4 @@
-import { ACTIVITY_PLACES, ACTIVITY_WHO, NEED_GROUPS, PLAYS, type NeedGroup, type Play } from './vocab.ts';
+import { ACTIVITY_PLACES, ACTIVITY_WHO, CARD_SHAPES, NEED_GROUPS, PLAYS, type CardShape, type NeedGroup, type Play } from './vocab.ts';
 /**
  * Readers of the content files that are not JSON: articles (`articles/<code>/<lang>.md`)
  * and question categories (`questions/<category>/<lang>.md`). Both are a small front
@@ -100,7 +100,7 @@ export interface Activity {
   place: (typeof ACTIVITY_PLACES)[number];
   /** 0 innocent - 3 bold, kept under the couple's limit; above 0 only for a couple or one alone. */
   spice: number;
-  /** The mechanic it is played with, from its own cards. */
+  /** The mechanic it is played with. */
   play?: Play;
   /** Only with `turns`: the minutes one talks; without it the listeners ask from the cards. */
   turn?: number;
@@ -182,6 +182,20 @@ export function parseActivities(raw: string): Activities {
 
 /** The cards of a played activity (`activities/cards/<id>/<lang>.md`), one per line. */
 export const parseCards = (raw: string): string[] => raw.replace(/^\uFEFF/, '').split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+
+/** A card somebody sees in secret: `<word>`, or `<word> | <shape>` shown as a drawing, for a child who cannot read too. */
+export interface SecretCard {
+  word: string;
+  shape?: CardShape;
+}
+
+export function readSecretCard(line: string): SecretCard {
+  const [word, shape, ...more] = line.split('|').map((p) => p.trim());
+  if (!word || more.length) throw new Error(`cards: cannot read "${line}"`);
+  if (shape === undefined) return { word };
+  if (!(CARD_SHAPES as readonly string[]).includes(shape)) throw new Error(`cards: unknown shape ${shape}`);
+  return { word, shape: shape as CardShape };
+}
 
 export interface QuestionCategory {
   category: string;

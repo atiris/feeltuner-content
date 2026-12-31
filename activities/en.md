@@ -287,3 +287,30 @@ play: quiet
 - Lay the phone between you, face up. The screen goes dark and the time is yours.
 - Every few minutes it shows a small task or a question for all of you. Then it goes away by itself.
 - Skip whatever does not suit you.
+
+## secret-noticer
+title: Secret noticer
+groups: seen
+who: couple, family
+minutes: 5
+effort: 1
+place: anywhere
+spice: 0
+play: hidden
+- Everybody writes in secret one thing another player did lately that usually goes unnoticed. The phone says who it is about.
+- Then pass the phone on. Nobody sees what the others wrote.
+- At the end everything shows at once and you read it aloud. A blank note can be said instead.
+
+## back-drawing
+title: Back drawing
+groups: touch
+who: couple, family
+minutes: 10
+effort: 1
+place: anywhere
+spice: 0
+play: secret-card
+- The one to be touched picks the back, the palm or the forearm. Or says "Not today".
+- The other sees a card in secret and draws it there with a finger.
+- The first one guesses. Then swap.
+- Stop always holds.
