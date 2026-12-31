@@ -10,7 +10,10 @@
 
 ## cooking-blind
 title: Varenie naslepo
+groups: together, fun, new
+who: couple
 minutes: 45
+effort: 2
 place: home
 spice: 0
 - Vyberte jednoduchý recept z toho, čo máte doma.
@@ -19,7 +22,10 @@ spice: 0
 
 ## drawing-as-one
 title: Kreslenie vo dvojici
+groups: together, new
+who: couple
 minutes: 20
+effort: 1
 place: home
 spice: 0
 - Chyťte spolu jednu ceruzku nad jedným papierom.
@@ -28,7 +34,10 @@ spice: 0
 
 ## shaping-by-touch
 title: Modelovanie hmatom
+groups: touch, new, fun
+who: couple
 minutes: 30
+effort: 2
 place: home
 spice: 0
 - Vezmite hlinu alebo cesto.
@@ -37,7 +46,10 @@ spice: 0
 
 ## shared-playlist
 title: Spoločný playlist
+groups: ours, together
+who: couple
 minutes: 30
+effort: 1
 place: home
 spice: 0
 - Každý pridá tri piesne, ktoré mu pripomínajú niečo, čo ste zažili spolu.
@@ -46,7 +58,10 @@ spice: 0
 
 ## photo-stories
 title: Staré fotky
+groups: ours, seen
+who: couple
 minutes: 45
+effort: 1
 place: home
 spice: 0
 - Každý vyberie päť starých fotiek, vytlačených alebo v telefóne.
@@ -55,7 +70,10 @@ spice: 0
 
 ## blanket-fort
 title: Bunker z diek
+groups: fun, rest
+who: couple
 minutes: 40
+effort: 2
 place: home
 spice: 0
 - Zo stoličiek, diek a vankúšov postavte bunker.
@@ -64,7 +82,10 @@ spice: 0
 
 ## map-of-wishes
 title: Mapa želaní
+groups: ours, heard
+who: couple
 minutes: 40
+effort: 2
 place: home
 spice: 0
 - Pripravte si veľký papier a perá.
@@ -73,7 +94,10 @@ spice: 0
 
 ## story-by-turns
 title: Príbeh na striedačku
+groups: fun, together
+who: couple
 minutes: 20
+effort: 1
 place: home
 spice: 0
 - Jeden začne príbeh jedinou vetou.
@@ -82,7 +106,10 @@ spice: 0
 
 ## kitchen-dance
 title: Tanec v kuchyni
+groups: fun, romance, touch
+who: couple
 minutes: 20
+effort: 1
 place: home
 spice: 0
 - Odsuňte stoličky a stlmte svetlo.
@@ -91,7 +118,10 @@ spice: 0
 
 ## teach-me
 title: Nauč ma niečo
+groups: seen, new
+who: couple
 minutes: 40
+effort: 1
 place: home
 spice: 0
 - Každý vyberie maličkosť, ktorú ovláda a druhý nie: uzol, tanečný krok, vetu v cudzom jazyku.
@@ -100,7 +130,10 @@ spice: 0
 
 ## letters-to-later
 title: List do budúcnosti
+groups: ours, reassure
+who: couple
 minutes: 30
+effort: 2
 place: home
 spice: 0
 - Každý napíše krátky list pre vás dvoch, ktorý si prečítate o rok.
@@ -109,7 +142,10 @@ spice: 0
 
 ## evening-walk
 title: Prechádzka bez cieľa
+groups: together, heard, rest
+who: couple
 minutes: 45
+effort: 1
 place: outside
 spice: 0
 - Telefóny nechajte vo vrecku.
@@ -118,7 +154,10 @@ spice: 0
 
 ## night-sky
 title: Pohľad na oblohu
+groups: together, romance, rest
+who: couple
 minutes: 30
+effort: 1
 place: outside
 spice: 0
 - Vezmite deku na balkón, do záhrady alebo na lavičku.
@@ -127,7 +166,10 @@ spice: 0
 
 ## colour-hunt
 title: Lov na farby
+groups: fun, new
+who: couple
 minutes: 40
+effort: 1
 place: outside
 spice: 0
 - Každý si vyberie jednu farbu.
@@ -136,7 +178,10 @@ spice: 0
 
 ## bench-watching
 title: Pozorovanie z lavičky
+groups: fun, together
+who: couple
 minutes: 30
+effort: 1
 place: outside
 spice: 0
 - Sadnite si na lavičku, okolo ktorej chodia ľudia.
@@ -145,7 +190,10 @@ spice: 0
 
 ## hand-massage
 title: Masáž rúk
+groups: touch, rest, seen
+who: couple
 minutes: 20
+effort: 1
 place: home
 spice: 1
 - Zohrejte v dlaniach trochu krému alebo oleja.
@@ -154,7 +202,10 @@ spice: 1
 
 ## close-up-portraits
 title: Oči a tváre
+groups: seen, together
+who: couple
 minutes: 20
+effort: 1
 place: home
 spice: 1
 - Sadnite si kolenami k sebe a dve minúty sa na seba mlčky pozerajte.
@@ -163,7 +214,10 @@ spice: 1
 
 ## slow-dance
 title: Pomalý tanec
+groups: romance, touch
+who: couple
 minutes: 20
+effort: 1
 place: home
 spice: 1
 - Zapáľte sviečku alebo zasvieťte malú lampu.
@@ -172,7 +226,10 @@ spice: 1
 
 ## blindfold-taste
 title: Ochutnávka so zavretými očami
+groups: new, fun, romance
+who: couple
 minutes: 30
+effort: 2
 place: home
 spice: 2
 - Pripravte malé sústa z toho, čo máte doma, a najprv sa spýtajte na alergie.
@@ -181,7 +238,10 @@ spice: 2
 
 ## back-massage
 title: Masáž chrbta
+groups: touch, rest, romance
+who: couple
 minutes: 40
+effort: 1
 place: home
 spice: 2
 - Vyhrejte izbu a rozprestrite uterák na posteľ alebo na zem.

@@ -10,7 +10,10 @@
 
 ## cooking-blind
 title: Cooking blind
+groups: together, fun, new
+who: couple
 minutes: 45
+effort: 2
 place: home
 spice: 0
 - Pick a simple recipe from what you have at home.
@@ -19,7 +22,10 @@ spice: 0
 
 ## drawing-as-one
 title: Drawing as one
+groups: together, new
+who: couple
 minutes: 20
+effort: 1
 place: home
 spice: 0
 - Hold one pencil together over one sheet of paper.
@@ -28,7 +34,10 @@ spice: 0
 
 ## shaping-by-touch
 title: Shaping by touch
+groups: touch, new, fun
+who: couple
 minutes: 30
+effort: 2
 place: home
 spice: 0
 - Take clay or dough.
@@ -37,7 +46,10 @@ spice: 0
 
 ## shared-playlist
 title: A shared playlist
+groups: ours, together
+who: couple
 minutes: 30
+effort: 1
 place: home
 spice: 0
 - Each of you adds three songs tied to a memory of you two.
@@ -46,7 +58,10 @@ spice: 0
 
 ## photo-stories
 title: Old photos
+groups: ours, seen
+who: couple
 minutes: 45
+effort: 1
 place: home
 spice: 0
 - Each of you picks five old photos, printed or on the phone.
@@ -55,7 +70,10 @@ spice: 0
 
 ## blanket-fort
 title: A blanket den
+groups: fun, rest
+who: couple
 minutes: 40
+effort: 2
 place: home
 spice: 0
 - Build a den from chairs, blankets and cushions.
@@ -64,7 +82,10 @@ spice: 0
 
 ## map-of-wishes
 title: A map of wishes
+groups: ours, heard
+who: couple
 minutes: 40
+effort: 2
 place: home
 spice: 0
 - Take a large sheet of paper and pens.
@@ -73,7 +94,10 @@ spice: 0
 
 ## story-by-turns
 title: A story in turns
+groups: fun, together
+who: couple
 minutes: 20
+effort: 1
 place: home
 spice: 0
 - One starts a story with a single sentence.
@@ -82,7 +106,10 @@ spice: 0
 
 ## kitchen-dance
 title: A dance in the kitchen
+groups: fun, romance, touch
+who: couple
 minutes: 20
+effort: 1
 place: home
 spice: 0
 - Push the chairs aside and dim the light.
@@ -91,7 +118,10 @@ spice: 0
 
 ## teach-me
 title: Teach me something
+groups: seen, new
+who: couple
 minutes: 40
+effort: 1
 place: home
 spice: 0
 - Each picks a small thing they can do and the other cannot: a knot, a dance step, a phrase.
@@ -100,7 +130,10 @@ spice: 0
 
 ## letters-to-later
 title: A letter to later
+groups: ours, reassure
+who: couple
 minutes: 30
+effort: 2
 place: home
 spice: 0
 - Each writes a short letter to the two of you a year from now.
@@ -109,7 +142,10 @@ spice: 0
 
 ## evening-walk
 title: A walk with no goal
+groups: together, heard, rest
+who: couple
 minutes: 45
+effort: 1
 place: outside
 spice: 0
 - Leave your phones in your pockets.
@@ -118,7 +154,10 @@ spice: 0
 
 ## night-sky
 title: Looking up
+groups: together, romance, rest
+who: couple
 minutes: 30
+effort: 1
 place: outside
 spice: 0
 - Take a blanket to a balcony, a garden or a bench.
@@ -127,7 +166,10 @@ spice: 0
 
 ## colour-hunt
 title: A colour hunt
+groups: fun, new
+who: couple
 minutes: 40
+effort: 1
 place: outside
 spice: 0
 - Each picks a colour.
@@ -136,7 +178,10 @@ spice: 0
 
 ## bench-watching
 title: People watching
+groups: fun, together
+who: couple
 minutes: 30
+effort: 1
 place: outside
 spice: 0
 - Sit on a bench where people pass by.
@@ -145,7 +190,10 @@ spice: 0
 
 ## hand-massage
 title: A hand massage
+groups: touch, rest, seen
+who: couple
 minutes: 20
+effort: 1
 place: home
 spice: 1
 - Warm a little cream or oil in your palms.
@@ -154,7 +202,10 @@ spice: 1
 
 ## close-up-portraits
 title: Eyes and faces
+groups: seen, together
+who: couple
 minutes: 20
+effort: 1
 place: home
 spice: 1
 - Sit knee to knee and look at each other for two minutes without talking.
@@ -163,7 +214,10 @@ spice: 1
 
 ## slow-dance
 title: A slow dance
+groups: romance, touch
+who: couple
 minutes: 20
+effort: 1
 place: home
 spice: 1
 - Light one candle or a small lamp.
@@ -172,7 +226,10 @@ spice: 1
 
 ## blindfold-taste
 title: Tasting with eyes closed
+groups: new, fun, romance
+who: couple
 minutes: 30
+effort: 2
 place: home
 spice: 2
 - Prepare small bites from what you have at home and ask about allergies first.
@@ -181,7 +238,10 @@ spice: 2
 
 ## back-massage
 title: A back massage
+groups: touch, rest, romance
+who: couple
 minutes: 40
+effort: 1
 place: home
 spice: 2
 - Warm the room and lay a towel on the bed or the floor.

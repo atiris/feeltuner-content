@@ -40,6 +40,16 @@ export const GROUPS = ['family', 'work', 'school', 'friends', 'neighbours'] as c
 /** Relationship needs of the partner record (what I miss, what I give). */
 export const RELATIONSHIP_NEEDS = ['words', 'time_together', 'touch', 'help', 'gifts_attention', 'closeness', 'romance', 'space', 'heard', 'fun'] as const;
 
+/** The groups of needs that activities are tagged with (`.specify/guidance.md`, Games by need). */
+export const NEED_GROUPS = ['heard', 'seen', 'touch', 'together', 'romance', 'fun', 'new', 'reassure', 'help', 'rest', 'ours'] as const;
+export type NeedGroup = (typeof NEED_GROUPS)[number];
+
+/** Who an activity is for. */
+export const ACTIVITY_WHO = ['couple', 'alone', 'family', 'friends'] as const;
+export const ACTIVITY_PLACES = ['home', 'outside', 'anywhere'] as const;
+/** The mechanics an activity can be played with; without one it is plain steps. */
+export const PLAYS: readonly string[] = [];
+
 /** The built-in energy sources: what gave (+) or took (-) energy. */
 export const SOURCE_TAGS = [
   'nature',

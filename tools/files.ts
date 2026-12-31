@@ -1,3 +1,4 @@
+import { ACTIVITY_PLACES, ACTIVITY_WHO, NEED_GROUPS, PLAYS, type NeedGroup } from './vocab.ts';
 /**
  * Readers of the content files that are not JSON: articles (`articles/<code>/<lang>.md`)
  * and question categories (`questions/<category>/<lang>.md`). Both are a small front
@@ -85,55 +86,94 @@ export const articleLinkCodes = (text: string): string[] =>
 export const QUESTION_AUDIENCES = ['all', 'adult', 'kid'] as const;
 export type QuestionAudience = (typeof QUESTION_AUDIENCES)[number];
 
-export const EVENING_PLACES = ['home', 'outside'] as const;
-
-/** Something the two can do together in "Our evening". */
+/** Something to do, alone or together: a part of the games, of "Our evening" and of the tips. */
 export interface Activity {
   id: string;
   title: string;
+  /** The needs it feeds, 1-3. */
+  groups: NeedGroup[];
+  who: (typeof ACTIVITY_WHO)[number][];
   /** About how long it takes. */
   minutes: number;
-  place: (typeof EVENING_PLACES)[number];
-  /** 0 innocent - 3 bold, kept under the couple's limit. */
+  /** 1 easy, 2 planned, 3 demanding. */
+  effort: number;
+  place: (typeof ACTIVITY_PLACES)[number];
+  /** 0 innocent - 3 bold, kept under the couple's limit; above 0 only for a couple or one alone. */
   spice: number;
+  /** The mechanic it is played with. */
+  play?: string;
+  /** A tip for the partner. */
+  tip?: true;
   steps: string[];
 }
 
-export interface Evening {
-  /** The beginnings of the sentence of thanks. */
+export interface Activities {
+  /** The beginnings of the sentence of thanks in "Our evening". */
   openings: string[];
   activities: Activity[];
 }
 
-/** `## openings` with a list, then one `## <id>` block per activity: `title`, `minutes`, `place`, `spice` and its steps as a list. */
-export function parseEvening(raw: string): Evening {
+const ACTIVITY_KEYS = ['title', 'groups', 'who', 'minutes', 'effort', 'place', 'spice', 'play', 'tip'];
+
+/** The comma-separated ids of one meta line: known ones only, each once. */
+function idList<T extends string>(value: string | undefined, known: readonly T[], fail: () => never): T[] {
+  const ids = (value ?? '').split(',').map((s) => s.trim()).filter(Boolean) as T[];
+  if (!ids.length || new Set(ids).size !== ids.length || ids.some((id) => !known.includes(id))) fail();
+  return ids;
+}
+
+/** `## openings` with a list, then one `## <id>` block per activity: its `key: value` lines and its steps as a list. */
+export function parseActivities(raw: string): Activities {
   const blocks = raw.replace(/^\uFEFF/, '').split(/^## /m).filter((b) => b.trim());
-  const evening: Evening = { openings: [], activities: [] };
+  const pool: Activities = { openings: [], activities: [] };
   for (const block of blocks) {
     const [id, ...lines] = block.split(/\r?\n/).map((l) => l.trim()).filter(Boolean) as [string, ...string[]];
     const items = lines.filter((l) => l.startsWith('- ')).map((l) => l.slice(2).trim());
     if (id === 'openings') {
-      evening.openings = items;
+      pool.openings = items;
       continue;
     }
+    const fail = (what: string): never => {
+      throw new Error(`activities: ${id}: ${what}`);
+    };
     const flat: Record<string, string> = {};
     for (const line of lines.filter((l) => !l.startsWith('- '))) {
       const kv = /^(\w+):\s*(.*)$/.exec(line);
-      if (!kv) throw new Error(`evening: cannot read "${line}"`);
-      flat[kv[1]!] = kv[2]!;
+      if (!kv || !ACTIVITY_KEYS.includes(kv[1]!)) fail(`cannot read "${line}"`);
+      flat[kv![1]!] = kv![2]!;
     }
+    const groups = idList(flat.groups, NEED_GROUPS, () => fail('bad groups'));
+    const who = idList(flat.who, ACTIVITY_WHO, () => fail('bad who'));
     const minutes = Number(flat.minutes);
+    const effort = Number(flat.effort);
     const spice = Number(flat.spice);
     const place = flat.place as Activity['place'];
-    if (!/^[a-z]+(-[a-z]+)*$/.test(id)) throw new Error(`evening: bad id "${id}"`);
-    if (!flat.title) throw new Error(`evening: ${id}: title missing`);
-    if (!Number.isInteger(minutes) || minutes < 10 || minutes > 120) throw new Error(`evening: ${id}: bad minutes`);
-    if (!EVENING_PLACES.includes(place)) throw new Error(`evening: ${id}: bad place`);
-    if (!inRange(spice, SPICE_RANGE)) throw new Error(`evening: ${id}: bad spice`);
-    if (items.length < 2 || items.length > 4) throw new Error(`evening: ${id}: needs 2 to 4 steps`);
-    evening.activities.push({ id, title: flat.title, minutes, place, spice, steps: items });
+    if (!/^[a-z]+(-[a-z]+)*$/.test(id)) fail('bad id');
+    if (!flat.title) fail('title missing');
+    if (groups.length > 3) fail('more than 3 groups');
+    if (!inRange(minutes, [1, 60])) fail('bad minutes');
+    if (!inRange(effort, [1, 3])) fail('bad effort');
+    if (!ACTIVITY_PLACES.includes(place)) fail('bad place');
+    if (!inRange(spice, SPICE_RANGE)) fail('bad spice');
+    if (spice > 0 && who.some((w) => w !== 'couple' && w !== 'alone')) fail('spice is for a couple or one alone');
+    if (flat.play !== undefined && !PLAYS.includes(flat.play)) fail('unknown play');
+    if (flat.tip !== undefined && flat.tip !== 'true') fail('tip is true or left out');
+    if (items.length < 1 || items.length > 4) fail('needs 1 to 4 steps');
+    pool.activities.push({
+      id,
+      title: flat.title!,
+      groups,
+      who,
+      minutes,
+      effort,
+      place,
+      spice,
+      ...(flat.play ? { play: flat.play } : {}),
+      ...(flat.tip ? { tip: true as const } : {}),
+      steps: items,
+    });
   }
-  return evening;
+  return pool;
 }
 
 export interface QuestionCategory {

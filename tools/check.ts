@@ -11,12 +11,12 @@ import {
   QUESTION_CATEGORY,
   articleLinkCodes,
   parseArticle,
-  parseEvening,
+  parseActivities,
   parseQuestions,
   safetyErrors,
   safetyFixtureErrors,
   type Article,
-  type Evening,
+  type Activities,
   type QuestionCategory,
   type SafetyFixtures,
   type SafetyList,
@@ -333,23 +333,25 @@ function checkQuestions(): void {
   }
 }
 
-function checkEvening(): void {
-  const all: Evening[] = [];
+function checkActivities(): void {
+  const all: Activities[] = [];
   for (const lang of LANGS) {
-    const path = `evening/${lang}.md`;
+    const path = `activities/${lang}.md`;
     try {
-      const e = parseEvening(read(path));
-      all.push(e);
-      if (e.openings.length !== 8) fail(path, 'needs 8 openings');
-      if (e.activities.length < 20) fail(path, 'needs at least 20 activities');
-      if (e.activities.filter((a) => a.spice === 0).length < 14) fail(path, 'needs at least 14 innocent activities');
-      if (new Set(e.activities.map((a) => a.id)).size !== e.activities.length) fail(path, 'repeats an id');
+      const pool = parseActivities(read(path));
+      all.push(pool);
+      if (read(path).includes(';')) fail(path, 'no semicolon in a text for users');
+      if (pool.openings.length !== 8) fail(path, 'needs 8 openings');
+      if (pool.activities.length < 20) fail(path, 'needs at least 20 activities');
+      if (pool.activities.filter((a) => a.spice === 0).length < 14) fail(path, 'needs at least 14 innocent activities');
+      if (new Set(pool.activities.map((a) => a.id)).size !== pool.activities.length) fail(path, 'repeats an id');
     } catch (e) {
       fail(path, (e as Error).message);
     }
   }
-  const shape = (e: Evening): unknown => e.activities.map(({ id, minutes, place, spice }) => ({ id, minutes, place, spice }));
-  for (const e of all.slice(1)) if (!same(shape(e), shape(all[0]!))) fail('evening', 'ids, minutes, places or spice differ between languages');
+  // Everything but the texts is the same in every language, a block missing in one included.
+  const shape = (p: Activities): unknown => p.activities.map((a) => ({ ...a, title: '', steps: a.steps.length }));
+  for (const p of all.slice(1)) if (!same(shape(p), shape(all[0]!))) fail('activities', 'blocks or their meta differ between languages');
 }
 
 function checkSafety(): void {
@@ -368,6 +370,7 @@ checkModel(full, en);
 const codes = checkArticles(full, scenarios);
 checkLinks(codes, scenarios, en, json<Record<string, string>>('locales/sk.json'));
 checkQuestions();
+checkActivities();
 checkSafety();
 
 if (problems.length) {
