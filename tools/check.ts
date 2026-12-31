@@ -16,6 +16,7 @@ import {
   parseQuestions,
   diceErrors,
   readDiceCard,
+  readLotteryCard,
   readSecretCard,
   safetyErrors,
   safetyFixtureErrors,
@@ -59,6 +60,8 @@ import {
   MODEL_KEY_PREFIXES,
   MORE_AREAS,
   PLAYS_WITHOUT_CARDS,
+  LOTTERY_REWARDS,
+  LOTTERY_THINGS,
   UNACTED_FEELINGS,
   RECORD_KINDS,
   RELATIONSHIP_NEEDS,
@@ -389,6 +392,10 @@ function checkCards(activities: Activity[]): void {
           for (const e of diceErrors(dice)) fail(path, e);
           // The dice differ between languages only in their words.
           shapes.push(dice.map((c) => `${c.part} ${c.tags.join()}`).join());
+        }
+        if (play === 'lottery') {
+          const ids = cards.map((line) => readLotteryCard(line).id);
+          if (ids.join() !== [...LOTTERY_THINGS, ...LOTTERY_REWARDS].join()) fail(path, 'has other ids than the built-in things and rewards, in their order');
         }
         if (deal) {
           const read = cards.map((c) => readSecretCard(c, deal));

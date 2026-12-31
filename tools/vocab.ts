@@ -52,7 +52,7 @@ export type TipNeed = (typeof TIP_NEEDS)[number];
 export const ACTIVITY_WHO = ['couple', 'alone', 'family', 'friends'] as const;
 export const ACTIVITY_PLACES = ['home', 'outside', 'anywhere'] as const;
 /** The mechanics an activity can be played with; without one it is plain steps. */
-export const PLAYS = ['turns', 'quiet', 'hidden', 'secret-card', 'roll', 'deck', 'body', 'walk', 'hunt', 'kit'] as const;
+export const PLAYS = ['turns', 'quiet', 'hidden', 'secret-card', 'roll', 'deck', 'body', 'walk', 'hunt', 'kit', 'lottery'] as const;
 export type Play = (typeof PLAYS)[number];
 /** The mechanics with no cards: the players write everything themselves, or the moves are exercise steps. */
 export const PLAYS_WITHOUT_CARDS: readonly Play[] = ['hidden', 'body'];
@@ -77,6 +77,14 @@ export type DiceTag = (typeof DICE_TAGS)[number];
 export const DICE_CLASHES: readonly (readonly [DiceTag, DiceTag])[] = [['talk', 'silent'], ['walk', 'still'], ['look', 'dark']];
 /** The minutes one can choose for a `roll`; a line tagged `long` needs more than the shortest. */
 export const ROLL_MINUTES = [15, 30, 45] as const;
+
+/**
+ * The built-in things and rewards of the household `lottery`: a hidden one is kept by its id, so the card file of
+ * every language has exactly these. The things of `LOTTERY_KID_THINGS` are only for a home with children.
+ */
+export const LOTTERY_THINGS = ['breakfast', 'lunch', 'dinner', 'snacks', 'dishes', 'dishwasher', 'kitchen', 'shopping', 'errand', 'list', 'fridge', 'tidy', 'vacuum', 'floors', 'bathroom', 'dust', 'trash', 'recycling', 'laundry', 'hanging', 'folding', 'ironing', 'bed', 'sheets', 'plants', 'pet', 'garden', 'repair', 'car', 'bills', 'paperwork', 'booking', 'presents', 'planning', 'dressing', 'driving', 'homework', 'bathing', 'bedtime', 'school'] as const;
+export const LOTTERY_KID_THINGS = ['snacks', 'dressing', 'driving', 'homework', 'bathing', 'bedtime', 'school'] as const;
+export const LOTTERY_REWARDS = ['kiss', 'hug', 'massage', 'feet', 'hair', 'free', 'chore', 'film', 'music', 'dish', 'drink', 'breakfast-bed', 'sleep', 'walk', 'snack', 'praise', 'dance', 'song', 'story', 'note', 'remote', 'seat', 'game', 'question'] as const;
 
 /** A feeling nobody is asked to act. */
 export const UNACTED_FEELINGS: readonly string[] = ['panic', 'shame', 'grief'];

@@ -434,6 +434,18 @@ play: kit
 - Roztrieď karty vecí, ktoré ti môžu pomôcť.
 - Čo pomáha, môžeš pridať do plánu na ťažké dni.
 
+## house-lottery
+title: Domáca lotéria
+groups: help, fun
+who: couple
+minutes: 5
+effort: 1
+place: home
+spice: 0
+play: lottery
+- Vyžrebuje sa päť vecí z domácnosti. Označte, kto na nich mal podiel.
+- Žreb určí, kto dostane odmenu. Je to len sranda.
+
 ## ask-words
 title: Opýtaj sa, aké slová pomôžu
 need: words

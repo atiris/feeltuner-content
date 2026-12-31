@@ -434,6 +434,18 @@ play: kit
 - Sort cards of things that may help you.
 - What helps can go into your plan for hard days.
 
+## house-lottery
+title: Household lottery
+groups: help, fun
+who: couple
+minutes: 5
+effort: 1
+place: home
+spice: 0
+play: lottery
+- Five things of the household are rolled. Mark who had a hand in each.
+- A draw picks who gets a reward. It is only for fun.
+
 ## ask-words
 title: Ask which words would help
 need: words

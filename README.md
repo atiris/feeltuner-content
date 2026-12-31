@@ -46,6 +46,7 @@ Texts are licensed [CC BY 4.0](LICENSE).
   (`DICE_TAGS`): `home` or `outside` (none: both), `long` (needs 30 minutes), and `talk`, `silent`, `walk`, `still`,
   `look`, `dark`. Every combination that can be rolled must be safe and free, and no two of `DICE_CLASHES` may meet.
   A `deck` is plain questions.
+  A `lottery` is `id | text`: the things and then the rewards of `vocab.ts` (`LOTTERY_THINGS`, `LOTTERY_REWARDS`), in their order.
 - `safety/<lang>.json` - phrases that show a person may be in danger, see "Serious sentences";
   `safety/fixtures/<lang>.json` their test sentences.
 - `tools/` - the checks (`check.ts`), the model types and validator (`model.ts`), the file

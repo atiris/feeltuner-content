@@ -410,3 +410,10 @@ export function safetyFixtureErrors(f: SafetyFixtures): string[] {
   if (new Set(all).size !== all.length) out.push('repeats a sentence');
   return out;
 }
+
+/** One line of the cards of a `lottery`: "id | text", the id of a thing or a reward. */
+export function readLotteryCard(line: string): { id: string; text: string } {
+  const [id, text, ...more] = line.split('|').map((s) => s.trim());
+  if (!id || !text || more.length) throw new Error(`cards: cannot read "${line}"`);
+  return { id, text };
+}
