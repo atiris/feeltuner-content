@@ -1205,3 +1205,135 @@ place: home
 spice: 0
 tip: true
 - Take the whole planning of the next celebration or trip, not just a part.
+
+## ask-novelty
+title: Ask what new thing sounds good
+need: novelty
+who: couple
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Ask: "Is there something new you would like us to try?"
+
+## novelty-new-song
+title: Play a song neither of you knows
+need: novelty
+who: couple
+minutes: 5
+effort: 1
+place: home
+spice: 0
+tip: true
+- Put on music from a country or a style you never listen to and hear one song together.
+
+## novelty-new-question
+title: Ask a question you have never asked
+need: novelty
+who: couple
+minutes: 5
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Ask: "What did you want to be as a child that I do not know about?"
+
+## novelty-other-way
+title: Suggest another way home
+need: novelty
+who: couple
+minutes: 5
+effort: 1
+place: outside
+spice: 0
+tip: true
+- Next time you go out together, propose a street you usually skip.
+
+## novelty-cook-new
+title: Cook a dish new to both of you
+need: novelty
+who: couple
+minutes: 60
+effort: 3
+place: home
+spice: 0
+tip: true
+- Pick a recipe neither of you has tried and make it together.
+
+## novelty-new-place
+title: Visit a place where you have never been
+need: novelty
+who: couple
+minutes: 60
+effort: 3
+place: outside
+spice: 0
+tip: true
+- Plan a short trip to a nearby place new to you both and leave one hour with no plan.
+
+## ask-belonging
+title: Ask what feels most like the two of you
+need: belonging
+who: couple
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Ask: "What is most ours, something you would like to keep?"
+
+## belonging-one-memory
+title: Bring up one good memory
+need: belonging
+who: couple
+minutes: 5
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Start with "Remember when we ..." and tell what you liked about it.
+
+## belonging-old-photo
+title: Show a photo of the two of you
+need: belonging
+who: couple
+minutes: 5
+effort: 1
+place: home
+spice: 0
+tip: true
+- Find an older photo of you both, show it and say what you remember from that day.
+
+## belonging-our-words
+title: Use a word only you two understand
+need: belonging
+who: couple
+minutes: 5
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Send or say an old joke or name that belongs to the two of you.
+
+## belonging-old-place
+title: Go back to a place that means something
+need: belonging
+who: couple
+minutes: 60
+effort: 3
+place: outside
+spice: 0
+tip: true
+- Take a walk to a place from your beginnings and tell each other what you recall.
+
+## belonging-own-ritual
+title: Make a small habit of your own
+need: belonging
+who: couple
+minutes: 30
+effort: 3
+place: home
+spice: 0
+tip: true
+- Agree together on one small thing that will be yours every week, and do it for the first time.

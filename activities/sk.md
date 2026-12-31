@@ -1205,3 +1205,135 @@ place: home
 spice: 0
 tip: true
 - Vezmi si na starosť celé plánovanie najbližšej oslavy alebo výletu, nielen jeho časť.
+
+## ask-novelty
+title: Spýtaj sa, čo nové by potešilo
+need: novelty
+who: couple
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Spýtaj sa: „Je niečo nové, čo by sme mohli spolu skúsiť?“
+
+## novelty-new-song
+title: Pusti pieseň, ktorú nepozná nikto z vás
+need: novelty
+who: couple
+minutes: 5
+effort: 1
+place: home
+spice: 0
+tip: true
+- Pusti hudbu z krajiny alebo štýlu, ktorý nepočúvate, a vypočujte si spolu jednu pieseň.
+
+## novelty-new-question
+title: Polož otázku, ktorá ešte nezaznela
+need: novelty
+who: couple
+minutes: 5
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Spýtaj sa: „Aký detský sen o tebe ešte nepoznám?“
+
+## novelty-other-way
+title: Navrhni inú cestu domov
+need: novelty
+who: couple
+minutes: 5
+effort: 1
+place: outside
+spice: 0
+tip: true
+- Keď pôjdete spolu von, navrhni ulicu, ktorou bežne nechodíte.
+
+## novelty-cook-new
+title: Uvarte jedlo nové pre oboch
+need: novelty
+who: couple
+minutes: 60
+effort: 3
+place: home
+spice: 0
+tip: true
+- Vyber s druhým recept, ktorý ešte nikto z vás neskúšal, a pripravte ho spolu.
+
+## novelty-new-place
+title: Choďte na miesto, kde to nepoznáte
+need: novelty
+who: couple
+minutes: 60
+effort: 3
+place: outside
+spice: 0
+tip: true
+- Naplánuj krátky výlet na blízke miesto nové pre oboch a jednu hodinu nechajte bez plánu.
+
+## ask-belonging
+title: Spýtaj sa, čo je najviac to vaše
+need: belonging
+who: couple
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Spýtaj sa: „Čo je podľa teba najviac naše a chceš si to udržať?“
+
+## belonging-one-memory
+title: Pripomeň jednu peknú spomienku
+need: belonging
+who: couple
+minutes: 5
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Začni slovami „Pamätáš, ako sme ...“ a povedz, čo sa ti na tom páči.
+
+## belonging-old-photo
+title: Ukáž fotku, na ktorej ste spolu
+need: belonging
+who: couple
+minutes: 5
+effort: 1
+place: home
+spice: 0
+tip: true
+- Nájdi staršiu fotku vás dvoch, ukáž ju a povedz, čo si z toho dňa pamätáš.
+
+## belonging-our-words
+title: Použi slovo, ktorému rozumiete len vy
+need: belonging
+who: couple
+minutes: 5
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Pošli alebo povedz starý vtip či prezývku, ktorá patrí len vám dvom.
+
+## belonging-old-place
+title: Vráťte sa na miesto, ktoré pre vás niečo znamená
+need: belonging
+who: couple
+minutes: 60
+effort: 3
+place: outside
+spice: 0
+tip: true
+- Zájdite na miesto z vašich začiatkov a povedzte si, čo sa vám vybaví.
+
+## belonging-own-ritual
+title: Vymyslite si vlastný malý zvyk
+need: belonging
+who: couple
+minutes: 30
+effort: 3
+place: home
+spice: 0
+tip: true
+- Dohodnite sa na jednej drobnosti, ktorá bude každý týždeň len vaša, a hneď ju prvýkrát urobte.

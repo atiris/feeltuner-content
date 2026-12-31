@@ -45,7 +45,7 @@ export const NEED_GROUPS = ['heard', 'seen', 'touch', 'together', 'romance', 'fu
 export type NeedGroup = (typeof NEED_GROUPS)[number];
 
 /** The needs a tip for the partner answers: the relationship needs first, then the other needs a person shares. */
-export const TIP_NEEDS = [...RELATIONSHIP_NEEDS, 'presence', 'reassure', 'appreciation', 'fairness'] as const;
+export const TIP_NEEDS = [...RELATIONSHIP_NEEDS, 'presence', 'reassure', 'appreciation', 'fairness', 'novelty', 'belonging'] as const;
 export type TipNeed = (typeof TIP_NEEDS)[number];
 
 /** Who an activity is for. */
