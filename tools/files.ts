@@ -1,4 +1,4 @@
-import { ACTIVITY_PLACES, ACTIVITY_WHO, CARD_SHAPES, DEALS, NEED_GROUPS, PLAYS, TIP_NEEDS, type CardShape, type Deal, type NeedGroup, type Play, type TipNeed } from './vocab.ts';
+import { ACTIVITY_PLACES, ACTIVITY_WHO, CARD_SHAPES, DEALS, NEED_GROUPS, PLAYS, TIP_NEEDS, DICE_CLASHES, DICE_PARTS, DICE_SETTINGS, DICE_TAGS, type CardShape, type Deal, type DicePart, type DiceSetting, type DiceTag, type NeedGroup, type Play, type TipNeed } from './vocab.ts';
 /**
  * Readers of the content files that are not JSON: articles (`articles/<code>/<lang>.md`)
  * and question categories (`questions/<category>/<lang>.md`). Both are a small front
@@ -249,6 +249,45 @@ export function readSecretCard(line: string, deal: Deal): SecretCard {
   if (second === undefined) return { word: word! };
   if (!(CARD_SHAPES as readonly string[]).includes(second)) throw new Error(`cards: unknown shape ${second}`);
   return { word: word!, shape: second as CardShape, ...(third ? { how: third } : {}) };
+}
+
+/** One line of the cards of a `roll`: "part | text" or "part | text | tag, tag". */
+export interface DiceCard {
+  part: DicePart;
+  text: string;
+  tags: DiceTag[];
+}
+
+export function readDiceCard(line: string): DiceCard {
+  const [part, text, tagged, ...more] = line.split('|').map((s) => s.trim());
+  const tags = (tagged?.split(',').map((s) => s.trim()) ?? []) as DiceTag[];
+  if (!(DICE_PARTS as readonly string[]).includes(part!) || !text || more.length || tags.some((t) => !DICE_TAGS.includes(t))) throw new Error(`cards: cannot read "${line}"`);
+  return { part: part as DicePart, text, tags };
+}
+
+/** The lines that can be rolled in a setting, and with the shortest time without the long ones. */
+export function diceFor(cards: readonly DiceCard[], setting: DiceSetting, long: boolean): Record<DicePart, DiceCard[]> {
+  const fits = (c: DiceCard): boolean => (long || !c.tags.includes('long')) && (c.tags.includes(setting) || !DICE_SETTINGS.some((s) => c.tags.includes(s)));
+  const of = (part: DicePart): DiceCard[] => cards.filter((c) => c.part === part && fits(c));
+  return { action: of('action'), place: of('place'), twist: of('twist') };
+}
+
+/** What is wrong with the dice as a whole: too few to roll again, or two that can be rolled together and clash. */
+export function diceErrors(cards: readonly DiceCard[]): string[] {
+  const out = new Set<string>();
+  for (const setting of DICE_SETTINGS) {
+    const short = diceFor(cards, setting, false);
+    for (const part of DICE_PARTS) if (short[part].length < 2) out.add(`${setting} needs 2 short lines of ${part}`);
+    const all = diceFor(cards, setting, true);
+    for (const action of all.action)
+      for (const place of all.place)
+        for (const twist of all.twist) {
+          const rolled = [action, place, twist];
+          const has = (tag: DiceTag): boolean => rolled.some((c) => c.tags.includes(tag));
+          if (DICE_CLASHES.some(([a, b]) => has(a) && has(b))) out.add(`these clash: ${rolled.map((c) => c.text).join(' + ')}`);
+        }
+  }
+  return [...out];
 }
 
 export interface QuestionCategory {

@@ -360,6 +360,32 @@ deal: weather
 - Namiesto ruky môže hrať plyšová hračka.
 - Stop platí vždy.
 
+## first-time-dice
+title: Kocka prvýkrát
+groups: new
+who: couple, family, friends, alone
+minutes: 15
+effort: 1
+place: anywhere
+spice: 0
+play: roll
+- Vyberte, koľko máte času a či ostanete doma alebo pôjdete von.
+- Telefón hodí, čo robiť, kde a s akou malou zmenou.
+- Každú z troch vecí môžete raz hodiť znova.
+
+## family-legend
+title: Rodinný archív
+groups: ours
+who: family, couple, friends
+minutes: 20
+effort: 1
+place: anywhere
+spice: 0
+play: deck
+- Na otázku odpovie najstarší alebo ten, koho si vyberiete.
+- Každý z ostatných pridá jednu vec, ktorú o tom vie alebo si ju predstavuje.
+- Najmladší dá príbehu meno.
+
 ## ask-words
 title: Opýtaj sa, aké slová pomôžu
 need: words

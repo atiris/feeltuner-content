@@ -42,6 +42,10 @@ Texts are licensed [CC BY 4.0](LICENSE).
   A `secret-card` names its `deal` (`DEALS`), which sets its cards: `draw` is `word` or `word | <shape>` (`CARD_SHAPES`, the family and a child get only these),
   `weather` is `name | <shape> | how to stroke` (at least 5), `act` is the id of a feeling of the child vocabulary (not in `UNACTED_FEELINGS`), `words` is
   `word | three, words, to avoid` with ` | kid` after the easy ones (the family and a child get only these).
+  A `roll` has the lines of three dice, `action | text`, `place | text` and `twist | text`, with tags after a third ` | `
+  (`DICE_TAGS`): `home` or `outside` (none: both), `long` (needs 30 minutes), and `talk`, `silent`, `walk`, `still`,
+  `look`, `dark`. Every combination that can be rolled must be safe and free, and no two of `DICE_CLASHES` may meet.
+  A `deck` is plain questions.
 - `safety/<lang>.json` - phrases that show a person may be in danger, see "Serious sentences";
   `safety/fixtures/<lang>.json` their test sentences.
 - `tools/` - the checks (`check.ts`), the model types and validator (`model.ts`), the file

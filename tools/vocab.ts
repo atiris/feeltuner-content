@@ -52,7 +52,7 @@ export type TipNeed = (typeof TIP_NEEDS)[number];
 export const ACTIVITY_WHO = ['couple', 'alone', 'family', 'friends'] as const;
 export const ACTIVITY_PLACES = ['home', 'outside', 'anywhere'] as const;
 /** The mechanics an activity can be played with; without one it is plain steps. */
-export const PLAYS = ['turns', 'quiet', 'hidden', 'secret-card'] as const;
+export const PLAYS = ['turns', 'quiet', 'hidden', 'secret-card', 'roll', 'deck'] as const;
 export type Play = (typeof PLAYS)[number];
 /** The mechanics whose players write everything themselves, so they have no cards. */
 export const PLAYS_WITHOUT_CARDS: readonly Play[] = ['hidden'];
@@ -63,6 +63,20 @@ export const PLAYS_WITHOUT_CARDS: readonly Play[] = ['hidden'];
  */
 export const DEALS = ['draw', 'weather', 'act', 'words'] as const;
 export type Deal = (typeof DEALS)[number];
+
+/**
+ * The three dice of a `roll`: what to do, where, and with what twist. A line says which setting it is for (none:
+ * both), whether it takes long, and what it asks of the players, so no two that clash can be rolled together.
+ */
+export const DICE_PARTS = ['action', 'place', 'twist'] as const;
+export type DicePart = (typeof DICE_PARTS)[number];
+export const DICE_SETTINGS = ['home', 'outside'] as const;
+export type DiceSetting = (typeof DICE_SETTINGS)[number];
+export const DICE_TAGS = [...DICE_SETTINGS, 'long', 'talk', 'silent', 'walk', 'still', 'look', 'dark'] as const;
+export type DiceTag = (typeof DICE_TAGS)[number];
+export const DICE_CLASHES: readonly (readonly [DiceTag, DiceTag])[] = [['talk', 'silent'], ['walk', 'still'], ['look', 'dark']];
+/** The minutes one can choose for a `roll`; a line tagged `long` needs more than the shortest. */
+export const ROLL_MINUTES = [15, 30, 45] as const;
 
 /** A feeling nobody is asked to act. */
 export const UNACTED_FEELINGS: readonly string[] = ['panic', 'shame', 'grief'];

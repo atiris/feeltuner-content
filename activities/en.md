@@ -360,6 +360,32 @@ deal: weather
 - A soft toy may play instead of a hand.
 - Stop always holds.
 
+## first-time-dice
+title: First-time dice
+groups: new
+who: couple, family, friends, alone
+minutes: 15
+effort: 1
+place: anywhere
+spice: 0
+play: roll
+- Choose how long you have and whether you stay at home or go out.
+- The phone rolls what to do, where and with what small change.
+- Each of the three can be rolled again once.
+
+## family-legend
+title: Family legend
+groups: ours
+who: family, couple, friends
+minutes: 20
+effort: 1
+place: anywhere
+spice: 0
+play: deck
+- The eldest, or whoever you choose, answers the question.
+- Each of the others adds one thing they know or imagine about it.
+- The youngest gives the story a name.
+
 ## ask-words
 title: Ask which words would help
 need: words

@@ -14,6 +14,8 @@ import {
   parseActivities,
   parseCards,
   parseQuestions,
+  diceErrors,
+  readDiceCard,
   readSecretCard,
   safetyErrors,
   safetyFixtureErrors,
@@ -369,7 +371,7 @@ function checkCards(activities: Activity[]): void {
   const acted = (id: string): boolean => !UNACTED_FEELINGS.includes(id) && model.concepts.some((c) => c.id === id) && visibleTo(id, 'kid', model);
   const played = activities.filter((a) => a.play && !PLAYS_WITHOUT_CARDS.includes(a.play));
   for (const id of dirs('activities/cards')) if (!played.some((a) => a.id === id)) fail(`activities/cards/${id}`, 'no activity played from cards has this id');
-  for (const { id, deal } of played) {
+  for (const { id, deal, play } of played) {
     const shapes: string[] = [];
     const counts = LANGS.map((lang) => {
       const path = `activities/cards/${id}/${lang}.md`;
@@ -380,6 +382,12 @@ function checkCards(activities: Activity[]): void {
         if (cards.length < least) fail(path, `needs at least ${least} cards`);
         if (new Set(cards).size !== cards.length) fail(path, 'repeats a card');
         if (cards.some((c) => c.includes(';'))) fail(path, 'no semicolon in a text for users');
+        if (play === 'roll') {
+          const dice = cards.map(readDiceCard);
+          for (const e of diceErrors(dice)) fail(path, e);
+          // The dice differ between languages only in their words.
+          shapes.push(dice.map((c) => `${c.part} ${c.tags.join()}`).join());
+        }
         if (deal) {
           const read = cards.map((c) => readSecretCard(c, deal));
           // What must be the same in every language: the drawings, the feelings, or how many are for a child.
