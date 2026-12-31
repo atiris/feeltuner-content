@@ -1,4 +1,4 @@
-import { ACTIVITY_PLACES, ACTIVITY_WHO, CARD_SHAPES, NEED_GROUPS, PLAYS, type CardShape, type NeedGroup, type Play } from './vocab.ts';
+import { ACTIVITY_PLACES, ACTIVITY_WHO, CARD_SHAPES, NEED_GROUPS, PLAYS, TIP_NEEDS, type CardShape, type NeedGroup, type Play, type TipNeed } from './vocab.ts';
 /**
  * Readers of the content files that are not JSON: articles (`articles/<code>/<lang>.md`)
  * and question categories (`questions/<category>/<lang>.md`). Both are a small front
@@ -90,7 +90,7 @@ export type QuestionAudience = (typeof QUESTION_AUDIENCES)[number];
 export interface Activity {
   id: string;
   title: string;
-  /** The needs it feeds, 1-3. */
+  /** The needs it feeds, 1-3; a tip has none. */
   groups: NeedGroup[];
   who: (typeof ACTIVITY_WHO)[number][];
   /** About how long it takes. */
@@ -104,8 +104,10 @@ export interface Activity {
   play?: Play;
   /** Only with `turns`: the minutes one talks; without it the listeners ask from the cards. */
   turn?: number;
-  /** A tip for the partner. */
+  /** A tip for the partner: what to do when they share `need`. */
   tip?: true;
+  /** Only in a tip. */
+  need?: TipNeed;
   steps: string[];
 }
 
@@ -115,7 +117,27 @@ export interface Activities {
   activities: Activity[];
 }
 
-const ACTIVITY_KEYS = ['title', 'groups', 'who', 'minutes', 'effort', 'place', 'spice', 'play', 'turn', 'tip'];
+const ACTIVITY_KEYS = ['title', 'groups', 'who', 'minutes', 'effort', 'place', 'spice', 'play', 'turn', 'tip', 'need'];
+
+export const TIP_TITLE_MAX = 60;
+/** How many tips a need has of each effort (1 easy, 3 demanding). `space` has fewer: all it takes is to leave room. */
+const tipCounts = (need: TipNeed): Record<number, number> => (need === 'space' ? { 1: 2, 3: 1 } : { 1: 4, 3: 2 });
+/** The easy tip of a need that asks what would help most; `space` has none, asking would take the space away. */
+export const askingTipId = (need: TipNeed): string => `ask-${need.replaceAll('_', '-')}`;
+
+/** What is wrong with the tips of a pool as a whole. */
+export function tipErrors(activities: readonly Activity[]): string[] {
+  const out: string[] = [];
+  for (const need of TIP_NEEDS) {
+    const tips = activities.filter((a) => a.need === need);
+    for (const [effort, count] of Object.entries(tipCounts(need))) {
+      const has = tips.filter((a) => a.effort === Number(effort)).length;
+      if (has !== count) out.push(`${need} needs ${count} tips of effort ${effort}, has ${has}`);
+    }
+    if (need !== 'space' && !tips.some((a) => a.id === askingTipId(need) && a.effort === 1)) out.push(`${need} needs the easy tip "${askingTipId(need)}"`);
+  }
+  return out;
+}
 
 /** The comma-separated ids of one meta line: known ones only, each once. */
 function idList<T extends string>(value: string | undefined, known: readonly T[], fail: () => never): T[] {
@@ -144,7 +166,13 @@ export function parseActivities(raw: string): Activities {
       if (!kv || !ACTIVITY_KEYS.includes(kv[1]!)) fail(`cannot read "${line}"`);
       flat[kv![1]!] = kv![2]!;
     }
-    const groups = idList(flat.groups, NEED_GROUPS, () => fail('bad groups'));
+    const tip = flat.tip !== undefined;
+    if (tip && flat.tip !== 'true') fail('tip is true or left out');
+    if (tip && flat.groups !== undefined) fail('a tip has a need, not groups');
+    const groups = tip ? [] : idList(flat.groups, NEED_GROUPS, () => fail('bad groups'));
+    const need = flat.need as TipNeed | undefined;
+    if (!tip && need !== undefined) fail('only a tip has a need');
+    if (tip && !(TIP_NEEDS as readonly string[]).includes(need ?? '')) fail('bad need');
     const who = idList(flat.who, ACTIVITY_WHO, () => fail('bad who'));
     const minutes = Number(flat.minutes);
     const effort = Number(flat.effort);
@@ -160,8 +188,12 @@ export function parseActivities(raw: string): Activities {
     if (spice > 0 && who.some((w) => w !== 'couple' && w !== 'alone')) fail('spice is for a couple or one alone');
     if (flat.play !== undefined && !(PLAYS as readonly string[]).includes(flat.play)) fail('unknown play');
     if (flat.turn !== undefined && (flat.play !== 'turns' || !inRange(Number(flat.turn), [1, 10]))) fail('turn is 1 to 10 minutes of the play turns');
-    if (flat.tip !== undefined && flat.tip !== 'true') fail('tip is true or left out');
     if (items.length < 1 || items.length > 4) fail('needs 1 to 4 steps');
+    if (tip) {
+      if (who.join() !== 'couple' || spice !== 0 || items.length !== 1 || flat.play !== undefined) fail('a tip is for a couple, spice 0, one step, not played');
+      if (effort === 2 || (effort === 1 && minutes > 5)) fail('a tip is easy (effort 1, up to 5 minutes) or demanding (effort 3)');
+      if (flat.title!.length > TIP_TITLE_MAX) fail(`a tip title has at most ${TIP_TITLE_MAX} characters`);
+    }
     pool.activities.push({
       id,
       title: flat.title!,
@@ -173,7 +205,7 @@ export function parseActivities(raw: string): Activities {
       spice,
       ...(flat.play ? { play: flat.play as Play } : {}),
       ...(flat.turn ? { turn: Number(flat.turn) } : {}),
-      ...(flat.tip ? { tip: true as const } : {}),
+      ...(tip ? { tip: true as const, need: need! } : {}),
       steps: items,
     });
   }

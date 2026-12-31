@@ -17,6 +17,7 @@ import {
   readSecretCard,
   safetyErrors,
   safetyFixtureErrors,
+  tipErrors,
   type Article,
   type Activities,
   type Activity,
@@ -346,8 +347,10 @@ function checkActivities(): void {
       all.push(pool);
       if (read(path).includes(';')) fail(path, 'no semicolon in a text for users');
       if (pool.openings.length !== 8) fail(path, 'needs 8 openings');
-      if (pool.activities.length < 20) fail(path, 'needs at least 20 activities');
-      if (pool.activities.filter((a) => a.spice === 0).length < 14) fail(path, 'needs at least 14 innocent activities');
+      const games = pool.activities.filter((a) => !a.tip);
+      if (games.length < 20) fail(path, 'needs at least 20 activities');
+      if (games.filter((a) => a.spice === 0).length < 14) fail(path, 'needs at least 14 innocent activities');
+      for (const e of tipErrors(pool.activities)) fail(path, e);
       if (new Set(pool.activities.map((a) => a.id)).size !== pool.activities.length) fail(path, 'repeats an id');
     } catch (e) {
       fail(path, (e as Error).message);

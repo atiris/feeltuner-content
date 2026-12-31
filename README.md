@@ -32,7 +32,12 @@ Texts are licensed [CC BY 4.0](LICENSE).
   `who` (couple, alone, family, friends), `minutes` 1-60, `effort` (1 easy, 2 planned, 3 demanding), `place` (home,
   outside, anywhere), `spice` 0-3 (above 0 only for couple and alone), then 1-4 steps. Optional: `play` names a mechanic
   (`turns`, `quiet`, `hidden`, `secret-card`), `turn` the minutes one talks in `turns`,
-  `tip: true` marks a tip for the partner. Our evening draws those for a couple of 20 minutes or more, without `tip` and `play`.
+  Our evening draws those for a couple of 20 minutes or more, without `tip` and `play`.
+  A block with `tip: true` is a tip for the partner: `need` (one of `TIP_NEEDS`) stands in place of `groups`, `who` is couple,
+  `spice` 0, one step, a title of at most 60 characters, no `play`. Every need has 4 easy and 2 demanding (`effort: 3`) tips,
+  one easy one with the id `ask-<need>` asks what would help most. `space` has 2 easy and 1 demanding, only about giving it,
+  and none that asks. A tip is an idea, never a duty: no blame, no sex, no danger, no apology, no checking on the partner,
+  nothing to buy in an easy one, in Slovak without gendered forms of either person.
 - `activities/cards/<id>/<lang>.md` - the cards of an activity with `play`, one per line, as many in every language (none for `hidden`).
   A card of `secret-card` may end with ` | <shape>` (`CARD_SHAPES`): it shows as that drawing, and only such cards are played with the family.
 - `safety/<lang>.json` - phrases that show a person may be in danger, see "Serious sentences";

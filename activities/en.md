@@ -314,3 +314,894 @@ play: secret-card
 - The other sees a card in secret and draws it there with a finger.
 - The first one guesses. Then swap.
 - Stop always holds.
+
+## ask-words
+title: Ask which words would help
+need: words
+who: couple
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Ask: "What would be good to hear from me today?" Then say it in your own way.
+
+## words-one-sentence
+title: One sentence about today
+need: words
+who: couple
+minutes: 2
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Send or say one sentence about something good they did today.
+
+## words-beyond-chores
+title: Something you like that is not about chores
+need: words
+who: couple
+minutes: 2
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Name one thing you like about who they are, nothing to do with tasks.
+
+## words-note
+title: A note where they will find it
+need: words
+who: couple
+minutes: 5
+effort: 1
+place: home
+spice: 0
+tip: true
+- Write two lines on a slip of paper and leave it where they will come across it.
+
+## words-letter
+title: A letter about three proud moments
+need: words
+who: couple
+minutes: 45
+effort: 3
+place: home
+spice: 0
+tip: true
+- Write a page about three moments when you were proud of them and give it when the time is calm.
+
+## words-from-others
+title: Kind words from people who care
+need: words
+who: couple
+minutes: 60
+effort: 3
+place: anywhere
+spice: 0
+tip: true
+- Ask two people close to them for one kind sentence each and put the sentences together.
+
+## ask-time-together
+title: Ask what kind of time would help
+need: time_together
+who: couple
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Ask: "What would you like us to do with a bit of time?"
+
+## time-together-one-cup
+title: One cup with the phone away
+need: time_together
+who: couple
+minutes: 5
+effort: 1
+place: home
+spice: 0
+tip: true
+- Put your phone in another room and sit with them over one cup.
+
+## time-together-on-your-mind
+title: Ask what is on their mind and wait
+need: time_together
+who: couple
+minutes: 5
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Ask: "What is on your mind?" and leave room for the answer, even a long silent one.
+
+## time-together-walk-part
+title: Go part of the way together
+need: time_together
+who: couple
+minutes: 5
+effort: 1
+place: outside
+spice: 0
+tip: true
+- Walk with them a part of the way they are going anyway.
+
+## time-together-half-day
+title: Arrange a free half day
+need: time_together
+who: couple
+minutes: 60
+effort: 3
+place: anywhere
+spice: 0
+tip: true
+- Plan a half day for just the two of you, childcare and chores included, then offer it.
+
+## time-together-weekly-hour
+title: A weekly hour, guarded for a month
+need: time_together
+who: couple
+minutes: 30
+effort: 3
+place: home
+spice: 0
+tip: true
+- Suggest one fixed hour a week for the two of you and keep it free for four weeks.
+
+## ask-touch
+title: Ask what kind of touch feels good
+need: touch
+who: couple
+minutes: 2
+effort: 1
+place: home
+spice: 0
+tip: true
+- Ask: "Would a hug help, a shoulder rub, or nothing for now?" Any answer is fine.
+
+## touch-long-hug
+title: A hug they get to end
+need: touch
+who: couple
+minutes: 1
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Offer a hug and let them decide when it is over.
+
+## touch-shoulders
+title: A short shoulder rub
+need: touch
+who: couple
+minutes: 5
+effort: 1
+place: home
+spice: 0
+tip: true
+- Offer to rub their shoulders for a few minutes and ask how firm.
+
+## touch-side-by-side
+title: Sit close while doing your own things
+need: touch
+who: couple
+minutes: 5
+effort: 1
+place: home
+spice: 0
+tip: true
+- Sit so that you touch while each of you does something else, if they like that.
+
+## touch-unhurried-massage
+title: An unhurried massage, asking first
+need: touch
+who: couple
+minutes: 30
+effort: 3
+place: home
+spice: 0
+tip: true
+- Ask whether they would like it, then make a warm, quiet half hour of massage.
+
+## touch-learn-likes
+title: Learn what touch they like
+need: touch
+who: couple
+minutes: 30
+effort: 3
+place: home
+spice: 0
+tip: true
+- Try a few kinds of touch, let them say which are pleasant and which not, and remember them.
+
+## ask-help
+title: Ask what would take weight off
+need: help
+who: couple
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Ask: "What would take some weight off today?" and do that one thing.
+
+## help-quiet-job
+title: Take over one small job quietly
+need: help
+who: couple
+minutes: 5
+effort: 1
+place: home
+spice: 0
+tip: true
+- Do one job they usually do, without announcing it.
+
+## help-bring-drink
+title: Bring something to drink
+need: help
+who: couple
+minutes: 3
+effort: 1
+place: home
+spice: 0
+tip: true
+- Bring them water or tea without being asked.
+
+## help-clear-space
+title: Clear one spot that bothers them
+need: help
+who: couple
+minutes: 5
+effort: 1
+place: home
+spice: 0
+tip: true
+- Tidy one small place they use, such as the table or the hall.
+
+## help-whole-matter
+title: Take over one whole matter for a week
+need: help
+who: couple
+minutes: 60
+effort: 3
+place: home
+spice: 0
+tip: true
+- Take one area, noticing and planning included, and run it for a week.
+
+## help-postponed-task
+title: Handle a task that keeps waiting
+need: help
+who: couple
+minutes: 45
+effort: 3
+place: anywhere
+spice: 0
+tip: true
+- Ask whether you may, then finish a task that has been waiting for a long time.
+
+## ask-gifts-attention
+title: Ask what would please them
+need: gifts_attention
+who: couple
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Ask: "What little thing would cheer you up today?"
+
+## gifts-attention-photo
+title: A photo that made you think of them
+need: gifts_attention
+who: couple
+minutes: 2
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Send a picture of something that reminded you of them.
+
+## gifts-attention-small-find
+title: A small free thing you found
+need: gifts_attention
+who: couple
+minutes: 5
+effort: 1
+place: outside
+spice: 0
+tip: true
+- Pick up something nice, a leaf, a stone or a flower, and give it to them.
+
+## gifts-attention-yesterday
+title: Ask about yesterday's worry
+need: gifts_attention
+who: couple
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Ask how the thing they were worried about yesterday turned out.
+
+## gifts-attention-handmade
+title: Make something by hand
+need: gifts_attention
+who: couple
+minutes: 60
+effort: 3
+place: home
+spice: 0
+tip: true
+- Make a small thing by hand, a card, a bookmark or a jar of something, and give it.
+
+## gifts-attention-remembered
+title: An evening around a detail they mentioned
+need: gifts_attention
+who: couple
+minutes: 60
+effort: 3
+place: home
+spice: 0
+tip: true
+- Prepare an evening around something they mentioned weeks ago.
+
+## ask-closeness
+title: Ask what would bring you closer today
+need: closeness
+who: couple
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Ask: "What would help you feel close to me today?"
+
+## closeness-small-secret
+title: Share one small thing from your day
+need: closeness
+who: couple
+minutes: 5
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Tell them one thing from your day that you would not tell just anyone.
+
+## closeness-curious-question
+title: One curious question and one follow-up
+need: closeness
+who: couple
+minutes: 5
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Ask something you really want to know, then ask one more question about the answer.
+
+## closeness-old-joke
+title: Bring back a shared joke
+need: closeness
+who: couple
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Remind them of a joke only the two of you know.
+
+## closeness-hopes
+title: A quiet hour about hopes
+need: closeness
+who: couple
+minutes: 60
+effort: 3
+place: home
+spice: 0
+tip: true
+- Set aside an hour where each of you tells one hope, without planning it.
+
+## closeness-how-we-began
+title: Write how you grew close
+need: closeness
+who: couple
+minutes: 45
+effort: 3
+place: home
+spice: 0
+tip: true
+- Write down how you remember getting close and read it to them.
+
+## ask-romance
+title: Ask what would feel romantic
+need: romance
+who: couple
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Ask: "What small thing would make today feel like ours?"
+
+## romance-invitation
+title: An invitation for tonight
+need: romance
+who: couple
+minutes: 3
+effort: 1
+place: home
+spice: 0
+tip: true
+- Invite them to something for tonight, even if it is only tea in the kitchen.
+
+## romance-kiss-hello
+title: A kiss hello on purpose
+need: romance
+who: couple
+minutes: 1
+effort: 1
+place: home
+spice: 0
+tip: true
+- Stop what you are doing and greet them with a real kiss.
+
+## romance-your-song
+title: Play your song
+need: romance
+who: couple
+minutes: 4
+effort: 1
+place: home
+spice: 0
+tip: true
+- Put on a song that belongs to the two of you.
+
+## romance-full-date
+title: A date from start to end
+need: romance
+who: couple
+minutes: 60
+effort: 3
+place: anywhere
+spice: 0
+tip: true
+- Plan a whole date with one surprise in it, with things you already have if you wish.
+
+## romance-early-date
+title: Recreate an early date
+need: romance
+who: couple
+minutes: 60
+effort: 3
+place: home
+spice: 0
+tip: true
+- Bring back one of your first dates using what you have at home.
+
+## space-take-your-time
+title: Keep others away for a while
+need: space
+who: couple
+minutes: 2
+effort: 1
+place: home
+spice: 0
+tip: true
+- Close the door for them and see that nobody comes in for a while.
+
+## space-question-later
+title: Keep your question for later
+need: space
+who: couple
+minutes: 1
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Write your question down and save it for another time.
+
+## space-free-afternoon
+title: A free afternoon with everything covered
+need: space
+who: couple
+minutes: 60
+effort: 3
+place: home
+spice: 0
+tip: true
+- Take over everything for an afternoon so they have nothing to answer to.
+
+## ask-heard
+title: Ask: listen or help?
+need: heard
+who: couple
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Ask: "Do you want me to listen or to help?" and do that one.
+
+## heard-say-back
+title: Say back what you heard
+need: heard
+who: couple
+minutes: 5
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Before you answer, say in your words what you heard and ask if that is right.
+
+## heard-turn-to-them
+title: Put it down and turn to them
+need: heard
+who: couple
+minutes: 5
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Put down what you are doing and look at them while they talk.
+
+## heard-one-more
+title: Ask for one more bit
+need: heard
+who: couple
+minutes: 5
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- When they stop, ask: "Is there more?" and wait.
+
+## heard-twenty-minutes
+title: Twenty calm minutes on their topic
+need: heard
+who: couple
+minutes: 25
+effort: 3
+place: home
+spice: 0
+tip: true
+- Let them choose a topic and listen for twenty minutes without defending or fixing.
+
+## heard-come-back
+title: Come back a day later
+need: heard
+who: couple
+minutes: 10
+effort: 3
+place: anywhere
+spice: 0
+tip: true
+- A day later, ask how things stand with what they told you.
+
+## ask-fun
+title: Ask what would be fun
+need: fun
+who: couple
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Ask: "What silly thing would do us good today?"
+
+## fun-send-silly
+title: Send something silly
+need: fun
+who: couple
+minutes: 2
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Send a funny picture, a pun or a voice message in a strange voice.
+
+## fun-animal-duel
+title: A two-minute drawing duel
+need: fun
+who: couple
+minutes: 5
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Each draws the same animal in two minutes and you compare.
+
+## fun-one-song-dance
+title: Dance to one song
+need: fun
+who: couple
+minutes: 4
+effort: 1
+place: home
+spice: 0
+tip: true
+- Put on one song and dance in the kitchen, badly on purpose if you like.
+
+## fun-home-quiz
+title: A home quiz about your life
+need: fun
+who: couple
+minutes: 45
+effort: 3
+place: home
+spice: 0
+tip: true
+- Prepare ten questions about your life together and play them over a drink.
+
+## fun-mystery-outing
+title: A free mystery outing
+need: fun
+who: couple
+minutes: 60
+effort: 3
+place: outside
+spice: 0
+tip: true
+- Plan an outing that costs nothing and keep the goal a secret.
+
+## ask-presence
+title: Ask how to be there
+need: presence
+who: couple
+minutes: 2
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Ask: "Would it help if I just stayed near?"
+
+## presence-sit-near
+title: Sit near without talking much
+need: presence
+who: couple
+minutes: 5
+effort: 1
+place: home
+spice: 0
+tip: true
+- Sit nearby and let the quiet be. Nothing needs solving.
+
+## presence-small-task-beside
+title: Do your own quiet thing beside them
+need: presence
+who: couple
+minutes: 5
+effort: 1
+place: home
+spice: 0
+tip: true
+- Take a book or a small job and stay in the same room.
+
+## presence-here-message
+title: Send a short "I am here"
+need: presence
+who: couple
+minutes: 2
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Send: "I am here. No need to answer."
+
+## presence-slow-walk
+title: A slow walk with no topic
+need: presence
+who: couple
+minutes: 30
+effort: 3
+place: outside
+spice: 0
+tip: true
+- Invite them for an unhurried walk and let the talk come or not.
+
+## presence-clear-evening
+title: Keep an evening free to be around
+need: presence
+who: couple
+minutes: 60
+effort: 3
+place: home
+spice: 0
+tip: true
+- Move your own plans so that you are at home and unhurried that evening.
+
+## ask-reassure
+title: Ask what would calm the worry
+need: reassure
+who: couple
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Ask: "What would it help to hear from me right now?"
+
+## reassure-we-are-ok
+title: Say that you are all right
+need: reassure
+who: couple
+minutes: 2
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- If it is true, say: "I am here and we are all right."
+
+## reassure-back-time
+title: Say when you will be back
+need: reassure
+who: couple
+minutes: 2
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Tell them when you will be back and keep to it.
+
+## reassure-stays-same
+title: Name one thing that stays
+need: reassure
+who: couple
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Name one thing between you that will not change.
+
+## reassure-talk-through
+title: Talk through the worry and agree a habit
+need: reassure
+who: couple
+minutes: 45
+effort: 3
+place: home
+spice: 0
+tip: true
+- Listen to what worries them and agree on one small habit that helps.
+
+## reassure-note-box
+title: A box of notes for hard days
+need: reassure
+who: couple
+minutes: 60
+effort: 3
+place: home
+spice: 0
+tip: true
+- Write a few short notes and put them in a box to open on a hard day.
+
+## ask-appreciation
+title: Ask what they want noticed
+need: appreciation
+who: couple
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Ask: "What did you do lately that you would like me to see?"
+
+## appreciation-thanks-for-one
+title: Thank them for one usual thing
+need: appreciation
+who: couple
+minutes: 2
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Thank them for something they do so often that nobody mentions it.
+
+## appreciation-tell-effort
+title: Say that you saw the effort
+need: appreciation
+who: couple
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Name the effort, not only the result: "I see how much that took."
+
+## appreciation-in-front
+title: Praise them in front of others
+need: appreciation
+who: couple
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Say something good about them while they can hear it, if that suits them.
+
+## appreciation-thanks-list
+title: A list of twenty small thanks
+need: appreciation
+who: couple
+minutes: 30
+effort: 3
+place: home
+spice: 0
+tip: true
+- Write twenty small things you are grateful for and hand it over.
+
+## appreciation-thank-you-evening
+title: An evening as a thank you
+need: appreciation
+who: couple
+minutes: 60
+effort: 3
+place: home
+spice: 0
+tip: true
+- Cook a favourite meal and say at the table what the thanks is for.
+
+## ask-fairness
+title: Ask what is on their mind to remember
+need: fairness
+who: couple
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Ask: "What are you keeping in your head that I could take over?"
+
+## fairness-running-out
+title: Deal with one thing running out
+need: fairness
+who: couple
+minutes: 5
+effort: 1
+place: home
+spice: 0
+tip: true
+- Notice one thing that is running out and take care of it.
+
+## fairness-shared-list
+title: Look at the shared list first
+need: fairness
+who: couple
+minutes: 5
+effort: 1
+place: anywhere
+spice: 0
+tip: true
+- Check the shared list and pick something up before anyone mentions it.
+
+## fairness-small-routine
+title: Take one small routine for this week
+need: fairness
+who: couple
+minutes: 5
+effort: 1
+place: home
+spice: 0
+tip: true
+- Say which small recurring job is yours this week.
+
+## fairness-who-holds-what
+title: Go over who holds what
+need: fairness
+who: couple
+minutes: 60
+effort: 3
+place: home
+spice: 0
+tip: true
+- Write together who keeps which matter in mind and take one over for good.
+
+## fairness-next-event
+title: Own the planning of the next family event
+need: fairness
+who: couple
+minutes: 60
+effort: 3
+place: home
+spice: 0
+tip: true
+- Take the whole planning of the next celebration or trip, not just a part.
