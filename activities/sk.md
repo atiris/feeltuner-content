@@ -247,3 +247,43 @@ spice: 2
 - Vyhrejte izbu a rozprestrite uterák na posteľ alebo na zem.
 - Jeden štvrťhodinu masíruje druhému chrbát a plecia a pýta sa, či netlačí priveľmi.
 - Vymeňte sa a potom ešte chvíľu ostaňte ležať blízko seba.
+
+## two-minutes
+title: Dve minúty bez rady
+groups: heard
+who: couple, friends
+minutes: 10
+effort: 1
+place: anywhere
+spice: 0
+play: turns
+turn: 2
+- Hrajte vo dvojici. Jeden dve minúty rozpráva na tému z karty, druhý iba počúva a neradí.
+- Kto počúva, potom vlastnými slovami povie, čo zaznelo, a opýta sa: „Je to tak?“
+- Vymeňte sa. Každú kartu môžete preskočiť bez slova.
+
+## good-news
+title: Dobrá správa
+groups: heard, seen
+who: couple, family, friends
+minutes: 5
+effort: 1
+place: anywhere
+spice: 0
+play: turns
+- Jeden povie dobrú vec z posledných dní. Stačí aj malá.
+- Kto počúva, dostane kartu s otázkou a pýta sa ďalej. Každý svoju.
+- Potom rozpráva niekto iný. Každú kartu môžete preskočiť bez slova.
+
+## phone-asleep
+title: Telefón spí
+groups: together
+who: couple, family, friends
+minutes: 15
+effort: 1
+place: anywhere
+spice: 0
+play: quiet
+- Položte telefón displejom nahor medzi seba. Obrazovka stmavne a vy sa venujte jeden druhému.
+- Každých pár minút sa na nej ukáže malá úloha alebo otázka pre všetkých. Potom sama zmizne.
+- Čo sa vám nehodí, pokojne preskočte.

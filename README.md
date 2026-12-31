@@ -30,8 +30,10 @@ Texts are licensed [CC BY 4.0](LICENSE).
 - `activities/<lang>.md` - the pool of things to do: the openings of the thank-you in "Our evening" (`## openings`),
   then one `## <id>` block per activity, the same ids and meta in every language. `title`, `groups` (1-3 of `NEED_GROUPS`),
   `who` (couple, alone, family, friends), `minutes` 1-60, `effort` (1 easy, 2 planned, 3 demanding), `place` (home,
-  outside, anywhere), `spice` 0-3 (above 0 only for couple and alone), then 1-4 steps. Optional: `play` names a mechanic,
+  outside, anywhere), `spice` 0-3 (above 0 only for couple and alone), then 1-4 steps. Optional: `play` names a mechanic
+  (`turns`, `quiet`), `turn` the minutes one talks in `turns`,
   `tip: true` marks a tip for the partner. Our evening draws those for a couple of 20 minutes or more, without `tip` and `play`.
+- `activities/cards/<id>/<lang>.md` - the cards of an activity with `play`, one per line, as many in every language.
 - `safety/<lang>.json` - phrases that show a person may be in danger, see "Serious sentences";
   `safety/fixtures/<lang>.json` their test sentences.
 - `tools/` - the checks (`check.ts`), the model types and validator (`model.ts`), the file

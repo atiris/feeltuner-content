@@ -247,3 +247,43 @@ spice: 2
 - Warm the room and lay a towel on the bed or the floor.
 - One massages the other's back and shoulders for fifteen minutes, asking about pressure.
 - Swap, and stay lying close for a while afterwards.
+
+## two-minutes
+title: Two minutes, no advice
+groups: heard
+who: couple, friends
+minutes: 10
+effort: 1
+place: anywhere
+spice: 0
+play: turns
+turn: 2
+- Play in a pair. One talks for two minutes about the topic on the card, the other only listens and gives no advice.
+- The listener then says back what they heard and asks: "Is that right?"
+- Swap. Any card can be skipped without a word.
+
+## good-news
+title: Good news
+groups: heard, seen
+who: couple, family, friends
+minutes: 5
+effort: 1
+place: anywhere
+spice: 0
+play: turns
+- One of you tells something good that happened. A small thing is enough.
+- Each listener gets a question card and asks on.
+- Then somebody else tells. Any card can be skipped without a word.
+
+## phone-asleep
+title: Phone asleep
+groups: together
+who: couple, family, friends
+minutes: 15
+effort: 1
+place: anywhere
+spice: 0
+play: quiet
+- Lay the phone between you, face up. The screen goes dark and the time is yours.
+- Every few minutes it shows a small task or a question for all of you. Then it goes away by itself.
+- Skip whatever does not suit you.

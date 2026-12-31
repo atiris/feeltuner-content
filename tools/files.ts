@@ -1,4 +1,4 @@
-import { ACTIVITY_PLACES, ACTIVITY_WHO, NEED_GROUPS, PLAYS, type NeedGroup } from './vocab.ts';
+import { ACTIVITY_PLACES, ACTIVITY_WHO, NEED_GROUPS, PLAYS, type NeedGroup, type Play } from './vocab.ts';
 /**
  * Readers of the content files that are not JSON: articles (`articles/<code>/<lang>.md`)
  * and question categories (`questions/<category>/<lang>.md`). Both are a small front
@@ -100,8 +100,10 @@ export interface Activity {
   place: (typeof ACTIVITY_PLACES)[number];
   /** 0 innocent - 3 bold, kept under the couple's limit; above 0 only for a couple or one alone. */
   spice: number;
-  /** The mechanic it is played with. */
-  play?: string;
+  /** The mechanic it is played with, from its own cards. */
+  play?: Play;
+  /** Only with `turns`: the minutes one talks; without it the listeners ask from the cards. */
+  turn?: number;
   /** A tip for the partner. */
   tip?: true;
   steps: string[];
@@ -113,7 +115,7 @@ export interface Activities {
   activities: Activity[];
 }
 
-const ACTIVITY_KEYS = ['title', 'groups', 'who', 'minutes', 'effort', 'place', 'spice', 'play', 'tip'];
+const ACTIVITY_KEYS = ['title', 'groups', 'who', 'minutes', 'effort', 'place', 'spice', 'play', 'turn', 'tip'];
 
 /** The comma-separated ids of one meta line: known ones only, each once. */
 function idList<T extends string>(value: string | undefined, known: readonly T[], fail: () => never): T[] {
@@ -156,7 +158,8 @@ export function parseActivities(raw: string): Activities {
     if (!ACTIVITY_PLACES.includes(place)) fail('bad place');
     if (!inRange(spice, SPICE_RANGE)) fail('bad spice');
     if (spice > 0 && who.some((w) => w !== 'couple' && w !== 'alone')) fail('spice is for a couple or one alone');
-    if (flat.play !== undefined && !PLAYS.includes(flat.play)) fail('unknown play');
+    if (flat.play !== undefined && !(PLAYS as readonly string[]).includes(flat.play)) fail('unknown play');
+    if (flat.turn !== undefined && (flat.play !== 'turns' || !inRange(Number(flat.turn), [1, 10]))) fail('turn is 1 to 10 minutes of the play turns');
     if (flat.tip !== undefined && flat.tip !== 'true') fail('tip is true or left out');
     if (items.length < 1 || items.length > 4) fail('needs 1 to 4 steps');
     pool.activities.push({
@@ -168,13 +171,17 @@ export function parseActivities(raw: string): Activities {
       effort,
       place,
       spice,
-      ...(flat.play ? { play: flat.play } : {}),
+      ...(flat.play ? { play: flat.play as Play } : {}),
+      ...(flat.turn ? { turn: Number(flat.turn) } : {}),
       ...(flat.tip ? { tip: true as const } : {}),
       steps: items,
     });
   }
   return pool;
 }
+
+/** The cards of a played activity (`activities/cards/<id>/<lang>.md`), one per line. */
+export const parseCards = (raw: string): string[] => raw.replace(/^\uFEFF/, '').split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
 
 export interface QuestionCategory {
   category: string;

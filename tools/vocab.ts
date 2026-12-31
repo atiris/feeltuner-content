@@ -48,7 +48,8 @@ export type NeedGroup = (typeof NEED_GROUPS)[number];
 export const ACTIVITY_WHO = ['couple', 'alone', 'family', 'friends'] as const;
 export const ACTIVITY_PLACES = ['home', 'outside', 'anywhere'] as const;
 /** The mechanics an activity can be played with; without one it is plain steps. */
-export const PLAYS: readonly string[] = [];
+export const PLAYS = ['turns', 'quiet'] as const;
+export type Play = (typeof PLAYS)[number];
 
 /** The built-in energy sources: what gave (+) or took (-) energy. */
 export const SOURCE_TAGS = [

@@ -12,11 +12,13 @@ import {
   articleLinkCodes,
   parseArticle,
   parseActivities,
+  parseCards,
   parseQuestions,
   safetyErrors,
   safetyFixtureErrors,
   type Article,
   type Activities,
+  type Activity,
   type QuestionCategory,
   type SafetyFixtures,
   type SafetyList,
@@ -352,6 +354,29 @@ function checkActivities(): void {
   // Everything but the texts is the same in every language, a block missing in one included.
   const shape = (p: Activities): unknown => p.activities.map((a) => ({ ...a, title: '', steps: a.steps.length }));
   for (const p of all.slice(1)) if (!same(shape(p), shape(all[0]!))) fail('activities', 'blocks or their meta differ between languages');
+  checkCards(all[0]?.activities ?? []);
+}
+
+/** Every played activity has its cards in every language, and no cards are left without one. */
+function checkCards(activities: Activity[]): void {
+  const played = activities.filter((a) => a.play).map((a) => a.id);
+  for (const id of dirs('activities/cards')) if (!played.includes(id)) fail(`activities/cards/${id}`, 'no activity with a play has this id');
+  for (const id of played) {
+    const counts = LANGS.map((lang) => {
+      const path = `activities/cards/${id}/${lang}.md`;
+      try {
+        const cards = parseCards(read(path));
+        if (cards.length < 15) fail(path, 'needs at least 15 cards');
+        if (new Set(cards).size !== cards.length) fail(path, 'repeats a card');
+        if (cards.some((c) => c.includes(';'))) fail(path, 'no semicolon in a text for users');
+        return cards.length;
+      } catch (e) {
+        fail(path, (e as Error).message);
+        return 0;
+      }
+    });
+    if (new Set(counts).size > 1) fail(`activities/cards/${id}`, 'every language needs the same number of cards');
+  }
 }
 
 function checkSafety(): void {
