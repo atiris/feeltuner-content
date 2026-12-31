@@ -52,10 +52,10 @@ export type TipNeed = (typeof TIP_NEEDS)[number];
 export const ACTIVITY_WHO = ['couple', 'alone', 'family', 'friends'] as const;
 export const ACTIVITY_PLACES = ['home', 'outside', 'anywhere'] as const;
 /** The mechanics an activity can be played with; without one it is plain steps. */
-export const PLAYS = ['turns', 'quiet', 'hidden', 'secret-card', 'roll', 'deck'] as const;
+export const PLAYS = ['turns', 'quiet', 'hidden', 'secret-card', 'roll', 'deck', 'body', 'walk', 'hunt', 'kit'] as const;
 export type Play = (typeof PLAYS)[number];
-/** The mechanics whose players write everything themselves, so they have no cards. */
-export const PLAYS_WITHOUT_CARDS: readonly Play[] = ['hidden'];
+/** The mechanics with no cards: the players write everything themselves, or the moves are exercise steps. */
+export const PLAYS_WITHOUT_CARDS: readonly Play[] = ['hidden', 'body'];
 
 /**
  * What the one who sees a `secret-card` does with it: draws it on the other's skin, strokes the weather they

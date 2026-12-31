@@ -386,6 +386,54 @@ play: deck
 - Each of the others adds one thing they know or imagine about it.
 - The youngest gives the story a name.
 
+## body-three-minutes
+title: Body in 3 minutes
+groups: rest
+who: alone
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+play: body
+- Choose where the tension sits.
+- Three short moves follow, a minute each.
+
+## awe-walk
+title: Awe walk
+groups: rest
+who: alone
+minutes: 15
+effort: 1
+place: outside
+spice: 0
+play: walk
+- Read one thing to look for.
+- Put the phone away and walk. A soft end calls you back.
+
+## five-funny
+title: Five funny things
+groups: fun
+who: alone
+minutes: 10
+effort: 1
+place: anywhere
+spice: 0
+play: hunt
+- Look around for the five things on the cards.
+- Tick what you find. No photos are taken.
+
+## rainy-kit
+title: Rainy day kit
+groups: reassure
+who: alone
+minutes: 10
+effort: 1
+place: anywhere
+spice: 0
+play: kit
+- Sort cards of things that may help you.
+- What helps can go into your plan for hard days.
+
 ## ask-words
 title: Ask which words would help
 need: words

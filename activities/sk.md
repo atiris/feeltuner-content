@@ -386,6 +386,54 @@ play: deck
 - Každý z ostatných pridá jednu vec, ktorú o tom vie alebo si ju predstavuje.
 - Najmladší dá príbehu meno.
 
+## body-three-minutes
+title: Telo na 3 minúty
+groups: rest
+who: alone
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+play: body
+- Vyber, kde cítiš napätie.
+- Potom prídu tri krátke cviky, každý na minútu.
+
+## awe-walk
+title: Prechádzka za úžasom
+groups: rest
+who: alone
+minutes: 15
+effort: 1
+place: outside
+spice: 0
+play: walk
+- Prečítaj si, na čo sa máš pozerať.
+- Odlož telefón a kráčaj. Jemný koniec ťa zavolá späť.
+
+## five-funny
+title: Päť smiešnych vecí
+groups: fun
+who: alone
+minutes: 10
+effort: 1
+place: anywhere
+spice: 0
+play: hunt
+- Hľadaj okolo seba päť vecí z kariet.
+- Odškrtni, čo nájdeš. Nič sa nefotí.
+
+## rainy-kit
+title: Plán na zlý deň
+groups: reassure
+who: alone
+minutes: 10
+effort: 1
+place: anywhere
+spice: 0
+play: kit
+- Roztrieď karty vecí, ktoré ti môžu pomôcť.
+- Čo pomáha, môžeš pridať do plánu na ťažké dni.
+
 ## ask-words
 title: Opýtaj sa, aké slová pomôžu
 need: words

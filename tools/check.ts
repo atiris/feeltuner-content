@@ -378,10 +378,12 @@ function checkCards(activities: Activity[]): void {
       try {
         const cards = parseCards(read(path));
         // The weathers are picked from a list, the rest are dealt.
-        const least = deal === 'weather' ? 5 : 15;
+        const least = deal === 'weather' ? 5 : play === 'walk' ? 12 : 15;
         if (cards.length < least) fail(path, `needs at least ${least} cards`);
         if (new Set(cards).size !== cards.length) fail(path, 'repeats a card');
         if (cards.some((c) => c.includes(';'))) fail(path, 'no semicolon in a text for users');
+        // The plan's words are told apart by these.
+        if (play === 'kit' && cards.some((c) => /[,.]/.test(c))) fail(path, 'a card of the kit has no comma or period');
         if (play === 'roll') {
           const dice = cards.map(readDiceCard);
           for (const e of diceErrors(dice)) fail(path, e);
