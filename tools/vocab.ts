@@ -136,7 +136,20 @@ export const SOURCE_TAGS = [
   'food',
 ] as const;
 
-export const ENV_CHIPS = ['daylight', 'outside', 'nature', 'movement', 'new_place', 'screens'] as const;
+/** What was part of a day, by group. A child is not offered the `ENV_ADULT` ones. */
+export const ENV_GROUPS = {
+  body: ['slept_long', 'slept_short', 'nap', 'movement', 'shower', 'unwell'],
+  food: ['calm_meal', 'skipped_meal', 'coffee', 'alcohol'],
+  people: ['family_call', 'friends', 'couple_time', 'kids_time', 'helped', 'argument', 'day_alone'],
+  duties: ['work', 'long_work', 'deadline', 'chores', 'errands', 'commute'],
+  rest: ['idle', 'reading', 'hobby', 'music', 'film', 'quiet', 'screens'],
+  outdoors: ['daylight', 'outside', 'nature', 'new_place', 'trip', 'bad_weather'],
+  unusual: ['celebration', 'good_news', 'bad_news', 'expense'],
+} as const;
+export const ENV_CHIPS = Object.values(ENV_GROUPS).flat();
+export const ENV_ADULT: readonly (typeof ENV_CHIPS)[number][] = ['coffee', 'alcohol', 'couple_time', 'kids_time', 'long_work', 'expense'];
+/** Fills the row of the often picked ones while the records say too little. */
+export const ENV_START: readonly (typeof ENV_CHIPS)[number][] = ['slept_long', 'movement', 'outside', 'shower', 'family_call', 'idle', 'work', 'screens'];
 
 /** The values a profile picks from. */
 export const VALUES = [
