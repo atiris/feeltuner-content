@@ -2,7 +2,7 @@
  * The head every kind of idea has in its own content file: a scenario, an article, a game or a tip, and a record
  * the app offers (`app-steps.json`). It says for whom the idea is, when it fits and when it is allowed.
  */
-import type { BodyTrigger, FamilyId, Model } from './model.ts';
+import { ROUTES, type BodyTrigger, type FamilyId, type Model, type Route } from './model.ts';
 import {
   AREAS,
   BODY_REGIONS,
@@ -34,6 +34,8 @@ export type IdeaPart = (typeof ENV_CHIPS)[number] | (typeof SOURCE_TAGS)[number]
 /** When it fits the moment; each list holds when any of it does. */
 export interface IdeaWhen {
   concepts?: string[];
+  /** The route of the strongest feeling, a pleasant one, about me. */
+  routes?: Route[];
   families?: FamilyId[];
   bodyStates?: string[];
   /** Body map marks; holds when any mark fits any of these. */
@@ -111,7 +113,7 @@ export const appStepKeys = (id: string): string[] => [`advice.app.${id}.title`, 
 
 export const INTRO_MAX = 90;
 
-const WHEN_KEYS = ['concepts', 'families', 'bodyStates', 'body', 'districts', 'areas', 'areasOften', 'intensity', 'needs', 'kinds', 'scenarios', 'keywords'];
+const WHEN_KEYS = ['concepts', 'routes', 'families', 'bodyStates', 'body', 'districts', 'areas', 'areasOften', 'intensity', 'needs', 'kinds', 'scenarios', 'keywords'];
 const ONLY_KEYS = ['areas', 'valence', 'child', 'concepts', 'notAtNight', 'evening', 'aboutMe', 'bedtime', 'age'];
 const AVOID_KEYS = ['concepts', 'families'];
 const BLOCKS: Readonly<Record<string, readonly string[]>> = { when: WHEN_KEYS, only: ONLY_KEYS, avoid: AVOID_KEYS };
@@ -197,6 +199,7 @@ export function ideaErrors(idea: Idea, m: Model): string[] {
   const areas = AREAS.filter((a) => a !== 'other');
   const lists: Readonly<Record<string, readonly string[]>> = {
     concepts: ids(m.concepts),
+    routes: ROUTES,
     families: ids(m.families),
     bodyStates: ids(m.bodyStates),
     districts: ids(m.districts),

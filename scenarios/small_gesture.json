@@ -1,0 +1,35 @@
+{
+  "id": "small_gesture",
+  "goal": "express",
+  "for": [
+    "self"
+  ],
+  "minutes": 5,
+  "parts": [
+    "people_close"
+  ],
+  "intent": {},
+  "when": {
+    "routes": [
+      "close"
+    ]
+  },
+  "only": {
+    "valence": "pleasant"
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Algoe, Gable, Maisel 2010, It is the little things: everyday gratitude as a booster shot for romantic relationships (Personal Relationships)",
+      "url": "https://doi.org/10.1111/j.1475-6811.2010.01273.x",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -34,6 +34,8 @@ spice: 0
 intro: One pencil, two hands and not a word.
 for: [self]
 parts: [game, couple_time]
+when:
+  routes: [close]
 - Hold one pencil together over one sheet of paper.
 - Without a word, draw a house, a tree and a dog.
 - Tell each other who you think was leading.
@@ -132,6 +134,8 @@ spice: 0
 intro: Sentence by sentence, and nobody knows where it ends.
 for: [self]
 parts: [game, couple_time]
+when:
+  routes: [close]
 - One starts a story with a single sentence.
 - Take turns adding one sentence each, going on from the last.
 - End it together after twenty sentences.
@@ -148,6 +152,7 @@ intro: A good mood wants to move.
 for: [self]
 parts: [movement, music, couple_time]
 when:
+  routes: [close]
   concepts: [joy, cheerful, in_love, playful]
 only:
   valence: pleasant
@@ -354,7 +359,7 @@ intro: Tell each other one good thing from today.
 for: [self, child]
 parts: [game]
 when:
-  concepts: [joy, pride, cheerful]
+  routes: [lively]
 only:
   valence: pleasant
 - One of you tells something good that happened. A small thing is enough.

@@ -2910,6 +2910,16 @@
   "scenario.curious_not_certain.gentle.step.1": "Napíš, čo vieš a čo len predpokladáš.",
   "scenario.curious_not_certain.gentle.step.2": "Vyber jednu otázku, ktorú sa opýtaš ako prvú, na ich stranu.",
   "scenario.curious_not_certain.gentle.step.3": "Vypočuj si ju skôr, než povieš svoju. Ich zámer a účinok na teba sa môžu líšiť.",
+  "scenario.tell_good_news.intro": "Dobrá správa rastie, keď sa niekto teší s tebou.",
+  "scenario.tell_good_news.gentle.title": "Povedz to niekomu",
+  "scenario.tell_good_news.gentle.step.1": "Vyber si človeka, ktorý sa bude tešiť s tebou.",
+  "scenario.tell_good_news.gentle.step.2": "Povedz mu, čo sa stalo, alebo pošli jednu vetu.",
+  "scenario.tell_good_news.gentle.step.3": "Nechaj ho pýtať sa a chvíľu pri tom zostaňte.",
+  "scenario.small_gesture.intro": "Malá milá vec ukáže, čo cítiš.",
+  "scenario.small_gesture.gentle.title": "Malé gesto",
+  "scenario.small_gesture.gentle.step.1": "Spomeň si na človeka, ktorému toto teplo patrí.",
+  "scenario.small_gesture.gentle.step.2": "Urob pre neho jednu drobnosť: uvar čaj, pošli jednu vetu, usmej sa.",
+  "scenario.small_gesture.gentle.step.3": "Nečakaj nič naspäť.",
   "advice.app.write.title": "Zapíš to",
   "advice.app.write.intro": "Keď to napíšeš, zamotané myšlienky dostanú začiatok aj koniec.",
   "advice.app.gratitude.title": "Zapíš, za čo ďakuješ",
@@ -2919,5 +2929,7 @@
   "advice.app.day.title": "Obzri sa za dňom",
   "advice.app.day.intro": "Spánok, práca či ľudia môžu napovedať, odkiaľ ten pocit prišiel.",
   "advice.app.body.title": "Vyznač to na tele",
-  "advice.app.body.intro": "Keď nájdeš, kde napätie sedí, ľahšie ho uvoľníš."
+  "advice.app.body.intro": "Keď nájdeš, kde napätie sedí, ľahšie ho uvoľníš.",
+  "advice.app.led.title": "Zapíš si, čo k tomu viedlo",
+  "advice.app.led.intro": "V ťažký deň si prečítaš, ako táto dobrá chvíľa prišla."
 }

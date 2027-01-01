@@ -25,9 +25,25 @@
         "gratitude",
         "appreciative",
         "contentment"
+      ],
+      "routes": [
+        "lively"
       ]
     },
     "href": "#/gratitude"
+  },
+  {
+    "id": "led",
+    "for": [
+      "self"
+    ],
+    "minutes": 3,
+    "when": {
+      "routes": [
+        "quiet"
+      ]
+    },
+    "href": "#/new/note"
   },
   {
     "id": "letter",

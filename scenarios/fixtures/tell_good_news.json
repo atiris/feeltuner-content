@@ -1,0 +1,40 @@
+{
+  "must": [
+    {
+      "name": "joy by day",
+      "feelings": {
+        "joy": 3
+      }
+    },
+    {
+      "name": "pride at work",
+      "feelings": {
+        "pride": 3
+      },
+      "areas": [
+        "work"
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "joy late at night",
+      "feelings": {
+        "joy": 3
+      },
+      "hour": 23
+    },
+    {
+      "name": "calm",
+      "feelings": {
+        "calm": 3
+      }
+    },
+    {
+      "name": "sad",
+      "feelings": {
+        "sadness": 3
+      }
+    }
+  ]
+}

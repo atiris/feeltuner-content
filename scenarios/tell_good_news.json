@@ -1,0 +1,36 @@
+{
+  "id": "tell_good_news",
+  "goal": "reconnect",
+  "for": [
+    "self"
+  ],
+  "minutes": 5,
+  "parts": [
+    "people_close"
+  ],
+  "intent": {},
+  "when": {
+    "routes": [
+      "lively"
+    ]
+  },
+  "only": {
+    "valence": "pleasant",
+    "notAtNight": true
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Gable, Reis, Impett, Asher 2004, What do you do when things go right? (Journal of Personality and Social Psychology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15301629/",
+      "checked": "2027-01-01"
+    }
+  ]
+}

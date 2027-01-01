@@ -34,6 +34,8 @@ spice: 0
 intro: Jedna ceruzka, dve ruky a ani slovo.
 for: [self]
 parts: [game, couple_time]
+when:
+  routes: [close]
 - Chyťte spolu jednu ceruzku nad jedným papierom.
 - Bez slova nakreslite dom, strom a psa.
 - Povedzte si, kto podľa vás viedol.
@@ -132,6 +134,8 @@ spice: 0
 intro: Veta po vete a nikto nevie, ako to skončí.
 for: [self]
 parts: [game, couple_time]
+when:
+  routes: [close]
 - Jeden začne príbeh jedinou vetou.
 - Striedajte sa po jednej vete a nadväzujte na tú predošlú.
 - Po dvadsiatich vetách ho spolu uzavrite.
@@ -148,6 +152,7 @@ intro: Dobrá nálada sa chce hýbať.
 for: [self]
 parts: [movement, music, couple_time]
 when:
+  routes: [close]
   concepts: [joy, cheerful, in_love, playful]
 only:
   valence: pleasant
@@ -354,7 +359,7 @@ intro: Povedzte si navzájom jednu dobrú vec z dneška.
 for: [self, child]
 parts: [game]
 when:
-  concepts: [joy, pride, cheerful]
+  routes: [lively]
 only:
   valence: pleasant
 - Jeden povie dobrú vec z posledných dní. Stačí aj malá.

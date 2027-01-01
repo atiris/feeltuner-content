@@ -2910,6 +2910,16 @@
   "scenario.curious_not_certain.gentle.step.1": "Write down what you know, and what you only assume.",
   "scenario.curious_not_certain.gentle.step.2": "Choose one question to ask first, about their side.",
   "scenario.curious_not_certain.gentle.step.3": "Listen to it before you say yours. Their intent and its effect on you may differ.",
+  "scenario.tell_good_news.intro": "Good news grows when somebody is glad with you.",
+  "scenario.tell_good_news.gentle.title": "Tell somebody",
+  "scenario.tell_good_news.gentle.step.1": "Pick a person who will be glad with you.",
+  "scenario.tell_good_news.gentle.step.2": "Tell them what happened, or send one line.",
+  "scenario.tell_good_news.gentle.step.3": "Let them ask, and stay with it a little.",
+  "scenario.small_gesture.intro": "A small kind thing shows what you feel.",
+  "scenario.small_gesture.gentle.title": "A small gesture",
+  "scenario.small_gesture.gentle.step.1": "Think of one person this warmth belongs to.",
+  "scenario.small_gesture.gentle.step.2": "Do one small thing for them: make a tea, send one line, give a smile.",
+  "scenario.small_gesture.gentle.step.3": "Expect nothing back.",
   "advice.app.write.title": "Write it down",
   "advice.app.write.intro": "On paper, a tangle of thoughts gets a beginning and an end.",
   "advice.app.gratitude.title": "Note what you are grateful for",
@@ -2919,5 +2929,7 @@
   "advice.app.day.title": "Look back at the day",
   "advice.app.day.intro": "Sleep, work or people may show where the feeling comes from.",
   "advice.app.body.title": "Mark it on the body",
-  "advice.app.body.intro": "Find the place where the tension sits, it will be easier to loosen."
+  "advice.app.body.intro": "Find the place where the tension sits, it will be easier to loosen.",
+  "advice.app.led.title": "Write down what led here",
+  "advice.app.led.intro": "On a hard day you can read how this good moment came."
 }

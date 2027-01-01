@@ -1,0 +1,40 @@
+{
+  "must": [
+    {
+      "name": "in love",
+      "feelings": {
+        "in_love": 3
+      }
+    },
+    {
+      "name": "tenderness at night",
+      "feelings": {
+        "tenderness": 3
+      },
+      "hour": 23
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "joy",
+      "feelings": {
+        "joy": 3
+      }
+    },
+    {
+      "name": "angry at the partner",
+      "feelings": {
+        "anger": 3
+      },
+      "areas": [
+        "partner"
+      ]
+    },
+    {
+      "name": "longing",
+      "feelings": {
+        "longing": 3
+      }
+    }
+  ]
+}

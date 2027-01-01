@@ -79,6 +79,10 @@ export interface Family {
   color: Oklch;
 }
 
+/** Lively ones are told and played, close ones shown by a small gesture, quiet ones stayed with. */
+export const ROUTES = ['lively', 'close', 'quiet'] as const;
+export type Route = (typeof ROUTES)[number];
+
 export interface Concept {
   id: string;
   family: FamilyId;
@@ -86,6 +90,8 @@ export interface Concept {
   valence: number;
   /** A feeling people commonly feel as pleasant and unpleasant at once (the tone filter's middle chip). */
   ambiguous?: true;
+  /** Pleasant concepts only: what is offered to do with it (`.specify/what-now.md`, Pleasant feelings); `none` keeps the written steps. */
+  route?: Route | 'none';
   /** 0..4 */
   arousal: number;
   tags: Tags;
@@ -546,6 +552,8 @@ export function modelErrors(m: Model): string[] {
     if (c.ambiguous !== undefined && c.ambiguous !== true) err(`${at}: ambiguous is true or absent`);
     if (c.valence === 0 && !c.ambiguous) err(`${at}: a neutral valence is an ambiguous feeling`);
     if (!Number.isInteger(c.arousal) || !inRange(c.arousal, 0, 4)) err(`${at}: arousal out of 0..4`);
+    if (c.valence > 0 ? ![...ROUTES, 'none'].includes(c.route as string) : c.route !== undefined)
+      err(`${at}: a pleasant concept has a route (${ROUTES.join(', ')} or none), no other one`);
     for (const name of Object.keys(TAG_VALUES) as TagName[]) {
       const allowed: readonly string[] = TAG_VALUES[name];
       if (!allowed.includes(c.tags?.[name])) err(`${at}: tag ${name} "${c.tags?.[name]}" invalid`);

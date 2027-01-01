@@ -9,6 +9,9 @@
     "lowDays": true
   },
   "when": {
+    "routes": [
+      "quiet"
+    ],
     "concepts": [
       "joy",
       "contentment",
