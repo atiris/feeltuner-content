@@ -8,7 +8,6 @@
   "intent": {},
   "when": {
     "concepts": [
-      "impatience",
       "under_pressure"
     ],
     "areas": [
@@ -22,7 +21,6 @@
   "only": {
     "valence": "unpleasant",
     "concepts": [
-      "impatience",
       "under_pressure",
       "stress",
       "overwhelmed",

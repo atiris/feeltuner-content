@@ -1,9 +1,9 @@
 {
   "must": [
     {
-      "name": "strong fear",
+      "name": "panic",
       "feelings": {
-        "fear": 4
+        "panic": 5
       }
     }
   ],
@@ -12,6 +12,12 @@
       "name": "quiet joy",
       "feelings": {
         "joy": 3
+      }
+    },
+    {
+      "name": "strong fear",
+      "feelings": {
+        "fear": 4
       }
     }
   ]

@@ -1,6 +1,23 @@
 {
   "must": [
     {
+      "name": "distant from the partner",
+      "feelings": {
+        "distant": 3
+      },
+      "areas": [
+        "partner"
+      ]
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "quiet joy",
+      "feelings": {
+        "joy": 3
+      }
+    },
+    {
       "name": "partner, felt overlooked",
       "feelings": {
         "felt_overlooked": 3
@@ -11,14 +28,6 @@
       "partnerNeeds": [
         "heard"
       ]
-    }
-  ],
-  "mustNot": [
-    {
-      "name": "quiet joy",
-      "feelings": {
-        "joy": 3
-      }
     }
   ]
 }

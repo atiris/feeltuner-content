@@ -6,8 +6,8 @@ tags: [communication, conflict, partner]
 for: [self]
 minutes: 3
 when:
-  concepts: [irritation, frustration, resentment, anger, felt_misunderstood]
-  areas: [partner, family, work]
+  concepts: [irritation, resentment, anger, felt_misunderstood]
+  areas: [partner, family]
   scenarios: [soft_startup, i_statements, conflict_pause]
   keywords: [quarrel, argument, fight, conflict, hádka, spor, konflikt, výčitky]
 ---

@@ -582,7 +582,7 @@ play: kit
 intro: Dnes si môžeš pripraviť, čo pomôže v ťažký deň.
 for: [self]
 when:
-  concepts: [relief, determined]
+  concepts: [relief]
 - Roztrieď karty vecí, ktoré ti môžu pomôcť.
 - Čo pomáha, môžeš pridať do plánu na ťažké dni.
 

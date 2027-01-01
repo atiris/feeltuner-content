@@ -1,9 +1,9 @@
 {
   "must": [
     {
-      "name": "disapproval",
+      "name": "boundaries crossed",
       "feelings": {
-        "disapproval": 3
+        "boundaries_crossed": 3
       }
     }
   ],
@@ -13,6 +13,12 @@
       "feelings": {
         "resentment": 3,
         "fear": 3
+      }
+    },
+    {
+      "name": "disapproval",
+      "feelings": {
+        "disapproval": 3
       }
     }
   ]

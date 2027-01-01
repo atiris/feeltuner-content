@@ -5,12 +5,6 @@
       "feelings": {
         "embarrassment": 3
       }
-    },
-    {
-      "name": "hesitant",
-      "feelings": {
-        "hesitant": 3
-      }
     }
   ],
   "mustNot": [
@@ -25,6 +19,12 @@
       "name": "calm",
       "feelings": {
         "calm": 3
+      }
+    },
+    {
+      "name": "hesitant",
+      "feelings": {
+        "hesitant": 3
       }
     }
   ]

@@ -11,8 +11,7 @@
   "intent": {},
   "when": {
     "concepts": [
-      "homesick",
-      "longing"
+      "homesick"
     ]
   },
   "only": {

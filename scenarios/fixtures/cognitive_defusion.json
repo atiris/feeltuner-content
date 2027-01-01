@@ -1,12 +1,6 @@
 {
   "must": [
     {
-      "name": "regret on a loop",
-      "feelings": {
-        "regret": 2
-      }
-    },
-    {
       "name": "insecure",
       "feelings": {
         "insecure": 3
@@ -25,6 +19,12 @@
       "name": "dread at full strength",
       "feelings": {
         "dread": 5
+      }
+    },
+    {
+      "name": "regret on a loop",
+      "feelings": {
+        "regret": 2
       }
     }
   ]

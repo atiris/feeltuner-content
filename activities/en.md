@@ -582,7 +582,7 @@ play: kit
 intro: Today you can prepare what will help on a hard day.
 for: [self]
 when:
-  concepts: [relief, determined]
+  concepts: [relief]
 - Sort cards of things that may help you.
 - What helps can go into your plan for hard days.
 

@@ -6,7 +6,7 @@ tags: [communication, conversation, loneliness]
 for: [self]
 minutes: 3
 when:
-  concepts: [loneliness, distant, longing, felt_overlooked, felt_excluded, isolated]
+  concepts: [distant]
   areas: [friends, partner, family]
   scenarios: [go_deeper_one_topic, open_questions_keep_talk]
   keywords: [conversation, talk, small talk, awkward, silence, rozhovor, debata, ticho]

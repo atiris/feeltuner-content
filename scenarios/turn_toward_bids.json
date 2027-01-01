@@ -13,8 +13,7 @@
   },
   "when": {
     "concepts": [
-      "distant",
-      "felt_overlooked"
+      "distant"
     ],
     "areas": [
       "partner"
@@ -23,7 +22,6 @@
   "only": {
     "concepts": [
       "distant",
-      "felt_overlooked",
       "loneliness",
       "joy",
       "contentment",

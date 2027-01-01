@@ -8,12 +8,6 @@
       "areas": [
         "work"
       ]
-    },
-    {
-      "name": "impatient",
-      "feelings": {
-        "impatience": 2
-      }
     }
   ],
   "mustNot": [
@@ -38,6 +32,12 @@
         "work"
       ],
       "hour": 22
+    },
+    {
+      "name": "impatient",
+      "feelings": {
+        "impatience": 2
+      }
     }
   ]
 }

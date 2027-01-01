@@ -173,8 +173,10 @@ export interface District {
 export interface Advice {
   kind: 'concept' | 'district';
   id: string;
-  /** Goals of the 2-3 steps, in display order. */
+  /** Goals of the 2-3 steps, in display order; the first one goes first among equals. */
   steps: Goal[];
+  /** The steps that lead outside or to calling somebody, not offered from 21:00 to 5:00; at least one stays for the night. */
+  notAtNight?: Goal[];
 }
 
 export const SUPPORT_GOALS = [...GOALS, 'reconnect'] as const;
@@ -595,6 +597,8 @@ export function modelErrors(m: Model): string[] {
     if (a.steps.length < 2 || a.steps.length > 3) err(`${at}: needs 2-3 steps`);
     if (new Set(a.steps).size !== a.steps.length) err(`${at}: repeats a goal`);
     for (const g of a.steps) if (!GOALS.includes(g)) err(`${at}: unknown goal "${g}"`);
+    for (const g of a.notAtNight ?? []) if (!a.steps.includes(g)) err(`${at}: notAtNight names "${g}", which is not its step`);
+    if (a.notAtNight && a.steps.every((g) => a.notAtNight!.includes(g))) err(`${at}: no step is left for the night`);
   }
   for (const id of [...concepts, ...districts]) {
     const kind = concepts.has(id) ? 'concept' : 'district';
