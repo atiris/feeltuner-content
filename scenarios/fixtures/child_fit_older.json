@@ -43,6 +43,20 @@
         "anger": 2
       },
       "age": "older"
+    },
+    {
+      "name": "jealousy",
+      "feelings": {
+        "jealousy": 5
+      },
+      "age": "older"
+    },
+    {
+      "name": "blamed",
+      "feelings": {
+        "defensiveness": 5
+      },
+      "age": "older"
     }
   ]
 }

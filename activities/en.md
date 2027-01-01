@@ -350,7 +350,7 @@ effort: 1
 place: anywhere
 spice: 0
 play: turns
-intro: Good things last longer when you share them.
+intro: Tell each other one good thing from today.
 for: [self, child]
 parts: [game]
 when:

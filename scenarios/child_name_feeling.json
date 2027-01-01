@@ -28,7 +28,11 @@
       "felt_heard",
       "felt_safe",
       "in_love",
-      "amazed"
+      "amazed",
+      "grief",
+      "shocked",
+      "threatened",
+      "contempt"
     ]
   },
   "steps": [

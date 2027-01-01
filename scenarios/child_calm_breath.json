@@ -17,6 +17,12 @@
       3
     ]
   },
+  "avoid": {
+    "concepts": [
+      "panic",
+      "threatened"
+    ]
+  },
   "steps": [
     "1",
     "2",

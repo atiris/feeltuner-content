@@ -26,6 +26,18 @@
       "feelings": {
         "fear": 5
       }
+    },
+    {
+      "name": "panic",
+      "feelings": {
+        "panic": 2
+      }
+    },
+    {
+      "name": "a real danger",
+      "feelings": {
+        "threatened": 2
+      }
     }
   ]
 }

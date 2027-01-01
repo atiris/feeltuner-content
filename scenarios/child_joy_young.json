@@ -9,12 +9,17 @@
   "when": {
     "concepts": [
       "joy",
-      "pride",
-      "enthusiasm"
+      "pride"
     ]
   },
   "only": {
     "age": "young"
+  },
+  "avoid": {
+    "concepts": [
+      "in_love",
+      "enthusiasm"
+    ]
   },
   "steps": [
     "1",

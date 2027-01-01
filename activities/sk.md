@@ -350,7 +350,7 @@ effort: 1
 place: anywhere
 spice: 0
 play: turns
-intro: Dobré veci vydržia dlhšie, keď sa o ne podelíš.
+intro: Povedzte si navzájom jednu dobrú vec z dneška.
 for: [self, child]
 parts: [game]
 when:

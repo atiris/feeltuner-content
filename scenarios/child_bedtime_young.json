@@ -8,14 +8,22 @@
   "intent": {},
   "when": {
     "concepts": [
-      "fear",
-      "anxiety",
-      "worry"
+      "fear"
+    ],
+    "intensity": [
+      1,
+      3
     ]
   },
   "only": {
     "bedtime": true,
     "age": "young"
+  },
+  "avoid": {
+    "concepts": [
+      "panic",
+      "threatened"
+    ]
   },
   "steps": [
     "1",

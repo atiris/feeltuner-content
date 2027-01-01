@@ -20,6 +20,30 @@
       "feelings": {
         "anger": 4
       }
+    },
+    {
+      "name": "a loss",
+      "feelings": {
+        "grief": 2
+      }
+    },
+    {
+      "name": "a shock",
+      "feelings": {
+        "shocked": 2
+      }
+    },
+    {
+      "name": "a real danger",
+      "feelings": {
+        "threatened": 2
+      }
+    },
+    {
+      "name": "contempt",
+      "feelings": {
+        "contempt": 2
+      }
     }
   ]
 }

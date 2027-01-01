@@ -36,6 +36,20 @@
       "feelings": {
         "joy": 3
       }
+    },
+    {
+      "name": "a child about to start",
+      "feelings": {
+        "enthusiasm": 3
+      },
+      "age": "young"
+    },
+    {
+      "name": "in love",
+      "feelings": {
+        "in_love": 3
+      },
+      "age": "young"
     }
   ]
 }

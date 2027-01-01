@@ -49,6 +49,30 @@
       },
       "age": "older",
       "hour": 11
+    },
+    {
+      "name": "a strong fear",
+      "feelings": {
+        "fear": 5
+      },
+      "age": "older",
+      "hour": 19
+    },
+    {
+      "name": "a real danger",
+      "feelings": {
+        "threatened": 3
+      },
+      "age": "older",
+      "hour": 19
+    },
+    {
+      "name": "panic",
+      "feelings": {
+        "panic": 3
+      },
+      "age": "older",
+      "hour": 19
     }
   ]
 }

@@ -20,6 +20,12 @@
   "only": {
     "age": "older"
   },
+  "avoid": {
+    "concepts": [
+      "jealousy",
+      "defensiveness"
+    ]
+  },
   "steps": [
     "1",
     "2",
