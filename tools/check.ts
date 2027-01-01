@@ -20,6 +20,7 @@ import {
   diceErrors,
   readDiceCard,
   readLotteryCard,
+  readMatchCard,
   readSecretCard,
   safetyErrors,
   safetyFixtureErrors,
@@ -413,7 +414,7 @@ function checkCards(activities: Activity[]): void {
       try {
         const cards = parseCards(read(path));
         // The weathers are picked from a list, the rest are dealt.
-        const least = deal === 'weather' ? 9 : play === 'walk' ? 12 : 15;
+        const least = deal === 'weather' ? 9 : play === 'walk' ? 12 : play === 'match' ? 30 : 15;
         if (cards.length < least) fail(path, `needs at least ${least} cards`);
         if (new Set(cards).size !== cards.length) fail(path, 'repeats a card');
         if (cards.some((c) => c.includes(';'))) fail(path, 'no semicolon in a text for users');
@@ -428,6 +429,14 @@ function checkCards(activities: Activity[]): void {
         if (play === 'lottery') {
           const ids = cards.map((line) => readLotteryCard(line).id);
           if (ids.join() !== [...LOTTERY_THINGS, ...LOTTERY_REWARDS].join()) fail(path, 'has other ids than the built-in things and rewards, in their order');
+        }
+        if (play === 'match') {
+          const read = cards.map(readMatchCard);
+          // Five games in a row without a question asked twice.
+          if (read.filter((c) => c.other).length < 20) fail(path, 'needs at least 20 questions about one of the two');
+          if (read.filter((c) => !c.other).length < 5) fail(path, 'needs at least 5 questions about both');
+          // The questions differ between languages only in their words.
+          shapes.push(read.map((c) => `${c.other ? 'one' : c.who ? 'who' : 'both'} ${c.options.length}`).join());
         }
         if (deal) {
           const read = cards.map((c) => readSecretCard(c, deal));

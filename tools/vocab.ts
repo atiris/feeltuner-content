@@ -52,7 +52,7 @@ export type TipNeed = (typeof TIP_NEEDS)[number];
 export const ACTIVITY_WHO = ['couple', 'alone', 'family', 'friends'] as const;
 export const ACTIVITY_PLACES = ['home', 'outside', 'anywhere'] as const;
 /** The mechanics an activity can be played with; without one it is plain steps. */
-export const PLAYS = ['turns', 'quiet', 'hidden', 'secret-card', 'roll', 'deck', 'body', 'walk', 'hunt', 'kit', 'lottery'] as const;
+export const PLAYS = ['turns', 'quiet', 'hidden', 'secret-card', 'roll', 'deck', 'body', 'walk', 'hunt', 'kit', 'lottery', 'match'] as const;
 export type Play = (typeof PLAYS)[number];
 /** What the phone can do beside the steps of an activity that is not played: draw the way of a walk. */
 export const TOOLS = ['way'] as const;

@@ -424,6 +424,23 @@ only:
 - Then pass the phone on. Nobody sees what the others wrote.
 - At the end everything shows at once and you read it aloud. A blank note can be said instead.
 
+## match
+title: In tune
+groups: seen, together, fun
+who: couple
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+play: match
+intro: Five questions about today and two answers at the same moment.
+for: [self]
+parts: [game, couple_time]
+- Put the phone between you, each at one end of it. Each half is turned to one of you.
+- You both get the same question about today. It is about one of you, and the other guesses. Some are about both.
+- The phone counts three, two, one. Then you both tap. The answers open only once both are in.
+- After five questions you see how well you read each other today.
+
 ## back-drawing
 title: Back drawing
 groups: touch

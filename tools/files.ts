@@ -449,6 +449,27 @@ export function safetyFixtureErrors(f: SafetyFixtures): string[] {
   return out;
 }
 
+/**
+ * One line of the cards of a `match`: "for the one asked about | for the one who guesses | option / option", 2 or 3 options.
+ * A question about both has one text after its mark: `both`, or `who` when the first two options are "me / you".
+ */
+export interface MatchCard {
+  /** By the one it is about, or by both. */
+  own: string;
+  /** By the one who guesses; none when it is about both. */
+  other?: string;
+  options: string[];
+  /** The first two options are me and you, so the two agree when they tap opposite ones. */
+  who: boolean;
+}
+
+export function readMatchCard(line: string): MatchCard {
+  const [first, second, list, ...more] = line.split('|').map((s) => s.trim());
+  const options = list?.split('/').map((s) => s.trim()) ?? [];
+  if (!first || !second || more.length || !inRange(options.length, [2, 3]) || new Set(options).size !== options.length || options.some((o) => !o)) throw new Error(`cards: cannot read "${line}"`);
+  return first === 'both' || first === 'who' ? { own: second, options, who: first === 'who' } : { own: first, other: second, options, who: false };
+}
+
 /** One line of the cards of a `lottery`: "id | text", the id of a thing or a reward. */
 export function readLotteryCard(line: string): { id: string; text: string } {
   const [id, text, ...more] = line.split('|').map((s) => s.trim());

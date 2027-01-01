@@ -33,7 +33,7 @@ Texts are licensed [CC BY 4.0](LICENSE).
   then one `## <id>` block per activity, the same ids and meta in every language. The head of an idea (below), `title`, `groups` (1-3 of `NEED_GROUPS`),
   `who` (couple, alone, family, friends), `effort` (1 easy, 2 planned, 3 demanding), `place` (home,
   outside, anywhere), `spice` 0-3 (above 0 only for couple and alone), then 1-4 steps. Optional: `tool: way` lets the phone draw the way beside the steps of a game without `play`, `play` names a mechanic
-  (`turns`, `quiet`, `hidden`, `secret-card`), `turn` the minutes one talks in `turns`,
+  (`PLAYS`), `turn` the minutes one talks in `turns`,
   `each` the minutes of each of two who swap (`minutes` is twice it),
   shown as "15 + 15 min". At least 20 openings.
   Our evening draws those for a couple of 15 minutes or more, without `tip` and `play`.
@@ -50,6 +50,9 @@ Texts are licensed [CC BY 4.0](LICENSE).
   (`DICE_TAGS`): `home` or `outside` (none: both), `long` (needs 30 minutes), and `talk`, `silent`, `walk`, `still`,
   `look`, `dark`. Every combination that can be rolled must be safe and free, and no two of `DICE_CLASHES` may meet.
   A `deck` is plain questions.
+  A `match` is `for the one it is about | for the one who guesses | option / option`, with 2 or 3 options. A question about both has one text after a mark,
+  `both | text | options`, or `who | text | me / you / the same` where the first two options are the players. Always about today, no blame, no test of love,
+  nothing about money, sex or health, in Slovak without gendered forms. At least 20 about one and 5 about both.
   A `lottery` is `id | text`: the things and then the rewards of `vocab.ts` (`LOTTERY_THINGS`, `LOTTERY_REWARDS`), in their order.
 - `safety/<lang>.json` - phrases that show a person may be in danger, see "Serious sentences";
   `safety/fixtures/<lang>.json` their test sentences.

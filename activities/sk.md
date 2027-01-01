@@ -424,6 +424,23 @@ only:
 - Potom telefón podaj ďalej. Nikto nevidí, čo napísali ostatní.
 - Na konci sa všetko ukáže naraz a čítate nahlas. Kto nechal lístok prázdny, môže to povedať.
 
+## match
+title: Naladení
+groups: seen, together, fun
+who: couple
+minutes: 3
+effort: 1
+place: anywhere
+spice: 0
+play: match
+intro: Päť otázok o dnešku a dve odpovede v tej istej chvíli.
+for: [self]
+parts: [game, couple_time]
+- Telefón položte medzi seba a každý si sadnite k jednému jeho koncu. Každá polovica je otočená k jednému z vás.
+- Obaja dostanete tú istú otázku o dnešku. Týka sa jedného z vás a druhý háda. Niektoré sú o vás oboch.
+- Telefón odpočíta tri, dva, jeden. Potom ťuknete obaja. Odpovede sa ukážu, až keď sú obe.
+- Po piatich otázkach uvidíte, ako ste sa dnes trafili.
+
 ## back-drawing
 title: Kresba na chrbte
 groups: touch
