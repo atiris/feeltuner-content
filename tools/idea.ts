@@ -82,6 +82,9 @@ export interface IdeaOnly {
 export interface IdeaAvoid {
   concepts?: string[];
   families?: FamilyId[];
+  bodyStates?: string[];
+  /** Life areas of the current entry. */
+  areas?: string[];
 }
 
 export interface Idea {
@@ -115,7 +118,7 @@ export const INTRO_MAX = 90;
 
 const WHEN_KEYS = ['concepts', 'routes', 'families', 'bodyStates', 'body', 'districts', 'areas', 'areasOften', 'intensity', 'needs', 'kinds', 'scenarios', 'keywords'];
 const ONLY_KEYS = ['areas', 'valence', 'child', 'concepts', 'notAtNight', 'evening', 'aboutMe', 'bedtime', 'age'];
-const AVOID_KEYS = ['concepts', 'families'];
+const AVOID_KEYS = ['concepts', 'families', 'bodyStates', 'areas'];
 const BLOCKS: Readonly<Record<string, readonly string[]>> = { when: WHEN_KEYS, only: ONLY_KEYS, avoid: AVOID_KEYS };
 
 /** The meta lines of a markdown file: `key: value`, and the keys of a block two spaces deeper. */

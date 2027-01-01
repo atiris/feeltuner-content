@@ -1,0 +1,76 @@
+{
+  "id": "two_lists",
+  "goal": "understand",
+  "for": [
+    "self"
+  ],
+  "minutes": 10,
+  "intent": {},
+  "when": {
+    "concepts": [
+      "stress",
+      "overwhelmed",
+      "helplessness",
+      "stuck"
+    ],
+    "intensity": [
+      1,
+      4
+    ]
+  },
+  "avoid": {
+    "areas": [
+      "health"
+    ],
+    "bodyStates": [
+      "unwell"
+    ],
+    "concepts": [
+      "panic",
+      "hopelessness",
+      "despair",
+      "fear",
+      "threatened",
+      "terrified",
+      "intimidated",
+      "frozen",
+      "trapped",
+      "attacked",
+      "boundaries_crossed",
+      "humiliated",
+      "hurt",
+      "betrayed",
+      "wronged",
+      "disrespected",
+      "provoked",
+      "hostile",
+      "defensiveness",
+      "anger",
+      "furious"
+    ]
+  },
+  "steps": [
+    "name",
+    "lists",
+    "choose"
+  ],
+  "actions": {
+    "lists": "diary"
+  },
+  "variants": [
+    "gentle"
+  ],
+  "article": "stress-two-lists",
+  "sources": [
+    {
+      "title": "WHO: Stress",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/stress",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Troy, Shallcross, Mauss 2013, A person-by-situation approach to emotion regulation (abstract)",
+      "url": "https://europepmc.org/article/MED/24145331",
+      "checked": "2027-01-01"
+    }
+  ]
+}

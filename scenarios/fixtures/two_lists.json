@@ -1,0 +1,18 @@
+{
+  "must": [
+    { "name": "stressed", "feelings": { "stress": 2 } },
+    { "name": "overwhelmed", "feelings": { "overwhelmed": 3 } },
+    { "name": "helpless", "feelings": { "helplessness": 3 } },
+    { "name": "stuck", "feelings": { "stuck": 3 } }
+  ],
+  "mustNot": [
+    { "name": "stressed about health", "feelings": { "stress": 3 }, "areas": ["health"] },
+    { "name": "helpless and unwell", "feelings": { "helplessness": 3 }, "bodyStates": ["unwell"] },
+    { "name": "helpless and without hope", "feelings": { "helplessness": 3, "hopelessness": 3 } },
+    { "name": "stressed and afraid of somebody", "feelings": { "stress": 3, "intimidated": 3 } },
+    { "name": "stressed in a quarrel", "feelings": { "stress": 3, "anger": 3 } },
+    { "name": "the strongest stress", "feelings": { "stress": 5 } },
+    { "name": "worried", "feelings": { "worry": 2 } },
+    { "name": "bored", "feelings": { "boredom": 2 } }
+  ]
+}
