@@ -177,7 +177,7 @@ function checkLocales(m: Model): Record<string, string> {
 }
 
 const DAY = /^\d{4}-\d{2}-\d{2}$/;
-const KEYS = ['id', 'goal', 'for', 'intent', 'triggers', 'avoid_when', 'steps', 'actions', 'pacer', 'article', 'variants', 'sources'];
+const KEYS = ['id', 'goal', 'for', 'intent', 'triggers', 'only', 'avoid_when', 'steps', 'actions', 'pacer', 'article', 'variants', 'sources'];
 const INTENT_KEYS = ['tension', 'relNeedMissed', 'sources', 'env', 'poorSleep', 'calmLow', 'valueLow', 'lowDays', 'driftToward', 'longStay'];
 const FIXTURE_KEYS = [
   'name',
@@ -246,6 +246,13 @@ function scenarioErrors(m: Model, s: Scenario, fixtures: ScenarioFixtures | unde
       if (i[k] !== undefined && i[k] !== true) err(`intent: ${k} must be true when set`);
     for (const k of ['driftToward', 'longStay'] as const) if (i[k] !== undefined && !i[k].length) err(`intent: ${k} is empty`);
   }
+  if (!Object.keys(s.triggers).length && !Object.keys(i ?? {}).length) err('needs a trigger or an intent, nothing would offer it');
+  const only = s.only ?? {};
+  if (s.only && !Object.keys(only).length) err('only: is empty');
+  for (const k of Object.keys(only)) if (!['areas', 'valence', 'child', 'notAtNight'].includes(k)) err(`only: unknown key "${k}"`);
+  if (only.areas && !only.areas.length) err('only: areas is empty');
+  if (only.valence !== undefined && !['unpleasant', 'pleasant'].includes(only.valence)) err('only: bad valence');
+  for (const k of ['child', 'notAtNight'] as const) if (only[k] !== undefined && only[k] !== true) err(`only: ${k} must be true when set`);
   if (!Array.isArray(s.sources)) err('sources missing');
   for (const src of s.sources ?? []) {
     if (!src.title?.trim() || !/^https:\/\//.test(src.url) || !DAY.test(src.checked)) err(`bad source "${src.title}"`);

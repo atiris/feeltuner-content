@@ -18,6 +18,9 @@
       "homesick"
     ]
   },
+  "only": {
+    "notAtNight": true
+  },
   "steps": [
     "who",
     "what",

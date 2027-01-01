@@ -13,6 +13,9 @@
       "lowlands"
     ]
   },
+  "only": {
+    "notAtNight": true
+  },
   "steps": [
     "1",
     "2",

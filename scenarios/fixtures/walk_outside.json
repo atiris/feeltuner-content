@@ -5,16 +5,6 @@
       "feelings": {
         "sadness": 2
       }
-    },
-    {
-      "name": "joy after days indoors",
-      "feelings": {
-        "joy": 3
-      },
-      "env": [
-        "screens",
-        "daylight"
-      ]
     }
   ],
   "mustNot": [
@@ -31,6 +21,16 @@
       },
       "env": [
         "nature"
+      ]
+    },
+    {
+      "name": "joy after days indoors",
+      "feelings": {
+        "joy": 3
+      },
+      "env": [
+        "screens",
+        "daylight"
       ]
     }
   ]

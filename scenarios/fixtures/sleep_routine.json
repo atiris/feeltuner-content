@@ -12,18 +12,6 @@
       "bodyStates": [
         "tired"
       ]
-    },
-    {
-      "name": "poor sleep lately",
-      "feelings": {
-        "impatience": 2
-      },
-      "sources": [
-        {
-          "tag": "sleep",
-          "sign": "-"
-        }
-      ]
     }
   ],
   "mustNot": [
@@ -39,6 +27,18 @@
         "tired"
       ],
       "audience": "child"
+    },
+    {
+      "name": "impatient, poor sleep noted as a drain alone",
+      "feelings": {
+        "impatience": 2
+      },
+      "sources": [
+        {
+          "tag": "sleep",
+          "sign": "-"
+        }
+      ]
     }
   ]
 }

@@ -8,6 +8,11 @@
     ]
   },
   "triggers": {
+    "concepts": [
+      "stress",
+      "under_pressure",
+      "drained"
+    ],
     "areas": [
       "work"
     ],
@@ -15,6 +20,12 @@
       1,
       4
     ]
+  },
+  "only": {
+    "areas": [
+      "work"
+    ],
+    "valence": "unpleasant"
   },
   "avoid_when": {
     "concepts": [

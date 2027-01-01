@@ -18,6 +18,12 @@
       "min": 4
     }
   },
+  "only": {
+    "areas": [
+      "work"
+    ],
+    "valence": "unpleasant"
+  },
   "avoid_when": {
     "concepts": [
       "panic",

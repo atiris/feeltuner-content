@@ -1,14 +1,17 @@
 {
   "must": [
     {
-      "name": "health scored low",
-      "valueLow": "health"
-    },
-    {
       "name": "torn",
       "feelings": {
         "torn": 3
       }
+    },
+    {
+      "name": "disillusioned, health scored low",
+      "feelings": {
+        "disillusioned": 3
+      },
+      "valueLow": "health"
     }
   ],
   "mustNot": [
@@ -22,6 +25,13 @@
       "name": "a child with a low value",
       "valueLow": "fun",
       "audience": "child"
+    },
+    {
+      "name": "a low value alone",
+      "feelings": {
+        "joy": 3
+      },
+      "valueLow": "health"
     }
   ]
 }

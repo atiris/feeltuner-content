@@ -19,6 +19,21 @@
       "areas": [
         "kids"
       ]
+    },
+    {
+      "name": "sad, no child in it",
+      "feelings": {
+        "sadness": 3
+      }
+    },
+    {
+      "name": "joy with the kids",
+      "feelings": {
+        "joy": 3
+      },
+      "areas": [
+        "kids"
+      ]
     }
   ]
 }

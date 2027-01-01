@@ -10,6 +10,9 @@
       "partner"
     ]
   },
+  "only": {
+    "valence": "unpleasant"
+  },
   "avoid_when": {
     "concepts": [
       "panic"

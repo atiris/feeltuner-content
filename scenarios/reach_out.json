@@ -19,6 +19,9 @@
       "felt_rejected"
     ]
   },
+  "only": {
+    "notAtNight": true
+  },
   "steps": [
     "1",
     "2",

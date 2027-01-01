@@ -3,7 +3,20 @@
   "goal": "reconnect",
   "for": "close",
   "intent": {},
-  "triggers": {},
+  "triggers": {
+    "families": [
+      "threat",
+      "obstacle",
+      "rejection",
+      "loss",
+      "social",
+      "connection",
+      "mixed"
+    ]
+  },
+  "only": {
+    "valence": "unpleasant"
+  },
   "steps": [
     "1",
     "2",

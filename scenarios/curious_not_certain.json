@@ -13,6 +13,9 @@
       "disrespected"
     ]
   },
+  "only": {
+    "valence": "unpleasant"
+  },
   "steps": [
     "1",
     "2",

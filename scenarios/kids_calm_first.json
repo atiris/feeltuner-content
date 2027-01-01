@@ -8,6 +8,10 @@
       "kids"
     ]
   },
+  "only": {
+    "valence": "unpleasant",
+    "child": true
+  },
   "steps": [
     "1",
     "2",

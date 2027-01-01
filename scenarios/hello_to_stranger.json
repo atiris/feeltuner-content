@@ -12,6 +12,9 @@
       "felt_excluded"
     ]
   },
+  "only": {
+    "notAtNight": true
+  },
   "steps": [
     "1",
     "2",

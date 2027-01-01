@@ -19,6 +19,15 @@
       "areas": [
         "partner"
       ]
+    },
+    {
+      "name": "strong joy with a partner",
+      "feelings": {
+        "joy": 4
+      },
+      "areas": [
+        "partner"
+      ]
     }
   ]
 }

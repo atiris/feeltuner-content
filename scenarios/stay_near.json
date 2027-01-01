@@ -9,6 +9,9 @@
       5
     ]
   },
+  "only": {
+    "valence": "unpleasant"
+  },
   "steps": [
     "1",
     "2",

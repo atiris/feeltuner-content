@@ -3,7 +3,17 @@
   "goal": "understand",
   "for": "child",
   "intent": {},
-  "triggers": {},
+  "triggers": {
+    "families": [
+      "threat",
+      "obstacle",
+      "rejection",
+      "loss",
+      "social",
+      "connection",
+      "mixed"
+    ]
+  },
   "steps": [
     "1",
     "2",

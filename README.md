@@ -80,7 +80,8 @@ Its fixtures, `scenarios/fixtures/tea_break.json`:
 ```
 
 - `goal`: `body`, `understand`, `express`, `redirect`, `anchor` or `reconnect`. `for`: `self`, `close` or `child`.
-- `triggers` (concept, family, body state, district, area, intensity ...) say when it fits the moment; `intent` names patterns over the week (tension, missed needs, long stay in a district ...); `avoid_when` rules it out.
+- `triggers` (concept, family, body state, district, area, intensity ...) say when it fits the moment; `intent` names patterns over the week (tension, missed needs, long stay in a district ...); `avoid_when` rules it out. A district, energy sources, the surroundings, a low value, the past week or the log only raise a scenario that something in the moment already offers.
+- `only`: optional, when it is allowed at all. Every given field must hold and what is not known counts as not met: `areas` (one is named), `valence` (`unpleasant` or `pleasant`, by the strongest feeling), `child: true` (the area `kids` is named), `notAtNight: true` (it takes the person out or calls somebody, so not from 21:00 to 5:00).
 - `variants`: `short`, `gentle`, `practical`; the first is the rules' pick. `pacer: true` draws the breathing pacer.
 - `actions`: optional, step id -> what the card offers under that step's text: `diary` (a new journal entry) or `timer:<minutes>` (1-60, a countdown inside the card). Where the variants' texts differ, give one per variant: `{ "short": "timer:10", "practical": "timer:25" }`. An action whose feature is off, or in a child's or guest's session, is not shown, so the text must work alone.
 - `article`: the code of an article (see below) that the card links to.

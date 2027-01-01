@@ -16,6 +16,15 @@
       "feelings": {
         "worry": 2
       }
+    },
+    {
+      "name": "strong joy about health",
+      "feelings": {
+        "joy": 4
+      },
+      "areas": [
+        "health"
+      ]
     }
   ]
 }

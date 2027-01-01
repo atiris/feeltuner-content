@@ -26,6 +26,9 @@
       4
     ]
   },
+  "only": {
+    "notAtNight": true
+  },
   "avoid_when": {
     "concepts": [
       "panic"

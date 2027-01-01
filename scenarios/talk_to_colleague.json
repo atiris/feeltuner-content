@@ -12,6 +12,10 @@
       "work"
     ]
   },
+  "only": {
+    "valence": "unpleasant",
+    "notAtNight": true
+  },
   "avoid_when": {
     "concepts": [
       "panic",

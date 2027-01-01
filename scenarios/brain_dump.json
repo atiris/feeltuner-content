@@ -12,6 +12,9 @@
       "under_pressure"
     ]
   },
+  "only": {
+    "valence": "unpleasant"
+  },
   "avoid_when": {
     "concepts": [
       "panic"

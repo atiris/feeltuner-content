@@ -16,6 +16,15 @@
       "feelings": {
         "anger": 3
       }
+    },
+    {
+      "name": "joy with the kids",
+      "feelings": {
+        "joy": 3
+      },
+      "areas": [
+        "kids"
+      ]
     }
   ]
 }

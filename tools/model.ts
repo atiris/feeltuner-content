@@ -255,6 +255,21 @@ export const scenarioTitleKey = (id: string, variant: Variant): string => `scena
 export const scenarioStepKey = (id: string, variant: Variant, step: string): string => `scenario.${id}.${variant}.step.${step}`;
 
 /**
+ * When a scenario is allowed at all, whatever its triggers say. Every given field must hold, and
+ * what is not known counts as not met.
+ */
+export interface ScenarioOnly {
+  /** One of these areas is named. */
+  areas?: string[];
+  /** What the strongest feeling is like; an ambiguous or neutral one is neither. */
+  valence?: 'unpleasant' | 'pleasant';
+  /** The moment is about a child: the area `kids` is named. */
+  child?: true;
+  /** It takes the person out or calls somebody, so not from 21:00 to 5:00. */
+  notAtNight?: true;
+}
+
+/**
  * A support playbook (.specify/ai-support.md), one file per scenario in `content/scenarios/`;
  * its texts live under `scenario.<id>.<variant>.title|step.<stepId>`.
  */
@@ -277,6 +292,7 @@ export interface Scenario {
     /** Inclusive [min, max] of the strongest current feeling, 1..5. */
     intensity?: [number, number];
   };
+  only?: ScenarioOnly;
   /** Ordered ids of the guided steps; every variant has a text for each. */
   steps: string[];
   /** Step id -> its action, one for all variants or per variant where their texts differ. */
@@ -640,7 +656,7 @@ export function modelErrors(m: Model): string[] {
     }
     for (const id of [...(s.triggers.districts ?? []), ...(s.intent.driftToward ?? []), ...(s.intent.longStay ?? [])])
       if (!districts.has(id)) err(`${at}: unknown district "${id}"`);
-    for (const id of [...(s.triggers.areas ?? []), ...(s.triggers.areasOften?.areas ?? [])])
+    for (const id of [...(s.triggers.areas ?? []), ...(s.triggers.areasOften?.areas ?? []), ...(s.only?.areas ?? [])])
       if (!isIn(AREAS, id) || id === 'other') err(`${at}: unknown area "${id}"`);
     if (s.triggers.areasOften && !inRange(s.triggers.areasOften.min, 2, 7)) err(`${at}: bad areasOften count`);
     const [lo, hi] = s.triggers.intensity ?? [1, 5];
