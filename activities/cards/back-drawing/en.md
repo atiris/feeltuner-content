@@ -18,23 +18,4 @@ smile | smile
 spiral | spiral
 zigzag | zigzag
 ladder | ladder
-YES
-HI
-WOW
-coffee cup
-mountains
-sea waves
-rain
-a cat
-a butterfly
-a mushroom
-a key
-an apple
-a balloon
-a bicycle
-an ice cream
-a candle
-a letter in an envelope
-glasses
-I AM HERE
-THANK YOU
+rain | rain

@@ -437,9 +437,9 @@ deal: draw
 intro: Obrázok, ktorý možno len cítiť.
 for: [self, child]
 parts: [game]
-- Komu sa bude kresliť, vyberie si chrbát, dlaň alebo predlaktie. Alebo povie „Dnes nie“.
-- Druhý potajomky uvidí kartu a nakreslí ju tam prstom.
-- Prvý háda. Potom sa vymeňte.
+- Šípka ukáže, kto kreslí prvý. Ten potajomky uvidí, čo nakresliť, a obrázok skryje.
+- Nakreslí to prstom druhému na chrbát, do dlane alebo na predlaktie.
+- Druhý háda z piatich možností. Potom sa vymeňte. Body máte spolu.
 - Stop platí vždy.
 
 ## feeling-charades
@@ -495,9 +495,9 @@ parts: [game]
 when:
   concepts: [worry, nervous, boredom]
   needs: [touch]
-- Komu sa bude kresliť, vyberie počasie. Alebo povie „Dnes nie“.
-- Druhý uvidí ťahy a urobí to počasie na jeho chrbte.
-- Namiesto ruky môže hrať plyšová hračka.
+- Komu sa bude kresliť, vyberie tri počasia. Telefón jedno z nich potajomky vylosuje.
+- Druhý to počasie robí na jeho chrbte, ako chce: teplom dlaní, prstami, tvárou, nosom či dychom. Predmet nekreslí.
+- Prvý háda z tých troch. Potom sa vymeňte. Body máte spolu.
 - Stop platí vždy.
 
 ## first-time-dice

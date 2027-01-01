@@ -18,23 +18,4 @@ dáždnik | umbrella
 špirála | spiral
 cikcak | zigzag
 rebrík | ladder
-ÁNO
-AHOJ
-JÉJ
-šálka kávy
-hory
-morské vlny
-dážď
-mačka
-motýľ
-huba
-kľúč
-jablko
-balón
-bicykel
-zmrzlina
-sviečka
-list v obálke
-okuliare
-SOM TU
-ĎAKUJEM
+dážď | rain

@@ -413,7 +413,7 @@ function checkCards(activities: Activity[]): void {
       try {
         const cards = parseCards(read(path));
         // The weathers are picked from a list, the rest are dealt.
-        const least = deal === 'weather' ? 5 : play === 'walk' ? 12 : 15;
+        const least = deal === 'weather' ? 9 : play === 'walk' ? 12 : 15;
         if (cards.length < least) fail(path, `needs at least ${least} cards`);
         if (new Set(cards).size !== cards.length) fail(path, 'repeats a card');
         if (cards.some((c) => c.includes(';'))) fail(path, 'no semicolon in a text for users');
@@ -433,7 +433,7 @@ function checkCards(activities: Activity[]): void {
           const read = cards.map((c) => readSecretCard(c, deal));
           // What must be the same in every language: the drawings, the feelings, or how many are for a child.
           if (deal === 'words') shapes.push(String(read.filter((c) => c.kid).length));
-          else shapes.push(read.map((c) => (deal === 'act' ? c.word : (c.shape ?? ''))).join());
+          else shapes.push(read.map((c) => (deal === 'act' ? c.word : (c.shape ?? c.sky ?? ''))).join());
           if (deal === 'act') for (const { word } of read) if (!acted(word)) fail(path, `${word} is not a feeling to act`);
         }
         return cards.length;

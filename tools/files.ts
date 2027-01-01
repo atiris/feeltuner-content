@@ -1,5 +1,5 @@
 import { metaList, readIdea, readMeta, type Idea, type IdeaText } from './idea.ts';
-import { ACTIVITY_PLACES, ACTIVITY_WHO, CARD_SHAPES, DEALS, NEED_GROUPS, PLAYS, TIP_NEEDS, TOOLS, DICE_CLASHES, DICE_PARTS, DICE_SETTINGS, DICE_TAGS, type CardShape, type Deal, type DicePart, type DiceSetting, type DiceTag, type NeedGroup, type Play, type TipNeed, type Tool } from './vocab.ts';
+import { ACTIVITY_PLACES, ACTIVITY_WHO, CARD_SHAPES, DEALS, NEED_GROUPS, PLAYS, TIP_NEEDS, TOOLS, WEATHER_KINDS, DICE_CLASHES, DICE_PARTS, DICE_SETTINGS, DICE_TAGS, type CardShape, type Deal, type DicePart, type DiceSetting, type DiceTag, type NeedGroup, type Play, type TipNeed, type Tool, type WeatherKind } from './vocab.ts';
 /**
  * Readers of the content files that are not JSON: articles (`articles/<code>/<lang>.md`)
  * and question categories (`questions/<category>/<lang>.md`). Both are a small front
@@ -260,14 +260,13 @@ export function parseActivities(raw: string): Activities {
 export const parseCards = (raw: string): string[] => raw.replace(/^\uFEFF/, '').split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
 
 /**
- * One line of the cards of a `secret-card`, by its deal: `draw` "word" or "word | shape", `weather`
- * "word | shape | how to stroke", `act` the id of a feeling, `words` "word | three, words, to avoid" with
- * "| kid" after those for a child.
+ * One line of the cards of a `secret-card`, by its deal: `draw` "word | shape", `weather` "word | kind of weather",
+ * `act` the id of a feeling, `words` "word | three, words, to avoid" with "| kid" after those for a child.
  */
 export interface SecretCard {
   word: string;
   shape?: CardShape;
-  how?: string;
+  sky?: WeatherKind;
   avoid?: string[];
   kid?: boolean;
 }
@@ -284,10 +283,10 @@ export function readSecretCard(line: string, deal: Deal): SecretCard {
     if (avoid.length !== 3 || (third !== undefined && third !== 'kid')) bad();
     return { word: word!, avoid, ...(third ? { kid: true } : {}) };
   }
-  if ((third !== undefined) !== (deal === 'weather') || (deal === 'weather' && !third)) bad();
-  if (second === undefined) return { word: word! };
-  if (!(CARD_SHAPES as readonly string[]).includes(second)) throw new Error(`cards: unknown shape ${second}`);
-  return { word: word!, shape: second as CardShape, ...(third ? { how: third } : {}) };
+  if (second === undefined || third !== undefined) bad();
+  const kinds: readonly string[] = deal === 'weather' ? WEATHER_KINDS : CARD_SHAPES;
+  if (!kinds.includes(second!)) throw new Error(`cards: unknown picture ${second}`);
+  return deal === 'weather' ? { word: word!, sky: second as WeatherKind } : { word: word!, shape: second as CardShape };
 }
 
 /** One line of the cards of a `roll`: "part | text" or "part | text | tag, tag". */

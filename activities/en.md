@@ -437,9 +437,9 @@ deal: draw
 intro: A picture you can only feel.
 for: [self, child]
 parts: [game]
-- The one to be touched picks the back, the palm or the forearm. Or says "Not today".
-- The other sees a card in secret and draws it there with a finger.
-- The first one guesses. Then swap.
+- The arrow shows who draws first. That one sees in secret what to draw and hides it.
+- They draw it with a finger on the other's back, palm or forearm.
+- The other guesses from five options. Then swap. The points are yours together.
 - Stop always holds.
 
 ## feeling-charades
@@ -495,9 +495,9 @@ parts: [game]
 when:
   concepts: [worry, nervous, boredom]
   needs: [touch]
-- The one to be touched picks the weather. Or says "Not today".
-- The other sees the strokes and makes that weather on their back.
-- A soft toy may play instead of a hand.
+- The one to be touched picks three kinds of weather. The phone draws one of them in secret.
+- The other makes that weather on their back any way they like: warm palms, fingers, face, nose or breath. No drawing of the thing.
+- The first one guesses from those three. Then swap. The points are yours together.
 - Stop always holds.
 
 ## first-time-dice

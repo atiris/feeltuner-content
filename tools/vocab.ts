@@ -115,11 +115,12 @@ export const CARD_SHAPES = [
   'zigzag',
   'ladder',
   'rain',
-  'wind',
-  'snow',
-  'rainbow',
 ] as const;
 export type CardShape = (typeof CARD_SHAPES)[number];
+
+/** The weathers of a forecast, each with its icon, that a `secret-card` of the deal `weather` can pick. */
+export const WEATHER_KINDS = ['sun', 'partly', 'cloud', 'rain', 'downpour', 'snow', 'storm', 'wind', 'rainbow', 'fog'] as const;
+export type WeatherKind = (typeof WEATHER_KINDS)[number];
 
 /** The built-in energy sources: what gave (+) or took (-) energy. */
 export const SOURCE_TAGS = [
