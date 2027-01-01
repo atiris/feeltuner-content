@@ -18,6 +18,12 @@ import {
 export const IDEA_FOR = ['self', 'close', 'child'] as const;
 export type IdeaFor = (typeof IDEA_FOR)[number];
 
+/** What somebody close wants now: to be heard, help with something, or a moment alone. */
+export const CLOSE_WANTS = ['heard', 'help', 'alone'] as const;
+export type CloseWant = (typeof CLOSE_WANTS)[number];
+/** What an idea for somebody close can answer; only the tips of space leave a person alone. */
+export const IDEA_ANSWERS = ['heard', 'help'] as const satisfies readonly CloseWant[];
+
 /** A part of a day the idea stands for: a chip of the day record or an energy source. */
 export type IdeaPart = (typeof ENV_CHIPS)[number] | (typeof SOURCE_TAGS)[number];
 
@@ -59,6 +65,8 @@ export interface IdeaOnly {
   notAtNight?: true;
   /** It closes the working day, so only from 15:00 to 5:00. */
   evening?: true;
+  /** Whether the feeling of somebody close is about the one who reads. */
+  aboutMe?: 'yes' | 'no';
 }
 
 export interface IdeaAvoid {
@@ -71,6 +79,8 @@ export interface Idea {
   /** About how long it takes. */
   minutes: number;
   parts?: IdeaPart[];
+  /** What it gives to somebody close. */
+  answers?: (typeof IDEA_ANSWERS)[number][];
   /** Without it the idea is never offered, only found by hand. */
   when?: IdeaWhen;
   only?: IdeaOnly;
@@ -94,7 +104,7 @@ export const appStepKeys = (id: string): string[] => [`advice.app.${id}.title`, 
 export const INTRO_MAX = 90;
 
 const WHEN_KEYS = ['concepts', 'families', 'bodyStates', 'body', 'districts', 'areas', 'areasOften', 'intensity', 'needs', 'kinds', 'scenarios', 'keywords'];
-const ONLY_KEYS = ['areas', 'valence', 'child', 'concepts', 'notAtNight', 'evening'];
+const ONLY_KEYS = ['areas', 'valence', 'child', 'concepts', 'notAtNight', 'evening', 'aboutMe'];
 const AVOID_KEYS = ['concepts', 'families'];
 const BLOCKS: Readonly<Record<string, readonly string[]>> = { when: WHEN_KEYS, only: ONLY_KEYS, avoid: AVOID_KEYS };
 
@@ -132,7 +142,7 @@ export function metaList(value: string): string[] {
 }
 
 function readValue(key: string, value: string): unknown {
-  if (key === 'valence') return value;
+  if (key === 'valence' || key === 'aboutMe') return value;
   if (['child', 'notAtNight', 'evening'].includes(key)) return value === 'true' ? true : value;
   const items = metaList(value);
   if (key === 'intensity') return items.map(Number);
@@ -197,6 +207,7 @@ export function ideaErrors(idea: Idea, m: Model): string[] {
   known('for', idea.for, IDEA_FOR);
   if (!whole(idea.minutes, 1, 60)) out.push('minutes: a whole number from 1 to 60');
   if (idea.parts) known('parts', idea.parts, [...ENV_CHIPS, ...SOURCE_TAGS]);
+  if (idea.answers) known('answers', idea.answers, IDEA_ANSWERS);
   for (const name of ['when', 'only', 'avoid'] as const) {
     const block = idea[name];
     if (!block) continue;
@@ -221,6 +232,7 @@ export function ideaErrors(idea: Idea, m: Model): string[] {
     if (when.intensity.length !== 2 || !whole(lo, 1, 5) || !whole(hi, lo, 5)) out.push('when intensity: bad range');
   }
   if (only?.valence !== undefined && !['unpleasant', 'pleasant'].includes(only.valence)) out.push('only: bad valence');
+  if (only?.aboutMe !== undefined && (!['yes', 'no'].includes(only.aboutMe) || idea.for.some((f) => f !== 'close'))) out.push('only: aboutMe is yes or no, for somebody close alone');
   for (const k of ['child', 'notAtNight', 'evening'] as const) if (only?.[k] !== undefined && only[k] !== true) out.push(`only: ${k} must be true when set`);
   return out;
 }

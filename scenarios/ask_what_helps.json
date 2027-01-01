@@ -5,6 +5,9 @@
     "close"
   ],
   "minutes": 5,
+  "answers": [
+    "help"
+  ],
   "intent": {},
   "when": {
     "families": [
@@ -42,9 +45,14 @@
   ],
   "sources": [
     {
-      "title": "Holt-Lunstad, Smith, Layton 2010, Social relationships and mortality risk: a meta-analytic review (PLoS Medicine)",
-      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1000316",
-      "checked": "2026-12-16"
+      "title": "Maisel, Gable 2009, The paradox of received social support: the importance of responsiveness (Psychological Science)",
+      "url": "https://europepmc.org/article/MED/19549083",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Brock, Lawrence 2009, Too much of a good thing: underprovision versus overprovision of partner support (J. Family Psychology)",
+      "url": "https://europepmc.org/article/MED/19364212",
+      "checked": "2027-01-01"
     }
   ]
 }

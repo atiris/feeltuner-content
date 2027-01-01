@@ -1,0 +1,32 @@
+{
+  "must": [
+    {
+      "name": "someone close: anger",
+      "feelings": {
+        "anger": 4
+      },
+      "areas": [
+        "work"
+      ],
+      "aboutMe": "no"
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "the area partner does not say who is blamed",
+      "feelings": {
+        "anger": 4
+      },
+      "areas": [
+        "partner"
+      ]
+    },
+    {
+      "name": "the anger is about me",
+      "feelings": {
+        "anger": 4
+      },
+      "aboutMe": "yes"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "must": [
+    {
+      "name": "someone close: drained",
+      "feelings": {
+        "drained": 3
+      }
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "someone close is stressed",
+      "feelings": {
+        "stress": 3
+      }
+    }
+  ]
+}

@@ -5,7 +5,9 @@ import {
   ENV_CHIPS,
   GROUPS,
   RELATIONSHIP_NEEDS,
+  TIP_NEEDS,
   VALUES,
+  type TipNeed,
 } from './vocab.ts';
 
 export type BodyRegion = (typeof BODY_REGIONS)[number];
@@ -177,6 +179,8 @@ export interface Advice {
   steps: Goal[];
   /** The steps that lead outside or to calling somebody, not offered from 21:00 to 5:00; at least one stays for the night. */
   notAtNight?: Goal[];
+  /** Of a feeling: what somebody close often needs with it, at most three, the likeliest first; empty when nothing is clear. */
+  needs?: TipNeed[];
 }
 
 export const SUPPORT_GOALS = [...GOALS, 'reconnect'] as const;
@@ -248,6 +252,28 @@ export interface ScenarioFixture {
   dwellDays?: number;
   /** The worse district the week is drifting toward. */
   driftToward?: string;
+  /** Whether the feeling of somebody close is about the reader; not known when left out. */
+  aboutMe?: 'yes' | 'no';
+}
+
+/** Feelings of being alone or pushed away: room is never the first thing they need. */
+const LEFT_ALONE: readonly string[] = ['loneliness', 'isolated', 'abandoned', 'distant', 'homesick', 'missing_someone', 'felt_rejected', 'felt_excluded', 'felt_overlooked'];
+/** Anger, fear and disgust: nobody is advised to touch a person who feels them. */
+const NO_TOUCH: readonly FamilyId[] = ['threat', 'obstacle', 'rejection'];
+
+/** What is wrong with the needs the feelings bring. */
+export function needErrors(m: Pick<Model, 'advice' | 'concepts'>): string[] {
+  return m.advice.flatMap(({ kind, id, needs }) => {
+    const out: string[] = [];
+    if (kind === 'district') return needs ? [`advice district "${id}": only a feeling has needs`] : [];
+    if (!needs) return [`advice concept "${id}": needs missing`];
+    if (needs.length > 3 || new Set(needs).size !== needs.length) out.push('at most three different needs');
+    for (const n of needs) if (!TIP_NEEDS.includes(n)) out.push(`unknown need "${n}"`);
+    if (needs[0] === 'space' && LEFT_ALONE.includes(id)) out.push('space first for a person who is alone');
+    const family = m.concepts.find((c) => c.id === id)?.family;
+    if (needs.includes('touch') && family && NO_TOUCH.includes(family)) out.push('touch for anger, fear or disgust');
+    return out.map((e) => `advice concept "${id}": ${e}`);
+  });
 }
 
 const STEP_ID = /^[a-z0-9_]+$/;
@@ -600,6 +626,7 @@ export function modelErrors(m: Model): string[] {
     for (const g of a.notAtNight ?? []) if (!a.steps.includes(g)) err(`${at}: notAtNight names "${g}", which is not its step`);
     if (a.notAtNight && a.steps.every((g) => a.notAtNight!.includes(g))) err(`${at}: no step is left for the night`);
   }
+  for (const e of needErrors(m)) err(e);
   for (const id of [...concepts, ...districts]) {
     const kind = concepts.has(id) ? 'concept' : 'district';
     if (!m.advice.some((a) => a.kind === kind && a.id === id)) err(`${kind} "${id}" has no advice`);

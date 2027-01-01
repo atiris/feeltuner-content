@@ -1,0 +1,37 @@
+{
+  "id": "close_glad",
+  "goal": "reconnect",
+  "for": [
+    "close"
+  ],
+  "minutes": 10,
+  "answers": [
+    "heard"
+  ],
+  "intent": {},
+  "when": {
+    "concepts": [
+      "joy",
+      "cheerful",
+      "enthusiasm",
+      "excited",
+      "relief",
+      "unburdened"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Gable, Reis, Impett, Asher 2004, What do you do when things go right? (J. Personality and Social Psychology)",
+      "url": "https://europepmc.org/article/MED/15301629",
+      "checked": "2027-01-01"
+    }
+  ]
+}

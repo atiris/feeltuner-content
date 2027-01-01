@@ -1,0 +1,26 @@
+{
+  "must": [
+    {
+      "name": "someone close: anger",
+      "feelings": {
+        "anger": 4
+      },
+      "aboutMe": "yes"
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "nobody knows yet who the anger is about",
+      "feelings": {
+        "anger": 4
+      }
+    },
+    {
+      "name": "the anger is about somebody else",
+      "feelings": {
+        "anger": 4
+      },
+      "aboutMe": "no"
+    }
+  ]
+}

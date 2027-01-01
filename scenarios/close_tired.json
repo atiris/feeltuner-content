@@ -1,0 +1,40 @@
+{
+  "id": "close_tired",
+  "goal": "reconnect",
+  "for": [
+    "close"
+  ],
+  "minutes": 15,
+  "answers": [
+    "help"
+  ],
+  "intent": {},
+  "when": {
+    "concepts": [
+      "drained"
+    ],
+    "bodyStates": [
+      "tired"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Brock, Lawrence 2009, Too much of a good thing: underprovision versus overprovision of partner support (J. Family Psychology)",
+      "url": "https://europepmc.org/article/MED/19364212",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Maisel, Gable 2009, The paradox of received social support: the importance of responsiveness (Psychological Science)",
+      "url": "https://europepmc.org/article/MED/19549083",
+      "checked": "2027-01-01"
+    }
+  ]
+}

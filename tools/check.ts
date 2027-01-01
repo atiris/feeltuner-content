@@ -177,7 +177,7 @@ function checkLocales(m: Model): Record<string, string> {
 }
 
 const DAY = /^\d{4}-\d{2}-\d{2}$/;
-const KEYS = ['id', 'goal', 'for', 'minutes', 'parts', 'intent', 'when', 'only', 'avoid', 'steps', 'actions', 'pacer', 'article', 'variants', 'sources'];
+const KEYS = ['id', 'goal', 'for', 'minutes', 'parts', 'answers', 'intent', 'when', 'only', 'avoid', 'steps', 'actions', 'pacer', 'article', 'variants', 'sources'];
 const INTENT_KEYS = ['tension', 'relNeedMissed', 'sources', 'env', 'poorSleep', 'calmLow', 'valueLow', 'lowDays', 'driftToward', 'longStay'];
 const FIXTURE_KEYS = [
   'name',
@@ -200,6 +200,7 @@ const FIXTURE_KEYS = [
   'valueLow',
   'dwellDays',
   'driftToward',
+  'aboutMe',
 ];
 const digit = (v: unknown, min: number, max: number) => Number.isInteger(v) && (v as number) >= min && (v as number) <= max;
 const within = (list: readonly unknown[] | undefined, allowed: readonly unknown[]) => (list ?? []).every((v) => allowed.includes(v));
@@ -230,6 +231,7 @@ function fixtureErrors(m: Model, fx: ScenarioFixture): string[] {
   if (fx.valueLow !== undefined && !(VALUES as readonly string[]).includes(fx.valueLow)) err('bad value');
   if (fx.dwellDays !== undefined && (!digit(fx.dwellDays, 1, 365) || fx.district === undefined)) err('bad dwellDays');
   if (fx.driftToward !== undefined && !m.districts.some((d) => d.id === fx.driftToward)) err('bad driftToward');
+  if (fx.aboutMe !== undefined && !['yes', 'no'].includes(fx.aboutMe)) err('bad aboutMe');
   return out;
 }
 
@@ -249,6 +251,7 @@ function scenarioErrors(m: Model, s: Scenario, fixtures: ScenarioFixtures | unde
     for (const k of ['driftToward', 'longStay'] as const) if (i[k] !== undefined && !i[k].length) err(`intent: ${k} is empty`);
   }
   if (!Object.keys(s.when ?? {}).length && !Object.keys(i ?? {}).length) err('needs a when or an intent, nothing would offer it');
+  if (s.answers && !s.for.includes('close')) err('answers: only for somebody close');
   if (!Array.isArray(s.sources)) err('sources missing');
   for (const src of s.sources ?? []) {
     if (!src.title?.trim() || !/^https:\/\//.test(src.url) || !DAY.test(src.checked)) err(`bad source "${src.title}"`);

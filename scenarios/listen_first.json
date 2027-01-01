@@ -5,6 +5,9 @@
     "close"
   ],
   "minutes": 10,
+  "answers": [
+    "heard"
+  ],
   "intent": {},
   "when": {
     "families": [
