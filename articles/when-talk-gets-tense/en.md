@@ -13,32 +13,39 @@ when:
 ---
 # When a talk gets tense
 
-Quarrels happen in every close relationship. What helps is not avoiding them, but keeping them from turning into a fight about who is worse.
+Quarrels happen in close relationships. What helps is keeping them from turning into a fight about who is worse.
 
-## Start gently
+## Try this now
 
-The first sentence often sets the tone. Pick one topic, leave blame out of the opening, and if you can, start with something you appreciate or with your own part: "I know I have been busy too. I miss our evenings."
-
-## Speak about yourself
-
-"When you came home late without a message, I felt worried. I need a short text." is usually easier to hear than "You never let me know." It does not work like magic, but it leaves the other person room to answer instead of to defend.
-
-## Say back what you heard
-
-Before you answer, say in one sentence what you understood and ask "Did I get it?". Then give your side. Feeling understood often calms a talk more than winning a point.
+If you cannot listen any more, say "I need a break. Let's go on at seven."
 
 ## Take a break before it boils over
 
-When your heart races and you cannot listen any more, say "I need a break, let's go on at seven." Do something calming for about twenty minutes or longer: a walk, music, slow breathing. Try not to rehearse the argument meanwhile. Then come back at the agreed time.
+When your heart races, calm down first: a walk, music, slow breathing, for about twenty minutes or longer. Try not to rehearse the argument meanwhile. Then come back at the agreed time.
+
+## Start gently
+
+A talk tends to end the way it began. Pick one topic, complain without blaming, and add something you appreciate: "I know you have a lot on. I miss our evenings."
+
+## Speak about yourself
+
+"When you came home late without a message, I felt worried. I need a short text." is usually easier to hear than "You never let me know." It is no magic, but it names your feeling and your need and leaves the other person room to answer.
+
+## Say back what you heard
+
+Before you answer, say in one sentence what you understood and ask "Did I get it?". Then give your side. In one study people felt more understood this way.
 
 ## Coming back
 
-A small repair counts: "I was harsh, sorry. Can we try again?" Many couples quarrel and stay close. Repair matters more than never quarrelling.
+A small repair counts: "I was harsh, sorry. Can we try again?"
 
 ## When it is more than a quarrel
 
 If you feel afraid of the other person, or are hurt, threatened or controlled, these tips are not enough. Talk to someone you trust or a helpline today.
 
-## Where this comes from
+## Sources
 
-A plain summary of couple research and practice (Gottman and colleagues, nonviolent communication, and active listening studies), not therapy. Sources are listed in the project's research notes.
+- [The Gottman Institute: Flooding and conflict avoidance](https://www.gottman.com/blog/flooding/), checked 2027-01-01
+- [The Gottman Institute: Soften your start-up](https://www.gottman.com/blog/softening-startup/), checked 2027-01-01
+- [The relative effectiveness of active listening in initial interactions (Weger and colleagues)](https://stars.library.ucf.edu/scopus2010/9657/), checked 2027-01-01
+- [Center for Nonviolent Communication: The purpose of NVC](https://www.cnvc.org/about/purpose-of-nvc), checked 2027-01-01

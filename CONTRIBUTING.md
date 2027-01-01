@@ -32,9 +32,9 @@ which text, what is wrong and what you would write instead.
   gendered word are short gender-free phrases (see "Slovak wording" in the README).
 - **Kind and plain.** Short sentences, no diagnosis, no blame, nothing that tells a person
   what they must feel. Advice is a small next step, not a cure.
-- **Sources for scenarios.** A support scenario names its research basis in `sources`: a
-  title, an `https://` link and the day you last checked it (`YYYY-MM-DD`). Prefer
-  guidelines and reviews over single studies.
+- **Sources for scenarios and articles.** A support scenario names its research basis in
+  `sources`, an article in its last section: a title, an `https://` link and the day you last
+  checked it (`YYYY-MM-DD`). Prefer guidelines and reviews over single studies.
 - **Fictional data only.** Test histories (`scenarios/fixtures/`) describe invented people.
 
 ## License

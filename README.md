@@ -149,15 +149,27 @@ when:
 ---
 # The tea break
 
+A hard hour often eases after a short break.
+
+## Try this now
+
 Step away for five minutes. Hold something warm and notice it.
 
+## When it does not help
+
 See also [[article:when-talk-gets-tense|when a talk gets tense]].
+
+## Sources
+
+- [Where the idea comes from](https://example.org/paper), checked 2026-12-17
 ```
 
+- Every article has the same shape, `npm test` refuses another one. The title, then one short paragraph, then `## Try this now` (Slovak `## Skús hneď`): one step usable while upset, with a sentence to say where it fits. Then the explanation and when to look for help. Last `## Sources` (`## Zdroje`), which the app shows folded: one line each, `- [title](https://...), checked YYYY-MM-DD` (`overené` in Slovak), with the same links in every language. Open each source and keep only what it says.
+- A parenting article (tag `kids` or `parenting`) has `childAge: <from>-<to>` in its head, such as `2-6`, shown under the title. No other article has it. It never blames the parent and says that some children need another way.
 - The body uses the help subset: a `# ` title first, `##`/`###` headings, paragraphs, `- ` and `1. ` lists, `**bold**`, `*italic*`, links to `#/...` or `https://...`. No HTML, code or tables.
-- The head (`intro`, `for`, `minutes`, `when` ...) is that of every idea, see above. Concepts and areas weigh most; an article is offered when the matches reach a threshold, at most once in two weeks and never after two dismissals.
+- The head (`intro`, `for`, `minutes`, `when` ...) is that of every idea, see above. Concepts and areas weigh most; an article is offered when the matches reach a threshold, at most once in two weeks and never after two dismissals. No article at all is offered within 3 days of the last offer.
 - `tags` must be equal in every language too.
-- The tags put the article into the groups of the Study (`ARTICLE_TAG_GROUPS` in `tools/files.ts`); a new tag needs a group there.
+- The tags put the article into the groups of the Study (`ARTICLE_TAG_GROUPS` in `tools/files.ts`); a new tag needs a group there. In the parenting group the articles go by `childAge`, then by title. A child's profile shows no article.
 - `[[article:<code>]]` or `[[article:<code>|text]]` links to another article; a scenario links to one with its `article` field.
 
 `npm test` checks the files, ids and links.

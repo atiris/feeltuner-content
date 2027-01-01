@@ -11,6 +11,8 @@ const FRONT_MATTER = /^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/;
 export interface ArticleMeta extends Idea, IdeaText {
   code: string;
   tags: string[];
+  /** The ages of the children a parenting article is for, `<from>-<to>`. */
+  childAge?: string;
 }
 
 export interface Article extends ArticleMeta {
@@ -21,19 +23,24 @@ export interface Article extends ArticleMeta {
 export const STUDY_GROUPS = ['app', 'emotions', 'communication', 'crisis', 'couple', 'parenting', 'people'] as const;
 export type StudyGroup = (typeof STUDY_GROUPS)[number];
 
-/** The group each article tag puts an article in; a tag without a group is refused by the check. */
-export const ARTICLE_TAG_GROUPS: Readonly<Partial<Record<string, StudyGroup>>> = {
-  communication: 'communication',
-  conversation: 'communication',
-  conflict: 'crisis',
-  frustration: 'crisis',
-  partner: 'couple',
-  kids: 'parenting',
-  parenting: 'parenting',
-  friends: 'people',
-  loneliness: 'people',
-  family: 'people',
+/** The groups each article tag puts an article in; a tag without a group is refused by the check. */
+export const ARTICLE_TAG_GROUPS: Readonly<Partial<Record<string, readonly StudyGroup[]>>> = {
+  self: ['emotions'],
+  stress: ['emotions', 'crisis'],
+  communication: ['communication'],
+  conversation: ['communication'],
+  conflict: ['crisis'],
+  frustration: ['crisis'],
+  partner: ['couple'],
+  kids: ['parenting'],
+  parenting: ['parenting'],
+  friends: ['people'],
+  loneliness: ['people'],
+  family: ['people'],
 };
+
+/** Every group the tags name, each once, in the order of the Study. */
+export const articleGroups = (tags: readonly string[]): StudyGroup[] => STUDY_GROUPS.filter((g) => tags.some((tag) => ARTICLE_TAG_GROUPS[tag]?.includes(g)));
 
 export const ARTICLE_CODE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 
@@ -46,7 +53,14 @@ function named<T>(where: string, read: () => T): T {
   }
 }
 
-const ARTICLE_KEYS = ['code', 'title', 'intro', 'tags', 'for', 'minutes', 'parts'];
+const ARTICLE_KEYS = ['code', 'title', 'intro', 'tags', 'childAge', 'for', 'minutes', 'parts'];
+
+/** The two ages of `childAge`. */
+export const childAges = (childAge: string): [number, number] => {
+  const m = /^(\d{1,2})-(\d{1,2})$/.exec(childAge);
+  if (!m || Number(m[1]) >= Number(m[2])) throw new Error(`childAge is <from>-<to>, not "${childAge}"`);
+  return [Number(m[1]), Number(m[2])];
+};
 
 /** Splits a file into its meta and body; throws on anything outside the supported subset. */
 export function parseArticle(raw: string): Article {
@@ -56,8 +70,45 @@ export function parseArticle(raw: string): Article {
     const meta = readMeta(m[1]!.split(/\r?\n/).filter((l) => l.trim()));
     for (const k of Object.keys(meta.flat)) if (!ARTICLE_KEYS.includes(k)) throw new Error(`unknown key ${k}`);
     for (const k of ['code', 'title'] as const) if (!meta.flat[k]) throw new Error(`${k} missing`);
-    return { code: meta.flat.code!, title: meta.flat.title!, tags: metaList(meta.flat.tags ?? '[]'), ...readIdea(meta), body: m[2]!.trim() };
+    const childAge = meta.flat.childAge;
+    if (childAge !== undefined) childAges(childAge);
+    return { code: meta.flat.code!, title: meta.flat.title!, tags: metaList(meta.flat.tags ?? '[]'), ...(childAge !== undefined && { childAge }), ...readIdea(meta), body: m[2]!.trim() };
   });
+}
+
+/** The headings every article has in each language, and the word before the day a source was checked. */
+const ARTICLE_SHAPE = {
+  en: { now: 'Try this now', sources: 'Sources', checked: 'checked' },
+  sk: { now: 'Skús hneď', sources: 'Zdroje', checked: 'overené' },
+} as const;
+
+/** The text of an article and its last section, the sources, which the app shows folded. */
+export function splitSources(body: string): { text: string; heading: string; sources: string } {
+  const at = body.lastIndexOf('\n## ');
+  if (at < 0) return { text: body, heading: '', sources: '' };
+  const [heading = '', ...rest] = body.slice(at + 4).split('\n');
+  return { text: body.slice(0, at).trimEnd(), heading, sources: rest.join('\n').trim() };
+}
+
+const SOURCE_LINE = /^- \[[^\]]+\]\((https:\/\/[^\s)]+)\), (\S+) (\d{4}-\d{2}-\d{2})$/;
+
+/** The links of the sources, in their order. */
+export const sourceUrls = (body: string): string[] => splitSources(body).sources.split('\n').flatMap((l) => SOURCE_LINE.exec(l)?.[1] ?? []);
+
+/** What is wrong with the sections of an article: a title, one short paragraph, the step to try now, ..., the sources. */
+export function articleShapeErrors(body: string, lang: keyof typeof ARTICLE_SHAPE): string[] {
+  const { now, sources, checked } = ARTICLE_SHAPE[lang];
+  const out: string[] = [];
+  const [, lead = '', first] = body.split('\n\n');
+  if (/^(#|- |\d+\. )/.test(lead) || first !== `## ${now}`) out.push(`"## ${now}" must follow the title and one paragraph`);
+  const end = splitSources(body);
+  if (end.heading !== sources) out.push(`the last section must be "## ${sources}"`);
+  else {
+    const lines = end.sources.split('\n').filter(Boolean);
+    if (!lines.length) out.push('no source');
+    for (const line of lines) if (SOURCE_LINE.exec(line)?.[2] !== checked) out.push(`a source is "- [title](https://...), ${checked} YYYY-MM-DD": ${line}`);
+  }
+  return out;
 }
 
 /** Every `[[article:<code>]]` or `[[article:<code>|text]]` in a text, the codes only. */

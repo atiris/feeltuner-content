@@ -7,6 +7,9 @@ import { fileURLToPath } from 'node:url';
 import {
   ARTICLE_CODE,
   ARTICLE_TAG_GROUPS,
+  articleGroups,
+  articleShapeErrors,
+  sourceUrls,
   QUESTION_CATEGORY,
   articleLinkCodes,
   parseArticle,
@@ -315,6 +318,7 @@ function checkArticles(m: Model): Set<string> {
       }
       parsed.push(a);
       for (const e of introErrors(a.intro)) fail(path, e);
+      for (const e of articleShapeErrors(a.body, lang)) fail(path, e);
       if (a.code !== code) fail(path, `code "${a.code}" differs from the folder`);
       if (!a.body.startsWith('# ')) fail(path, 'the body must start with a "# " title');
       if (/[<>`]|\n{3,}/.test(a.body)) fail(path, 'raw markup or more than one blank line in a row');
@@ -324,8 +328,11 @@ function checkArticles(m: Model): Set<string> {
     if (!first) continue;
     for (const e of ideaErrors(first, m)) fail(`articles/${code}`, e);
     for (const tag of first.tags) if (!ARTICLE_TAG_GROUPS[tag]) fail(`articles/${code}`, `tag "${tag}" has no Study group`);
+    const parenting = articleGroups(first.tags).includes('parenting');
+    if (parenting !== (first.childAge !== undefined)) fail(`articles/${code}`, parenting ? 'a parenting article needs childAge' : 'childAge is for a parenting article alone');
     for (const a of rest) {
-      if (!same(headOf(a), headOf(first))) fail(`articles/${code}`, 'the head differs between languages');
+      if (!same([headOf(a), a.childAge], [headOf(first), first.childAge])) fail(`articles/${code}`, 'the head differs between languages');
+      if (!same(sourceUrls(a.body), sourceUrls(first.body))) fail(`articles/${code}`, 'the source links differ between languages');
       if (!same(a.tags, first.tags)) fail(`articles/${code}`, 'tags differ between languages');
     }
   }

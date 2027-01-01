@@ -4,6 +4,7 @@ title: Keď ťa deti privedú na hranu
 intro: Pár malých krokov na chvíle, keď ti dochádza trpezlivosť.
 tags: [kids, frustration, parenting]
 for: [self]
+childAge: 3-10
 minutes: 3
 when:
   concepts: [frustration, irritation, anger]
@@ -14,19 +15,30 @@ only:
 ---
 # Keď ťa deti privedú na hranu
 
-Že ťa deti frustrujú, ešte neznamená, že si zlý rodič. Je to jedna z najbežnejších emócií rodinného života a rastie, keď si unavený, v zhone alebo na to sám.
+Že ťa deti frustrujú, ešte neznamená, že si zlý rodič. Stáva sa to mnohým, a ľahšie vtedy, keď ide únava, zhon alebo keď si na to sám.
+
+## Skús hneď
+
+Pomaly vydýchni, skôr než odpovieš. Povedz „Potrebujem chvíľu.“ Ak chceš poodísť, najprv sa uisti, že je dieťa v bezpečí.
 
 ## Čo zvykne pomôcť
 
-- **Zastav sa skôr, než odpovieš.** Pomalý výdych alebo pár krokov bokom dá prvej vlne čas odznieť. Ak sa dá, ostaň v miestnosti a povedz „potrebujem chvíľu“.
-- **Pomenuj to.** „Som frustrovaný“ povedané nahlas, aj len sám sebe, často trochu schladí hlavu.
-- **Najprv potreba.** Hlad, spánok a ťažký prechod vysvetlia veľa zlých chvíľ, ich aj tvojich.
-- **Napraviť potom.** Ak si zvýšil hlas, krátke „prepáč, že som kričal, bol som rozrušený“ naučí viac než dokonalý deň.
+- **Pomenuj to.** „Som frustrovaný,“ povedané nahlas alebo len pre seba, môže trochu schladiť hlavu.
+- **Hľadaj potrebu.** Za mnohými ťažkými chvíľami je hlad alebo málo spánku, u dieťaťa aj u teba.
+- **Drž poriadok dňa.** Keď deň beží v známom slede, dieťa vie, čo príde ďalej.
+- **Naprav to potom.** Ak si zvýšil hlas, povedz, za čo sa ospravedlňuješ: „Prepáč, že som kričal. Bol som rozrušený.“ Dieťa tak vidí, že spor sa dá urovnať.
+
+Deti sú rôzne. Čo upokojí jedno, na druhé nemusí platiť, a nie je to tvoja chyba.
 
 ## Kedy hľadať väčšiu oporu
 
-Ak sa hnevu bojíš, alebo sa bojíš, že by si dieťaťu ublížil, povedz to ešte dnes niekomu: lekárovi, rodinnej linke alebo blízkemu človeku. Opýtať sa je silný krok.
+Ak sa bojíš, že by si dieťaťu ublížil, vyhľadaj pomoc hneď: zavolaj na linku pomoci, lekárovi alebo na tiesňové číslo. Ak sa ti často ťažko ovláda, porozprávaj sa s lekárom alebo psychológom. Opýtať sa je silný krok.
 
-## Odkiaľ to je
+## Zdroje
 
-Text je stručné zhrnutie bežných rodičovských odporúčaní, nie diagnóza. Zdroje sú v poznámkach výskumu projektu.
+- [Plunket: Managing anger](https://plunket.org.nz/being-a-parent/looking-after-you/parent-mental-health/managing-anger), overené 2027-01-01
+- [UNICEF: Anger and anger management, for parents](https://www.unicef.org/bulgaria/en/stories/anger-and-anger-management-parents), overené 2027-01-01
+- [CDC: Tips for noticing and naming emotions](https://www.cdc.gov/parenting-toddlers/noticing-and-naming/emotion-coaching.html), overené 2027-01-01
+- [CDC: Tips for relying on routines and rules](https://www.cdc.gov/parenting-toddlers/structure-rules/index.html), overené 2027-01-01
+- [Putting feelings into words (Lieberman and colleagues)](https://pubmed.ncbi.nlm.nih.gov/17576282/), overené 2027-01-01
+- [First 5 California: The benefits of apologizing to your child](https://www.first5california.com/en-us/articles/the-benefits-of-apologizing-to-your-child/), overené 2027-01-01
