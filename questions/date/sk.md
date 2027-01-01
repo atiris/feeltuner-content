@@ -54,7 +54,7 @@ Na čo máš dnes iný názor ako kedysi? | Čo ho zmenilo?
 Čo si v poslednom čase najviac vážiš? | Kedy si to najviac uvedomuješ?
 Ako vyzerá deň, keď si naozaj oddýchneš? | Čo ti ho vie pokaziť?
 Ktoré tvoje rozhodnutie sa ukázalo ako správne? | Čo ti pri ňom najviac pomohlo?
-Čo má priateľom napadnúť, keď sa povie tvoje meno? | Čo z toho by povedali už dnes?
+Čo má kamarátom napadnúť, keď sa povie tvoje meno? | Čo z toho by povedali už dnes?
 Vďaka čomu začneš niekomu dôverovať? | Ako dlho ti to zvyčajne trvá?
 Aký sen v sebe nosíš už dlho? | Prečo sa ho nevzdávaš?
 Čo robíš, keď je toho na teba priveľa? | Čo ti pomáha najrýchlejšie?

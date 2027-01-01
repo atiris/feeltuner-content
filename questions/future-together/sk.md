@@ -16,7 +16,7 @@ Na čo by sme mohli spolu šetriť alebo čo budovať?
 Ako si predstavuješ, že spolu zostárneme?
 O čom by sme sa mali čoskoro spolu rozhodnúť?
 Čo ťa láka naučiť sa spolu so mnou?
-Akú úlohu majú v našej budúcnosti priatelia a rodina?
+Akú úlohu majú v našej budúcnosti kamaráti a rodina?
 Ako chceš, aby sme zvládali ťažké časy v nasledujúcich rokoch?
 Aký tvoj sen môžem podporiť?
 Čo nás bude tešiť, keď sa obzrieme späť?
