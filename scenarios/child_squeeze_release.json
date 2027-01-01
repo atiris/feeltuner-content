@@ -1,9 +1,12 @@
 {
   "id": "child_squeeze_release",
   "goal": "body",
-  "for": "child",
+  "for": [
+    "child"
+  ],
+  "minutes": 4,
   "intent": {},
-  "triggers": {
+  "when": {
     "concepts": [
       "anger",
       "frustration",

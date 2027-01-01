@@ -1,9 +1,12 @@
 {
   "id": "rest_or_doctor",
   "goal": "body",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 10,
   "intent": {},
-  "triggers": {
+  "when": {
     "areas": [
       "health"
     ],

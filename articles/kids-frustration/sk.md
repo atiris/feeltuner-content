@@ -1,12 +1,16 @@
 ---
 code: kids-frustration
 title: Keď ťa deti privedú na hranu
-summary: Frustrácia z detí je bežná. Pár malých krokov ti pomôže pristáť mäkšie.
+intro: Pár malých krokov na chvíle, keď ti dochádza trpezlivosť.
 tags: [kids, frustration, parenting]
-activation:
+for: [self]
+minutes: 3
+when:
   concepts: [frustration, irritation, anger]
   areas: [kids]
   keywords: [kids, children, tantrum, deti, detí, deťom, deťmi, deťoch, dieťa, záchvat hnevu]
+only:
+  child: true
 ---
 # Keď ťa deti privedú na hranu
 

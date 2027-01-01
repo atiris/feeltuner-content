@@ -1,9 +1,12 @@
 {
   "id": "focus_timer",
   "goal": "redirect",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 30,
   "intent": {},
-  "triggers": {
+  "when": {
     "concepts": [
       "impatience",
       "under_pressure"
@@ -29,7 +32,7 @@
     ],
     "notAtNight": true
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "panic"
     ]

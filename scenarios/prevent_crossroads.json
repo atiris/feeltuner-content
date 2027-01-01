@@ -1,13 +1,16 @@
 {
   "id": "prevent_crossroads",
   "goal": "understand",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 5,
   "intent": {
     "driftToward": [
       "crossroads"
     ]
   },
-  "triggers": {},
+  "when": {},
   "steps": [
     "1",
     "2",

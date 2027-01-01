@@ -1,11 +1,14 @@
 {
   "id": "values_based_action",
   "goal": "anchor",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 10,
   "intent": {
     "valueLow": true
   },
-  "triggers": {
+  "when": {
     "concepts": [
       "disillusioned"
     ]

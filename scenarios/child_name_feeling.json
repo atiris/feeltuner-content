@@ -1,9 +1,12 @@
 {
   "id": "child_name_feeling",
   "goal": "understand",
-  "for": "child",
+  "for": [
+    "child"
+  ],
+  "minutes": 5,
   "intent": {},
-  "triggers": {
+  "when": {
     "families": [
       "threat",
       "obstacle",
@@ -14,7 +17,7 @@
       "mixed"
     ]
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "felt_loved",
       "felt_accepted",

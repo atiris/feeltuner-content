@@ -1,9 +1,12 @@
 {
   "id": "stay_near",
   "goal": "body",
-  "for": "close",
+  "for": [
+    "close"
+  ],
+  "minutes": 10,
   "intent": {},
-  "triggers": {
+  "when": {
     "intensity": [
       4,
       5

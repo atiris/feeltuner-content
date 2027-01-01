@@ -1,7 +1,10 @@
 {
   "id": "self_care_pause",
   "goal": "redirect",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 10,
   "intent": {
     "sources": [
       {
@@ -10,7 +13,7 @@
       }
     ]
   },
-  "triggers": {
+  "when": {
     "areas": [
       "self"
     ],
@@ -22,7 +25,7 @@
   "only": {
     "valence": "unpleasant"
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "panic",
       "worry_for",

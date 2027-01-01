@@ -1,13 +1,16 @@
 {
   "id": "prevent_storm",
   "goal": "body",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 10,
   "intent": {
     "driftToward": [
       "storm"
     ]
   },
-  "triggers": {},
+  "when": {},
   "steps": [
     "1",
     "2",

@@ -1,13 +1,16 @@
 {
   "id": "talk_to_colleague",
   "goal": "express",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 10,
   "intent": {
     "tension": [
       "work"
     ]
   },
-  "triggers": {
+  "when": {
     "areas": [
       "work"
     ]
@@ -75,7 +78,7 @@
       "torn"
     ]
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "panic",
       "fear"

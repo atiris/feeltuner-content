@@ -1,9 +1,12 @@
 {
   "id": "cognitive_defusion",
   "goal": "understand",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 3,
   "intent": {},
-  "triggers": {
+  "when": {
     "concepts": [
       "insecure",
       "inferior",
@@ -16,7 +19,7 @@
       3
     ]
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "panic",
       "fear",

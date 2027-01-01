@@ -1,11 +1,14 @@
 {
   "id": "grounding_five_senses",
   "goal": "body",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 3,
   "intent": {
     "calmLow": true
   },
-  "triggers": {
+  "when": {
     "concepts": [
       "panic",
       "anxiety",
@@ -16,7 +19,7 @@
   "only": {
     "valence": "unpleasant"
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "hopelessness",
       "threatened",

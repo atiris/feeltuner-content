@@ -1,9 +1,11 @@
 ---
 code: keep-the-talk-going
 title: How to keep a conversation going
-summary: Stay with one topic a little longer, and leave the door open instead of answering yes or no.
+intro: Stay with one topic longer and leave the door open.
 tags: [communication, conversation, loneliness]
-activation:
+for: [self]
+minutes: 3
+when:
   concepts: [loneliness, distant, longing, felt_overlooked, felt_excluded, isolated]
   areas: [friends, partner, family]
   scenarios: [go_deeper_one_topic, open_questions_keep_talk]

@@ -1,9 +1,12 @@
 {
   "id": "kids_calm_first",
   "goal": "body",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 3,
   "intent": {},
-  "triggers": {
+  "when": {
     "areas": [
       "kids"
     ]

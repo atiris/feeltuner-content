@@ -16,7 +16,7 @@ which text, what is wrong and what you would write instead.
 ## Edit a file
 
 1. Fork the repository and change the file; the README says how to add a scenario, an
-   article, a question category or an activity.
+   article, a question category or an activity, and describes the head every idea has (for whom, when, an intro).
 2. Run `npm test` (Node 24 or newer, nothing to install). It checks every reference, every
    key in English and Slovak, the markdown subset and the scenario test histories, and prints
    what to fix. The same check runs on every pull request.

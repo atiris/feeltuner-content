@@ -1,9 +1,12 @@
 {
   "id": "summarize_before_reply",
   "goal": "express",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 5,
   "intent": {},
-  "triggers": {
+  "when": {
     "concepts": [
       "felt_misunderstood"
     ],
@@ -22,7 +25,7 @@
       "criticized"
     ]
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "panic",
       "fear",

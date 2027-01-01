@@ -1,9 +1,11 @@
 ---
 code: reaching-out-when-lonely
 title: Reaching out when you feel lonely
-summary: A short message or a small hello is often welcomed more than we expect.
+intro: A short message or a small hello is often welcomed more than we expect.
 tags: [communication, loneliness, friends]
-activation:
+for: [self]
+minutes: 3
+when:
   concepts: [loneliness, isolated, homesick, longing, felt_excluded, distant]
   areas: [friends, community]
   scenarios: [message_old_friend, hello_to_stranger]

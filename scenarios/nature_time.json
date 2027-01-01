@@ -1,7 +1,14 @@
 {
   "id": "nature_time",
   "goal": "redirect",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 30,
+  "parts": [
+    "outside",
+    "nature"
+  ],
   "intent": {
     "env": [
       "nature"
@@ -13,7 +20,7 @@
       }
     ]
   },
-  "triggers": {
+  "when": {
     "concepts": [
       "melancholy",
       "tired_of_it",
@@ -30,7 +37,7 @@
   "only": {
     "notAtNight": true
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "panic",
       "indifferent",

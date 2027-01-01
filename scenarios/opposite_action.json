@@ -1,9 +1,12 @@
 {
   "id": "opposite_action",
   "goal": "redirect",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 5,
   "intent": {},
-  "triggers": {
+  "when": {
     "concepts": [
       "embarrassment",
       "self_conscious",
@@ -16,7 +19,7 @@
       4
     ]
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "panic",
       "fear",

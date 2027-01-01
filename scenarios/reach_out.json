@@ -1,7 +1,13 @@
 {
   "id": "reach_out",
   "goal": "reconnect",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 5,
+  "parts": [
+    "people_close"
+  ],
   "intent": {
     "sources": [
       {
@@ -10,7 +16,7 @@
       }
     ]
   },
-  "triggers": {
+  "when": {
     "concepts": [
       "hopelessness",
       "loneliness",
@@ -22,7 +28,7 @@
   "only": {
     "notAtNight": true
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "isolated"
     ]

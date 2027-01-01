@@ -1,9 +1,12 @@
 {
   "id": "self_kindness",
   "goal": "understand",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 3,
   "intent": {},
-  "triggers": {
+  "when": {
     "concepts": [
       "shame",
       "inadequacy",
@@ -14,7 +17,7 @@
       "mirror"
     ]
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "panic"
     ]

@@ -1,13 +1,16 @@
 {
   "id": "hello_to_stranger",
   "goal": "reconnect",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 2,
   "intent": {
     "tension": [
       "neighbours"
     ]
   },
-  "triggers": {},
+  "when": {},
   "only": {
     "notAtNight": true
   },

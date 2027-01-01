@@ -1,11 +1,17 @@
 {
   "id": "turn_toward_bids",
   "goal": "reconnect",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 5,
+  "parts": [
+    "people_close"
+  ],
   "intent": {
     "relNeedMissed": true
   },
-  "triggers": {
+  "when": {
     "concepts": [
       "distant",
       "felt_overlooked"
@@ -44,7 +50,7 @@
       "at_home"
     ]
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "panic",
       "fear",

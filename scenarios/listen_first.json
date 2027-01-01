@@ -1,9 +1,12 @@
 {
   "id": "listen_first",
   "goal": "reconnect",
-  "for": "close",
+  "for": [
+    "close"
+  ],
+  "minutes": 10,
   "intent": {},
-  "triggers": {
+  "when": {
     "families": [
       "threat",
       "obstacle",

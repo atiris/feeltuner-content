@@ -1,11 +1,14 @@
 {
   "id": "repair_talk",
   "goal": "reconnect",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 15,
   "intent": {
     "relNeedMissed": true
   },
-  "triggers": {
+  "when": {
     "concepts": [
       "felt_misunderstood",
       "resentment"
@@ -31,7 +34,7 @@
       "grudge"
     ]
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "panic",
       "fear",

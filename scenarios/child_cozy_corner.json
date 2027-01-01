@@ -1,9 +1,12 @@
 {
   "id": "child_cozy_corner",
   "goal": "redirect",
-  "for": "child",
+  "for": [
+    "child"
+  ],
+  "minutes": 10,
   "intent": {},
-  "triggers": {
+  "when": {
     "concepts": [
       "sadness",
       "loneliness"

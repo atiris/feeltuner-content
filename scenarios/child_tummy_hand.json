@@ -1,9 +1,12 @@
 {
   "id": "child_tummy_hand",
   "goal": "body",
-  "for": "child",
+  "for": [
+    "child"
+  ],
+  "minutes": 3,
   "intent": {},
-  "triggers": {
+  "when": {
     "body": [
       {
         "regions": [

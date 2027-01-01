@@ -23,17 +23,18 @@ Texts are licensed [CC BY 4.0](LICENSE).
   the app builds from the model ids (`concept.<id>.label`, `advice.concept.<id>.step.<goal>`, ...),
   and every `advice.*`, `scenario.*` and `help.*` key. `concept.<id>.aliases` is a
   comma-separated list used for search and quick log. The interface texts stay in the app.
+- `app-steps.json` - the records the app offers as ideas (a journal entry, a letter, the body map ...): the head of an idea and the address (`href`) it opens, the texts under `advice.app.<id>.title` and `.intro`.
 - `scenarios/<id>.json` - one support scenario per file; `scenarios/fixtures/<id>.json`
   its test histories.
 - `articles/<code>/<lang>.md` - one article per language.
 - `questions/<category>/<lang>.md` - one conversation question category per language.
 - `activities/<lang>.md` - the pool of things to do: the openings of the thank-you in "Our evening" (`## openings`),
-  then one `## <id>` block per activity, the same ids and meta in every language. `title`, `groups` (1-3 of `NEED_GROUPS`),
-  `who` (couple, alone, family, friends), `minutes` 1-60, `effort` (1 easy, 2 planned, 3 demanding), `place` (home,
+  then one `## <id>` block per activity, the same ids and meta in every language. The head of an idea (below), `title`, `groups` (1-3 of `NEED_GROUPS`),
+  `who` (couple, alone, family, friends), `effort` (1 easy, 2 planned, 3 demanding), `place` (home,
   outside, anywhere), `spice` 0-3 (above 0 only for couple and alone), then 1-4 steps. Optional: `play` names a mechanic
   (`turns`, `quiet`, `hidden`, `secret-card`), `turn` the minutes one talks in `turns`,
   Our evening draws those for a couple of 20 minutes or more, without `tip` and `play`.
-  A block with `tip: true` is a tip for the partner: `need` (one of `TIP_NEEDS`) stands in place of `groups`, `who` is couple,
+  A block with `tip: true` is a tip for the partner: `when` has the one need it answers (`needs`, of `TIP_NEEDS`) and stands in place of `groups`, `for` is `[close]`, `who` is couple,
   `spice` 0, one step, a title of at most 60 characters, no `play`. Every need has 4 easy and 2 demanding (`effort: 3`) tips,
   one easy one with the id `ask-<need>` asks what would help most. `space` has 2 easy and 1 demanding, only about giving it,
   and none that asks. A tip is an idea, never a duty: no blame, no sex, no danger, no apology, no checking on the partner,
@@ -50,8 +51,35 @@ Texts are licensed [CC BY 4.0](LICENSE).
 - `safety/<lang>.json` - phrases that show a person may be in danger, see "Serious sentences";
   `safety/fixtures/<lang>.json` their test sentences.
 - `tools/` - the checks (`check.ts`), the model types and validator (`model.ts`), the file
-  readers (`files.ts`) and the ids a file may name (`vocab.ts`). The app imports them, so
+  readers (`files.ts`), the head of an idea (`idea.ts`) and the ids a file may name (`vocab.ts`). The app imports them, so
   the app and the check cannot disagree.
+
+## The head of an idea
+
+A scenario, an article, a game, a tip and a record of `app-steps.json` are all an idea, and every one has the same head. It alone decides when the app may offer the idea, no code names it. The type is `Idea` in `tools/idea.ts`. JSON files have it as fields, markdown files as lines, where every list is in brackets and the keys of a block stand two spaces deeper:
+
+```
+intro: Ten minutes outside can change how the day looks.
+for: [self]
+minutes: 10
+parts: [movement, outside]
+when:
+  concepts: [sadness, boredom]
+  intensity: [1, 4]
+only:
+  notAtNight: true
+avoid:
+  concepts: [panic]
+```
+
+- `intro`: one sentence of at most 90 characters, shown under the title. It says what the idea is good for and promises nothing. The JSON kinds have it in the locale files (`scenario.<id>.intro`).
+- `for`: one or more of `self`, `close` (advice about somebody close) and `child` (advice for a parent about a child).
+- `minutes`: about how long it takes, 1-60.
+- `parts`: optional, the parts of a day it stands for, ids of `ENV_CHIPS` and `SOURCE_TAGS`. What holds as a lighter day for the person can then raise it.
+- `when`: what it fits, each list holds when any of it does: `concepts`, `families`, `bodyStates`, `body`, `districts`, `areas`, `areasOften`, `intensity`, `needs`, `kinds` (record types), `scenarios` (suggested at the moment) and `keywords` (words of the note, any language, lowercase). In markdown a `body` mark is the region and its sensations (`[chest tight heavy, stomach]`) and `areasOften` ends with the count (`[work, 4]`). An idea without `when` is valid and is never offered, only found by hand.
+- `only`: optional, when it is allowed at all. Every given field must hold and what is not known counts as not met: `areas` (one is named), `valence` (`unpleasant` or `pleasant`, by the strongest feeling), `child: true` (the area `kids` is named), `concepts` (one of these feelings is named; every scenario with `areas` in its `when` needs it or a `valence`, since an area does not say what is felt about it), `notAtNight: true` (it takes the person out, calls somebody or starts something for the day, so not from 21:00 to 5:00), `evening: true` (it closes the working day, so only from 15:00 to 5:00).
+- `avoid`: optional, `concepts` and `families` that rule it out.
+- The head must be equal in every language, only `title`, `intro` and the body are translated.
 
 ## How to add a support scenario
 
@@ -61,9 +89,10 @@ A scenario is one JSON file, `scenarios/<id>.json`, with a lowercase `id` equal 
 {
   "id": "tea_break",
   "goal": "redirect",
-  "for": "self",
+  "for": ["self"],
+  "minutes": 5,
   "intent": {},
-  "triggers": { "concepts": ["frustration"], "areas": ["work"], "intensity": [2, 5] },
+  "when": { "concepts": ["frustration"], "areas": ["work"], "intensity": [2, 5] },
   "steps": ["1", "2"],
   "variants": ["short"],
   "sources": [{ "title": "Where the idea comes from", "url": "https://example.org/paper", "checked": "2026-12-17" }]
@@ -79,16 +108,16 @@ Its fixtures, `scenarios/fixtures/tea_break.json`:
 }
 ```
 
-- `goal`: `body`, `understand`, `express`, `redirect`, `anchor` or `reconnect`. `for`: `self`, `close` or `child`.
-- `triggers` (concept, family, body state, district, area, intensity ...) say when it fits the moment; `intent` names patterns over the week (tension, missed needs, long stay in a district ...); `avoid_when` rules it out. A district, energy sources, the surroundings, a low value, the past week or the log only raise a scenario that something in the moment already offers.
-- `only`: optional, when it is allowed at all. Every given field must hold and what is not known counts as not met: `areas` (one is named), `valence` (`unpleasant` or `pleasant`, by the strongest feeling), `child: true` (the area `kids` is named), `concepts` (one of these feelings is named; every scenario with `areas` in its triggers needs it or a `valence`, since an area does not say what is felt about it), `notAtNight: true` (it takes the person out, calls somebody or starts something for the day, so not from 21:00 to 5:00), `evening: true` (it closes the working day, so only from 15:00 to 5:00).
+- `goal`: `body`, `understand`, `express`, `redirect`, `anchor` or `reconnect`. `for`, `minutes`, `parts`, `when`, `only` and `avoid` are the head of an idea.
+- `intent` names patterns over the week (tension, missed needs, long stay in a district ...). A district, energy sources, the surroundings, a low value, the past week or the log only raise a scenario that something in the moment already offers.
 - `variants`: `short`, `gentle`, `practical`; the first is the rules' pick. `pacer: true` draws the breathing pacer.
 - `actions`: optional, step id -> what the card offers under that step's text: `diary` (a new journal entry) or `timer:<minutes>` (1-60, a countdown inside the card). Where the variants' texts differ, give one per variant: `{ "short": "timer:10", "practical": "timer:25" }`. An action whose feature is off, or in a child's or guest's session, is not shown, so the text must work alone.
 - `article`: the code of an article (see below) that the card links to.
 - Fixtures: fictional histories that must and must not put the scenario in the rule engine's top 3. Add enough detail (an area, an intensity) that it beats the existing scenarios.
-- Texts go to `locales/en.json` and `sk.json`, one title and one text per step and variant:
+- Texts go to `locales/en.json` and `sk.json`, one intro, and one title and one text per step for every variant:
 
 ```json
+"scenario.tea_break.intro": "A warm cup gives you five minutes of distance.",
 "scenario.tea_break.short.title": "A tea break",
 "scenario.tea_break.short.step.1": "Step away from the screen.",
 "scenario.tea_break.short.step.2": "Hold something warm for five minutes."
@@ -98,7 +127,7 @@ Its fixtures, `scenarios/fixtures/tea_break.json`:
 
 ### How to read the advice
 
-After a change of a scenario or of the rules, see what every feeling gets. In the app's repository run `npm run advice:table` in `apps/web`. It writes to `apps/web/test-results/advice/`, in English and Slovak: the picks for each feeling by who it is for, intensity, life area and day or night (`<lang>-unpleasant.md`, `<lang>-pleasant.md`), and the title and steps of every scenario (`<lang>-ideas.md`). Keep a copy from before the change elsewhere (an e2e run empties that folder) and read the rows that differ. Ask of each: would a sensible friend say this to an adult who just said they feel this? An answer that is wrong is fixed in the scenario, first its triggers, then `only`, `avoid_when` and the intensity, and gets a `mustNot` fixture. A feeling may stay with its own written steps only, which is better than advice for something else.
+After a change of a scenario or of the rules, see what every feeling gets. In the app's repository run `npm run advice:table` in `apps/web`. It writes to `apps/web/test-results/advice/`, in English and Slovak: the picks for each feeling by who it is for, intensity, life area and day or night (`<lang>-unpleasant.md`, `<lang>-pleasant.md`), and the title and steps of every scenario (`<lang>-ideas.md`). Keep a copy from before the change elsewhere (an e2e run empties that folder) and read the rows that differ. Ask of each: would a sensible friend say this to an adult who just said they feel this? An answer that is wrong is fixed in the scenario, first its `when`, then `only`, `avoid` and the intensity, and gets a `mustNot` fixture. A feeling may stay with its own written steps only, which is better than advice for something else.
 
 ## How to add an article
 
@@ -108,9 +137,11 @@ An article is a short markdown page, `articles/<code>/<lang>.md` - one file per 
 ---
 code: tea-break
 title: The tea break
-summary: A short pause with a warm drink can take the edge off a frustrating hour.
-tags: [calm]
-activation:
+intro: A short pause with a warm drink can take the edge off a hard hour.
+tags: [communication]
+for: [self]
+minutes: 2
+when:
   concepts: [frustration]
   scenarios: [tea_break]
   keywords: [tea, break]
@@ -123,8 +154,8 @@ See also [[article:when-talk-gets-tense|when a talk gets tense]].
 ```
 
 - The body uses the help subset: a `# ` title first, `##`/`###` headings, paragraphs, `- ` and `1. ` lists, `**bold**`, `*italic*`, links to `#/...` or `https://...`. No HTML, code or tables.
-- `activation` says when the app may offer the article, each list matching one thing: `concepts` (emotions of the record), `families`, `districts`, `areas` (life areas), `kinds` (record types), `scenarios` (a suggested scenario) and `keywords` (words in the note, any language, lowercase). Concepts and areas weigh most; an article is offered when the matches reach a threshold, at most once in two weeks and never after two dismissals.
-- `tags` and `activation` must be equal in every language; only title, summary and body are translated.
+- The head (`intro`, `for`, `minutes`, `when` ...) is that of every idea, see above. Concepts and areas weigh most; an article is offered when the matches reach a threshold, at most once in two weeks and never after two dismissals.
+- `tags` must be equal in every language too.
 - The tags put the article into the groups of the Study (`ARTICLE_TAG_GROUPS` in `tools/files.ts`); a new tag needs a group there.
 - `[[article:<code>]]` or `[[article:<code>|text]]` links to another article; a scenario links to one with its `article` field.
 

@@ -1,11 +1,14 @@
 {
   "id": "implementation_intention",
   "goal": "redirect",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 5,
   "intent": {
     "valueLow": true
   },
-  "triggers": {
+  "when": {
     "concepts": [
       "determined"
     ]

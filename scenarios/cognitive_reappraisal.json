@@ -1,9 +1,12 @@
 {
   "id": "cognitive_reappraisal",
   "goal": "understand",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 5,
   "intent": {},
-  "triggers": {
+  "when": {
     "concepts": [
       "disappointment",
       "felt_misunderstood"
@@ -13,7 +16,7 @@
       3
     ]
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "panic",
       "fear",

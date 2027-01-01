@@ -1,9 +1,11 @@
 ---
 code: when-talk-gets-tense
 title: When a talk gets tense
-summary: Start gently, speak about yourself, say back what you heard, and take a break before it boils over.
+intro: How to speak so that a quarrel does not boil over.
 tags: [communication, conflict, partner]
-activation:
+for: [self]
+minutes: 3
+when:
   concepts: [irritation, frustration, resentment, anger, felt_misunderstood]
   areas: [partner, family, work]
   scenarios: [soft_startup, i_statements, conflict_pause]

@@ -1,13 +1,16 @@
 {
   "id": "curious_not_certain",
   "goal": "express",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 5,
   "intent": {
     "tension": [
       "work"
     ]
   },
-  "triggers": {
+  "when": {
     "concepts": [
       "felt_misunderstood",
       "disrespected"

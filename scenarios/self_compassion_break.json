@@ -1,9 +1,12 @@
 {
   "id": "self_compassion_break",
   "goal": "understand",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 3,
   "intent": {},
-  "triggers": {
+  "when": {
     "concepts": [
       "self_blame",
       "like_a_failure",

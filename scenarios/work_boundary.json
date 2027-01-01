@@ -1,13 +1,16 @@
 {
   "id": "work_boundary",
   "goal": "express",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 10,
   "intent": {
     "tension": [
       "work"
     ]
   },
-  "triggers": {
+  "when": {
     "areas": [
       "work"
     ],
@@ -34,7 +37,7 @@
       "taken_for_granted"
     ]
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "panic",
       "fear"

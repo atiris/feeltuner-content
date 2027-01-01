@@ -1,9 +1,12 @@
 {
   "id": "name_it_aloud",
   "goal": "understand",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 2,
   "intent": {},
-  "triggers": {
+  "when": {
     "families": [
       "mixed"
     ],
@@ -11,7 +14,7 @@
       "surprise"
     ]
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "startled",
       "shocked",

@@ -1,9 +1,12 @@
 {
   "id": "i_statements",
   "goal": "express",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 5,
   "intent": {},
-  "triggers": {
+  "when": {
     "concepts": [
       "resentment"
     ],
@@ -46,7 +49,7 @@
       "stress"
     ]
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "panic",
       "fear",

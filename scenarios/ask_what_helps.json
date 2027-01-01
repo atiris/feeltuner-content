@@ -1,9 +1,12 @@
 {
   "id": "ask_what_helps",
   "goal": "reconnect",
-  "for": "close",
+  "for": [
+    "close"
+  ],
+  "minutes": 5,
   "intent": {},
-  "triggers": {
+  "when": {
     "families": [
       "threat",
       "obstacle",
@@ -17,7 +20,7 @@
   "only": {
     "valence": "unpleasant"
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "contempt",
       "disapproval",

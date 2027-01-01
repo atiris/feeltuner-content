@@ -1,9 +1,12 @@
 {
   "id": "expressive_writing",
   "goal": "express",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 15,
   "intent": {},
-  "triggers": {
+  "when": {
     "concepts": [
       "hurt",
       "betrayed",
@@ -15,7 +18,7 @@
       4
     ]
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "panic"
     ]

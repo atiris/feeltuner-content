@@ -1,15 +1,18 @@
 {
   "id": "evidence_check",
   "goal": "understand",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 5,
   "intent": {},
-  "triggers": {
+  "when": {
     "concepts": [
       "inadequacy",
       "shame"
     ]
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "panic",
       "hopelessness",

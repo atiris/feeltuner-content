@@ -1,7 +1,13 @@
 {
   "id": "shake_it_out",
   "goal": "body",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 2,
+  "parts": [
+    "movement"
+  ],
   "intent": {
     "sources": [
       {
@@ -10,7 +16,7 @@
       }
     ]
   },
-  "triggers": {
+  "when": {
     "concepts": [
       "anger",
       "irritation",
@@ -21,7 +27,7 @@
       5
     ]
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "stuck"
     ]

@@ -1,11 +1,14 @@
 {
   "id": "worry_time",
   "goal": "understand",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 10,
   "intent": {
     "calmLow": true
   },
-  "triggers": {
+  "when": {
     "concepts": [
       "worry",
       "anxiety"
@@ -18,7 +21,7 @@
   "only": {
     "valence": "unpleasant"
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "panic",
       "restless",

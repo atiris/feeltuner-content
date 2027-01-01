@@ -1,0 +1,83 @@
+[
+  {
+    "id": "write",
+    "for": [
+      "self"
+    ],
+    "minutes": 5,
+    "when": {
+      "concepts": [
+        "confusion",
+        "torn",
+        "overwhelmed"
+      ]
+    },
+    "href": "#/new/note"
+  },
+  {
+    "id": "gratitude",
+    "for": [
+      "self"
+    ],
+    "minutes": 3,
+    "when": {
+      "concepts": [
+        "gratitude",
+        "appreciative",
+        "contentment"
+      ]
+    },
+    "href": "#/gratitude"
+  },
+  {
+    "id": "letter",
+    "for": [
+      "self"
+    ],
+    "minutes": 15,
+    "when": {
+      "concepts": [
+        "grief",
+        "missing_someone",
+        "longing"
+      ]
+    },
+    "href": "#/letter"
+  },
+  {
+    "id": "day",
+    "for": [
+      "self"
+    ],
+    "minutes": 3,
+    "when": {
+      "concepts": [
+        "drained",
+        "out_of_sorts",
+        "gloomy"
+      ]
+    },
+    "only": {
+      "evening": true
+    },
+    "href": "#/new/day"
+  },
+  {
+    "id": "body",
+    "for": [
+      "self"
+    ],
+    "minutes": 2,
+    "when": {
+      "concepts": [
+        "tense",
+        "restless"
+      ],
+      "bodyStates": [
+        "restless",
+        "overloaded"
+      ]
+    },
+    "href": "#/new/body"
+  }
+]

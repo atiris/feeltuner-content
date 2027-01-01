@@ -1,7 +1,14 @@
 {
   "id": "walk_outside",
   "goal": "redirect",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 10,
+  "parts": [
+    "movement",
+    "outside"
+  ],
   "intent": {
     "sources": [
       {
@@ -14,7 +21,7 @@
       "nature"
     ]
   },
-  "triggers": {
+  "when": {
     "concepts": [
       "sadness",
       "boredom",
@@ -29,7 +36,7 @@
   "only": {
     "notAtNight": true
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "panic",
       "indifferent"

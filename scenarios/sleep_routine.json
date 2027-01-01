@@ -1,7 +1,14 @@
 {
   "id": "sleep_routine",
   "goal": "body",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 10,
+  "parts": [
+    "sleep",
+    "slept_long"
+  ],
   "intent": {
     "poorSleep": true,
     "sources": [
@@ -11,7 +18,7 @@
       }
     ]
   },
-  "triggers": {
+  "when": {
     "bodyStates": [
       "tired"
     ]

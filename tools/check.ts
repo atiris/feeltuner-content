@@ -5,7 +5,6 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import {
-  ACTIVATION_KEYS,
   ARTICLE_CODE,
   ARTICLE_TAG_GROUPS,
   QUESTION_CATEGORY,
@@ -28,6 +27,7 @@ import {
   type SafetyFixtures,
   type SafetyList,
 } from './files.ts';
+import { appStepKeys, ideaErrors, introErrors, type AppStep, type Idea } from './idea.ts';
 import {
   CHILDREN,
   MAX_DEPTH,
@@ -39,6 +39,7 @@ import {
   drillChildren,
   modelErrors,
   modelTextKeys,
+  scenarioIntroKey,
   tierOf,
   visibleTo,
   type Audience,
@@ -56,14 +57,11 @@ import {
   GROUPS,
   LANGS,
   LAZY_NAMESPACES,
-  MAIN_AREAS,
   MODEL_KEY_PREFIXES,
-  MORE_AREAS,
   PLAYS_WITHOUT_CARDS,
   LOTTERY_REWARDS,
   LOTTERY_THINGS,
   UNACTED_FEELINGS,
-  RECORD_KINDS,
   RELATIONSHIP_NEEDS,
   SOURCE_TAGS,
   VALUES,
@@ -161,6 +159,7 @@ function checkLocales(m: Model): Record<string, string> {
   for (const f of files('locales', '.json')) if (!(LANGS as readonly string[]).includes(f.slice(0, -5))) fail(`locales/${f}`, 'language is not registered in tools/vocab.ts');
   const en = cats.en!;
   const modelKeys = new Set(modelTextKeys(m));
+  const introKeys = new Set([...m.scenarios.map((s) => scenarioIntroKey(s.id)), ...Object.keys(en).filter((k) => /^advice\.app\..*\.intro$/.test(k))]);
   const isContent = (key: string) => modelKeys.has(key) || (LAZY_NAMESPACES as readonly string[]).includes(key.slice(0, key.indexOf('.')));
   for (const [lang, cat] of Object.entries(cats)) {
     const where = `locales/${lang}.json`;
@@ -169,6 +168,7 @@ function checkLocales(m: Model): Record<string, string> {
       if (!isContent(key)) fail(where, `"${key}" is not a content key`);
       if (typeof text !== 'string' || !text.trim()) fail(where, `"${key}" is empty`);
       if (text.includes(';')) fail(where, `"${key}" has a semicolon: write short sentences`);
+      if (introKeys.has(key)) for (const p of introErrors(text)) fail(where, `${key}: ${p}`);
       if (key.startsWith('help.')) for (const p of markdownProblems(text)) fail(where, `${key}: ${p}`);
       if (lang !== 'en' && MODEL_KEY_PREFIXES.some((p) => key.startsWith(p)) && text === en[key]) fail(where, `"${key}" is still the English text`);
     }
@@ -177,7 +177,7 @@ function checkLocales(m: Model): Record<string, string> {
 }
 
 const DAY = /^\d{4}-\d{2}-\d{2}$/;
-const KEYS = ['id', 'goal', 'for', 'intent', 'triggers', 'only', 'avoid_when', 'steps', 'actions', 'pacer', 'article', 'variants', 'sources'];
+const KEYS = ['id', 'goal', 'for', 'minutes', 'parts', 'intent', 'when', 'only', 'avoid', 'steps', 'actions', 'pacer', 'article', 'variants', 'sources'];
 const INTENT_KEYS = ['tension', 'relNeedMissed', 'sources', 'env', 'poorSleep', 'calmLow', 'valueLow', 'lowDays', 'driftToward', 'longStay'];
 const FIXTURE_KEYS = [
   'name',
@@ -248,13 +248,7 @@ function scenarioErrors(m: Model, s: Scenario, fixtures: ScenarioFixtures | unde
       if (i[k] !== undefined && i[k] !== true) err(`intent: ${k} must be true when set`);
     for (const k of ['driftToward', 'longStay'] as const) if (i[k] !== undefined && !i[k].length) err(`intent: ${k} is empty`);
   }
-  if (!Object.keys(s.triggers).length && !Object.keys(i ?? {}).length) err('needs a trigger or an intent, nothing would offer it');
-  const only = s.only ?? {};
-  if (s.only && !Object.keys(only).length) err('only: is empty');
-  for (const k of Object.keys(only)) if (!['areas', 'valence', 'child', 'concepts', 'notAtNight', 'evening'].includes(k)) err(`only: unknown key "${k}"`);
-  for (const k of ['areas', 'concepts'] as const) if (only[k] && !only[k].length) err(`only: ${k} is empty`);
-  if (only.valence !== undefined && !['unpleasant', 'pleasant'].includes(only.valence)) err('only: bad valence');
-  for (const k of ['child', 'notAtNight', 'evening'] as const) if (only[k] !== undefined && only[k] !== true) err(`only: ${k} must be true when set`);
+  if (!Object.keys(s.when ?? {}).length && !Object.keys(i ?? {}).length) err('needs a when or an intent, nothing would offer it');
   if (!Array.isArray(s.sources)) err('sources missing');
   for (const src of s.sources ?? []) {
     if (!src.title?.trim() || !/^https:\/\//.test(src.url) || !DAY.test(src.checked)) err(`bad source "${src.title}"`);
@@ -280,15 +274,26 @@ function checkScenarios(m: Model): Scenario[] {
   return scenarios;
 }
 
-function checkArticles(m: Model, scenarios: Scenario[]): Set<string> {
-  const valid: Record<string, readonly string[] | undefined> = {
-    concepts: m.concepts.map((c) => c.id),
-    families: m.families.map((f) => f.id),
-    districts: m.districts.map((d) => d.id),
-    areas: [...MAIN_AREAS, ...MORE_AREAS],
-    kinds: ['mind', ...RECORD_KINDS],
-    scenarios: scenarios.map((s) => s.id),
-  };
+/** What of an idea must be the same in every language. */
+const headOf = ({ for: who, minutes, parts, when, only, avoid }: Idea): unknown => [who, minutes, parts, when, only, avoid];
+
+/** The records the app offers as ideas, with their texts. */
+function checkAppSteps(m: Model, en: Record<string, string>): void {
+  const path = 'app-steps.json';
+  const steps = json<AppStep[]>(path);
+  if (new Set(steps.map((s) => s.id)).size !== steps.length) fail(path, 'repeats an id');
+  for (const s of steps) {
+    for (const k of Object.keys(s)) if (!['id', 'for', 'minutes', 'parts', 'when', 'only', 'avoid', 'href'].includes(k)) fail(path, `${s.id}: unknown key "${k}"`);
+    if (!s.when) fail(path, `${s.id}: needs a when`);
+    if (!/^#\/[a-z/]+$/.test(s.href)) fail(path, `${s.id}: bad href`);
+    for (const e of ideaErrors(s, m)) fail(path, `${s.id}: ${e}`);
+  }
+  const keys = steps.flatMap((s) => appStepKeys(s.id));
+  for (const k of keys) if (!en[k]) fail('locales/en.json', `missing text "${k}"`);
+  for (const k of Object.keys(en)) if (k.startsWith('advice.app.') && !keys.includes(k)) fail('locales/en.json', `"${k}" has no step in ${path}`);
+}
+
+function checkArticles(m: Model): Set<string> {
   const codes = dirs('articles');
   for (const code of codes) {
     if (!ARTICLE_CODE.test(code)) fail(`articles/${code}`, 'the folder is not lowercase words joined by -');
@@ -304,20 +309,19 @@ function checkArticles(m: Model, scenarios: Scenario[]): Set<string> {
         continue;
       }
       parsed.push(a);
+      for (const e of introErrors(a.intro)) fail(path, e);
       if (a.code !== code) fail(path, `code "${a.code}" differs from the folder`);
       if (!a.body.startsWith('# ')) fail(path, 'the body must start with a "# " title');
       if (/[<>`]|\n{3,}/.test(a.body)) fail(path, 'raw markup or more than one blank line in a row');
       for (const link of articleLinkCodes(a.body)) if (!codes.includes(link)) fail(path, `links to unknown article "${link}"`);
     }
     const [first, ...rest] = parsed;
-    for (const tag of first?.tags ?? []) if (!ARTICLE_TAG_GROUPS[tag]) fail(`articles/${code}`, `tag "${tag}" has no Study group`);
+    if (!first) continue;
+    for (const e of ideaErrors(first, m)) fail(`articles/${code}`, e);
+    for (const tag of first.tags) if (!ARTICLE_TAG_GROUPS[tag]) fail(`articles/${code}`, `tag "${tag}" has no Study group`);
     for (const a of rest) {
-      if (!same(a.activation, first!.activation)) fail(`articles/${code}`, 'activation differs between languages');
-      if (!same(a.tags, first!.tags)) fail(`articles/${code}`, 'tags differ between languages');
-    }
-    for (const key of ACTIVATION_KEYS) {
-      const allowed = valid[key];
-      if (allowed) for (const id of first?.activation[key] ?? []) if (!allowed.includes(id)) fail(`articles/${code}`, `activation ${key} "${id}" is unknown`);
+      if (!same(headOf(a), headOf(first))) fail(`articles/${code}`, 'the head differs between languages');
+      if (!same(a.tags, first.tags)) fail(`articles/${code}`, 'tags differ between languages');
     }
   }
   return new Set(codes);
@@ -353,7 +357,7 @@ function checkQuestions(): void {
   }
 }
 
-function checkActivities(): void {
+function checkActivities(m: Model): void {
   const all: Activities[] = [];
   for (const lang of LANGS) {
     const path = `activities/${lang}.md`;
@@ -366,13 +370,14 @@ function checkActivities(): void {
       if (games.length < 20) fail(path, 'needs at least 20 activities');
       if (games.filter((a) => a.spice === 0).length < 14) fail(path, 'needs at least 14 innocent activities');
       for (const e of tipErrors(pool.activities)) fail(path, e);
+      for (const a of pool.activities) for (const e of [...ideaErrors(a, m), ...introErrors(a.intro)]) fail(path, `${a.id}: ${e}`);
       if (new Set(pool.activities.map((a) => a.id)).size !== pool.activities.length) fail(path, 'repeats an id');
     } catch (e) {
       fail(path, (e as Error).message);
     }
   }
   // Everything but the texts is the same in every language, a block missing in one included.
-  const shape = (p: Activities): unknown => p.activities.map((a) => ({ ...a, title: '', steps: a.steps.length }));
+  const shape = (p: Activities): unknown => p.activities.map((a) => ({ ...a, title: '', intro: '', steps: a.steps.length }));
   for (const p of all.slice(1)) if (!same(shape(p), shape(all[0]!))) fail('activities', 'blocks or their meta differ between languages');
   checkCards(all[0]?.activities ?? []);
 }
@@ -437,10 +442,11 @@ const scenarios = checkScenarios(model);
 const full: Model = { ...model, scenarios };
 const en = checkLocales(full);
 checkModel(full, en);
-const codes = checkArticles(full, scenarios);
+const codes = checkArticles(full);
+checkAppSteps(full, en);
 checkLinks(codes, scenarios, en, json<Record<string, string>>('locales/sk.json'));
 checkQuestions();
-checkActivities();
+checkActivities(full);
 checkSafety();
 
 if (problems.length) {

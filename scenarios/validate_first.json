@@ -1,9 +1,12 @@
 {
   "id": "validate_first",
   "goal": "reconnect",
-  "for": "close",
+  "for": [
+    "close"
+  ],
+  "minutes": 5,
   "intent": {},
-  "triggers": {
+  "when": {
     "concepts": [
       "sadness",
       "frustration",
@@ -11,7 +14,7 @@
       "disappointment"
     ]
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "shame"
     ]

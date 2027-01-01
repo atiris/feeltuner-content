@@ -1,13 +1,16 @@
 {
   "id": "decompress_after_work",
   "goal": "redirect",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 15,
   "intent": {
     "tension": [
       "work"
     ]
   },
-  "triggers": {
+  "when": {
     "concepts": [
       "stress",
       "under_pressure",
@@ -41,7 +44,7 @@
       "frustration"
     ]
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "panic"
     ]

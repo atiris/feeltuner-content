@@ -1,9 +1,12 @@
 {
   "id": "conflict_pause",
   "goal": "express",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 20,
   "intent": {},
-  "triggers": {
+  "when": {
     "concepts": [
       "anger",
       "irritation",
@@ -49,7 +52,7 @@
       "betrayed"
     ]
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "panic",
       "fear",

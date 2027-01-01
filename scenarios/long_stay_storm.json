@@ -1,13 +1,16 @@
 {
   "id": "long_stay_storm",
   "goal": "reconnect",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 10,
   "intent": {
     "longStay": [
       "storm"
     ]
   },
-  "triggers": {},
+  "when": {},
   "steps": [
     "1",
     "2",

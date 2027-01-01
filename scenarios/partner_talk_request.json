@@ -1,11 +1,14 @@
 {
   "id": "partner_talk_request",
   "goal": "reconnect",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 5,
   "intent": {
     "relNeedMissed": true
   },
-  "triggers": {
+  "when": {
     "areas": [
       "partner"
     ]
@@ -51,7 +54,7 @@
       "betrayed"
     ]
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "panic",
       "fear",

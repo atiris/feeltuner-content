@@ -142,7 +142,7 @@ export const ENV_GROUPS = {
   food: ['calm_meal', 'skipped_meal', 'coffee', 'alcohol'],
   people: ['family_call', 'friends', 'couple_time', 'kids_time', 'helped', 'argument', 'day_alone'],
   duties: ['work', 'long_work', 'deadline', 'chores', 'errands', 'commute'],
-  rest: ['idle', 'reading', 'hobby', 'music', 'film', 'quiet', 'screens'],
+  rest: ['idle', 'reading', 'hobby', 'music', 'film', 'game', 'quiet', 'screens'],
   outdoors: ['daylight', 'outside', 'nature', 'new_place', 'trip', 'bad_weather'],
   unusual: ['celebration', 'good_news', 'bad_news', 'expense'],
 } as const;

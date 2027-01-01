@@ -1,11 +1,14 @@
 {
   "id": "physiological_sigh",
   "goal": "body",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 1,
   "intent": {
     "calmLow": true
   },
-  "triggers": {
+  "when": {
     "concepts": [
       "stress",
       "nervous",

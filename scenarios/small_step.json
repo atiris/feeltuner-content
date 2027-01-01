@@ -1,11 +1,14 @@
 {
   "id": "small_step",
   "goal": "redirect",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 5,
   "intent": {
     "lowDays": true
   },
-  "triggers": {
+  "when": {
     "concepts": [
       "boredom",
       "emptiness",
@@ -22,7 +25,7 @@
   "only": {
     "notAtNight": true
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "indifferent"
     ]

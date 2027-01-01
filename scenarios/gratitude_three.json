@@ -1,11 +1,14 @@
 {
   "id": "gratitude_three",
   "goal": "anchor",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 5,
   "intent": {
     "lowDays": true
   },
-  "triggers": {
+  "when": {
     "concepts": [
       "gratitude"
     ]

@@ -1,9 +1,12 @@
 {
   "id": "child_calm_breath",
   "goal": "body",
-  "for": "child",
+  "for": [
+    "child"
+  ],
+  "minutes": 3,
   "intent": {},
-  "triggers": {
+  "when": {
     "concepts": [
       "fear",
       "anxiety",

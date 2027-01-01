@@ -1,11 +1,14 @@
 {
   "id": "chest_slow_breath",
   "goal": "body",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 3,
   "intent": {
     "calmLow": true
   },
-  "triggers": {
+  "when": {
     "body": [
       {
         "regions": [

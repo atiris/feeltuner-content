@@ -1,9 +1,15 @@
 {
   "id": "message_old_friend",
   "goal": "reconnect",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 5,
+  "parts": [
+    "friends"
+  ],
   "intent": {},
-  "triggers": {
+  "when": {
     "concepts": [
       "homesick",
       "longing"

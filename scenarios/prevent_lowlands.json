@@ -1,13 +1,16 @@
 {
   "id": "prevent_lowlands",
   "goal": "redirect",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 5,
   "intent": {
     "driftToward": [
       "lowlands"
     ]
   },
-  "triggers": {},
+  "when": {},
   "steps": [
     "1",
     "2",

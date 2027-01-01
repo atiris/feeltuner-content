@@ -1,12 +1,16 @@
 ---
 code: kids-frustration
 title: When kids push you to the edge
-summary: Frustration with children is common. A few small moves help you land softer.
+intro: A few small moves for when the children wear you out.
 tags: [kids, frustration, parenting]
-activation:
+for: [self]
+minutes: 3
+when:
   concepts: [frustration, irritation, anger]
   areas: [kids]
   keywords: [kids, children, tantrum, deti, detí, deťom, deťmi, deťoch, dieťa, záchvat hnevu]
+only:
+  child: true
 ---
 # When kids push you to the edge
 

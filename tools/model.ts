@@ -1,7 +1,7 @@
+import { ideaErrors, type Idea } from './idea.ts';
 import {
   BODY_REGIONS,
   BODY_SENSATIONS,
-  AREAS,
   ENV_CHIPS,
   GROUPS,
   RELATIONSHIP_NEEDS,
@@ -186,7 +186,7 @@ export const VARIANTS = ['short', 'gentle', 'practical'] as const;
 export type Variant = (typeof VARIANTS)[number];
 
 /**
- * The patterns beyond `triggers` a scenario is meant for, read from the signals plans
+ * The patterns beyond `when` a scenario is meant for, read from the signals plans
  * 54-63 added to `SupportInput`; the weight of each lives in one table in `support.ts`.
  */
 export interface ScenarioIntent {
@@ -253,52 +253,18 @@ const STEP_ID = /^[a-z0-9_]+$/;
 export type StepAction = 'diary' | `timer:${number}`;
 const STEP_ACTION = /^(diary|timer:([1-9]|[1-5]\d|60))$/;
 
+export const scenarioIntroKey = (id: string): string => `scenario.${id}.intro`;
 export const scenarioTitleKey = (id: string, variant: Variant): string => `scenario.${id}.${variant}.title`;
 export const scenarioStepKey = (id: string, variant: Variant, step: string): string => `scenario.${id}.${variant}.step.${step}`;
 
 /**
- * When a scenario is allowed at all, whatever its triggers say. Every given field must hold, and
- * what is not known counts as not met.
- */
-export interface ScenarioOnly {
-  /** One of these areas is named. */
-  areas?: string[];
-  /** What the strongest feeling is like; an ambiguous or neutral one is neither. */
-  valence?: 'unpleasant' | 'pleasant';
-  /** The moment is about a child: the area `kids` is named. */
-  child?: true;
-  /** One of these feelings is named: an area alone never says what the feeling about it is. */
-  concepts?: string[];
-  /** It takes the person out, calls somebody or starts something for the day, so not from 21:00 to 5:00. */
-  notAtNight?: true;
-  /** It closes the working day, so only from 15:00 to 5:00. */
-  evening?: true;
-}
-
-/**
  * A support playbook (.specify/ai-support.md), one file per scenario in `content/scenarios/`;
- * its texts live under `scenario.<id>.<variant>.title|step.<stepId>`.
+ * its texts live under `scenario.<id>.intro` and `scenario.<id>.<variant>.title|step.<stepId>`.
  */
-export interface Scenario {
+export interface Scenario extends Idea {
   id: string;
   goal: SupportGoal;
-  for: SupportFor;
   intent: ScenarioIntent;
-  triggers: {
-    concepts?: string[];
-    families?: FamilyId[];
-    bodyStates?: string[];
-    /** Body map marks; holds when any mark fits any of these. */
-    body?: BodyTrigger[];
-    districts?: string[];
-    /** Life areas of the current entry; holds when any is named. */
-    areas?: string[];
-    /** Holds when these areas together were named on at least `min` entries in the last 7 days. */
-    areasOften?: { areas: string[]; min: number };
-    /** Inclusive [min, max] of the strongest current feeling, 1..5. */
-    intensity?: [number, number];
-  };
-  only?: ScenarioOnly;
   /** Ordered ids of the guided steps; every variant has a text for each. */
   steps: string[];
   /** Step id -> its action, one for all variants or per variant where their texts differ. */
@@ -307,7 +273,6 @@ export interface Scenario {
   pacer?: boolean;
   /** The code of an article to read about it; the card links to it. */
   article?: string;
-  avoid_when?: { concepts?: string[]; families?: FamilyId[] };
   /** At least one; the first is the rules' pick. */
   variants: Variant[];
   /** The research basis, each source with the day it was last checked (YYYY-MM-DD). */
@@ -473,7 +438,7 @@ export const textKeys = {
     `advice.${a.kind}.${a.id}.for_close`,
   ],
   scenario: (s: Scenario): string[] =>
-    s.variants.flatMap((v) => [scenarioTitleKey(s.id, v), ...s.steps.map((step) => scenarioStepKey(s.id, v, step))]),
+    [scenarioIntroKey(s.id), ...s.variants.flatMap((v) => [scenarioTitleKey(s.id, v), ...s.steps.map((step) => scenarioStepKey(s.id, v, step))])],
 };
 
 export function stepAction(s: Scenario, variant: Variant, step: string): StepAction | undefined {
@@ -639,7 +604,7 @@ export function modelErrors(m: Model): string[] {
   for (const s of m.scenarios) {
     const at = `scenario "${s.id}"`;
     if (!SUPPORT_GOALS.includes(s.goal)) err(`${at}: unknown goal "${s.goal}"`);
-    if (!['self', 'close', 'child'].includes(s.for)) err(`${at}: unknown audience`);
+    for (const e of ideaErrors(s, m)) err(`${at}: ${e}`);
     if (s.steps.length < 2 || s.steps.length > 5) err(`${at}: needs 2-5 steps`);
     if (new Set(s.steps).size !== s.steps.length || !s.steps.every((id) => STEP_ID.test(id))) err(`${at}: bad step ids`);
     for (const [step, action] of Object.entries(s.actions ?? {})) {
@@ -650,23 +615,7 @@ export function modelErrors(m: Model): string[] {
     }
     if (!s.variants.length || new Set(s.variants).size !== s.variants.length || !s.variants.every((v) => VARIANTS.includes(v)))
       err(`${at}: bad variants`);
-    for (const id of [...(s.triggers.concepts ?? []), ...(s.avoid_when?.concepts ?? []), ...(s.only?.concepts ?? [])])
-      if (!concepts.has(id)) err(`${at}: unknown concept "${id}"`);
-    for (const id of [...(s.triggers.families ?? []), ...(s.avoid_when?.families ?? [])])
-      if (!FAMILY_IDS.includes(id)) err(`${at}: unknown family "${id}"`);
-    for (const id of s.triggers.bodyStates ?? [])
-      if (!m.bodyStates.some((b) => b.id === id)) err(`${at}: unknown body state "${id}"`);
-    for (const b of s.triggers.body ?? []) {
-      if (!b.regions.length || !b.regions.every((r) => isIn(BODY_REGIONS, r))) err(`${at}: bad body regions`);
-      if (b.sensations && (!b.sensations.length || !b.sensations.every((x) => isIn(BODY_SENSATIONS, x)))) err(`${at}: bad body sensations`);
-    }
-    for (const id of [...(s.triggers.districts ?? []), ...(s.intent.driftToward ?? []), ...(s.intent.longStay ?? [])])
-      if (!districts.has(id)) err(`${at}: unknown district "${id}"`);
-    for (const id of [...(s.triggers.areas ?? []), ...(s.triggers.areasOften?.areas ?? []), ...(s.only?.areas ?? [])])
-      if (!isIn(AREAS, id) || id === 'other') err(`${at}: unknown area "${id}"`);
-    if (s.triggers.areasOften && !inRange(s.triggers.areasOften.min, 2, 7)) err(`${at}: bad areasOften count`);
-    const [lo, hi] = s.triggers.intensity ?? [1, 5];
-    if (!inRange(lo, 1, 5) || !inRange(hi, lo, 5)) err(`${at}: bad intensity range`);
+    for (const id of [...(s.intent.driftToward ?? []), ...(s.intent.longStay ?? [])]) if (!districts.has(id)) err(`${at}: unknown district "${id}"`);
   }
   if (!questions.size) err('no questions');
   return errors;

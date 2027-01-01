@@ -1,9 +1,12 @@
 {
   "id": "say_boundary",
   "goal": "express",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 5,
   "intent": {},
-  "triggers": {
+  "when": {
     "concepts": [
       "resentment",
       "irritation",
@@ -11,7 +14,7 @@
       "boundaries_crossed"
     ]
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "panic",
       "fear",

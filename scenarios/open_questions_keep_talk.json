@@ -1,9 +1,15 @@
 {
   "id": "open_questions_keep_talk",
   "goal": "reconnect",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 5,
+  "parts": [
+    "people_close"
+  ],
   "intent": {},
-  "triggers": {
+  "when": {
     "concepts": [
       "self_conscious"
     ],

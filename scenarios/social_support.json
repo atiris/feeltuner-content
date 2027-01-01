@@ -1,7 +1,13 @@
 {
   "id": "social_support",
   "goal": "reconnect",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 10,
+  "parts": [
+    "people_close"
+  ],
   "intent": {
     "sources": [
       {
@@ -10,7 +16,7 @@
       }
     ]
   },
-  "triggers": {
+  "when": {
     "concepts": [
       "distant",
       "felt_excluded",

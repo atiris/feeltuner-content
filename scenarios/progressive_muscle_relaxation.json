@@ -1,7 +1,10 @@
 {
   "id": "progressive_muscle_relaxation",
   "goal": "body",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 10,
   "intent": {
     "poorSleep": true,
     "calmLow": true,
@@ -12,7 +15,7 @@
       }
     ]
   },
-  "triggers": {
+  "when": {
     "concepts": [
       "under_pressure",
       "stress",

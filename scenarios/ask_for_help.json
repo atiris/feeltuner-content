@@ -1,9 +1,15 @@
 {
   "id": "ask_for_help",
   "goal": "express",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 5,
+  "parts": [
+    "people_close"
+  ],
   "intent": {},
-  "triggers": {
+  "when": {
     "concepts": [
       "loneliness",
       "helplessness",
@@ -16,7 +22,7 @@
   "only": {
     "notAtNight": true
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "isolated"
     ]

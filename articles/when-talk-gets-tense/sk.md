@@ -1,9 +1,11 @@
 ---
 code: when-talk-gets-tense
 title: Keď rozhovor zhustne
-summary: Začni jemne, hovor o sebe, zopakuj, čo si počul, a daj si pauzu skôr, než to vybuchne.
+intro: Ako hovoriť, aby hádka neprerástla do výbuchu.
 tags: [communication, conflict, partner]
-activation:
+for: [self]
+minutes: 3
+when:
   concepts: [irritation, frustration, resentment, anger, felt_misunderstood]
   areas: [partner, family, work]
   scenarios: [soft_startup, i_statements, conflict_pause]

@@ -1,13 +1,19 @@
 {
   "id": "long_stay_lowlands",
   "goal": "reconnect",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 10,
+  "parts": [
+    "people_close"
+  ],
   "intent": {
     "longStay": [
       "lowlands"
     ]
   },
-  "triggers": {},
+  "when": {},
   "steps": [
     "1",
     "2",

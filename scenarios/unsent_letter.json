@@ -1,16 +1,19 @@
 {
   "id": "unsent_letter",
   "goal": "express",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 15,
   "intent": {},
-  "triggers": {
+  "when": {
     "concepts": [
       "anger",
       "resentment",
       "grief"
     ]
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "panic",
       "frustration"

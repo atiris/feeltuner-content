@@ -1,3 +1,4 @@
+import { metaList, readIdea, readMeta, type Idea, type IdeaText } from './idea.ts';
 import { ACTIVITY_PLACES, ACTIVITY_WHO, CARD_SHAPES, DEALS, NEED_GROUPS, PLAYS, TIP_NEEDS, DICE_CLASHES, DICE_PARTS, DICE_SETTINGS, DICE_TAGS, type CardShape, type Deal, type DicePart, type DiceSetting, type DiceTag, type NeedGroup, type Play, type TipNeed } from './vocab.ts';
 /**
  * Readers of the content files that are not JSON: articles (`articles/<code>/<lang>.md`)
@@ -7,16 +8,9 @@ import { ACTIVITY_PLACES, ACTIVITY_WHO, CARD_SHAPES, DEALS, NEED_GROUPS, PLAYS, 
 
 const FRONT_MATTER = /^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/;
 
-export const ACTIVATION_KEYS = ['concepts', 'families', 'districts', 'areas', 'kinds', 'scenarios', 'keywords'] as const;
-export type ActivationKey = (typeof ACTIVATION_KEYS)[number];
-export type Activation = Partial<Record<ActivationKey, string[]>>;
-
-export interface ArticleMeta {
+export interface ArticleMeta extends Idea, IdeaText {
   code: string;
-  title: string;
-  summary: string;
   tags: string[];
-  activation: Activation;
 }
 
 export interface Article extends ArticleMeta {
@@ -43,40 +37,27 @@ export const ARTICLE_TAG_GROUPS: Readonly<Partial<Record<string, StudyGroup>>> =
 
 export const ARTICLE_CODE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 
-const list = (v: string): string[] => {
-  const m = /^\[(.*)\]$/.exec(v.trim());
-  return m ? m[1]!.split(',').map((s) => s.trim()).filter(Boolean) : [];
-};
+/** Runs a reader and names the file kind in what it throws. */
+function named<T>(where: string, read: () => T): T {
+  try {
+    return read();
+  } catch (e) {
+    throw new Error(`${where}: ${(e as Error).message}`);
+  }
+}
+
+const ARTICLE_KEYS = ['code', 'title', 'intro', 'tags', 'for', 'minutes', 'parts'];
 
 /** Splits a file into its meta and body; throws on anything outside the supported subset. */
 export function parseArticle(raw: string): Article {
-  const m = FRONT_MATTER.exec(raw.replace(/^\uFEFF/, ''));
-  if (!m) throw new Error('article: front matter missing');
-  const flat: Record<string, string> = {};
-  const activation: Activation = {};
-  let inActivation = false;
-  for (const line of m[1]!.split(/\r?\n/)) {
-    if (!line.trim()) continue;
-    const nested = /^ {2}(\w+):\s*(.*)$/.exec(line);
-    const top = /^(\w+):\s*(.*)$/.exec(line);
-    if (nested && inActivation) {
-      const key = nested[1] as ActivationKey;
-      if (!ACTIVATION_KEYS.includes(key)) throw new Error(`article: unknown activation key ${key}`);
-      activation[key] = list(nested[2]!);
-    } else if (top) {
-      inActivation = top[1] === 'activation';
-      if (!inActivation) flat[top[1]!] = top[2]!;
-    } else throw new Error(`article: cannot read "${line}"`);
-  }
-  for (const k of ['code', 'title', 'summary'] as const) if (!flat[k]) throw new Error(`article: ${k} missing`);
-  return {
-    code: flat.code!,
-    title: flat.title!,
-    summary: flat.summary!,
-    tags: list(flat.tags ?? '[]'),
-    activation,
-    body: m[2]!.trim(),
-  };
+  return named('article', () => {
+    const m = FRONT_MATTER.exec(raw.replace(/^\uFEFF/, ''));
+    if (!m) throw new Error('front matter missing');
+    const meta = readMeta(m[1]!.split(/\r?\n/).filter((l) => l.trim()));
+    for (const k of Object.keys(meta.flat)) if (!ARTICLE_KEYS.includes(k)) throw new Error(`unknown key ${k}`);
+    for (const k of ['code', 'title'] as const) if (!meta.flat[k]) throw new Error(`${k} missing`);
+    return { code: meta.flat.code!, title: meta.flat.title!, tags: metaList(meta.flat.tags ?? '[]'), ...readIdea(meta), body: m[2]!.trim() };
+  });
 }
 
 /** Every `[[article:<code>]]` or `[[article:<code>|text]]` in a text, the codes only. */
@@ -87,14 +68,11 @@ export const QUESTION_AUDIENCES = ['all', 'adult', 'kid'] as const;
 export type QuestionAudience = (typeof QUESTION_AUDIENCES)[number];
 
 /** Something to do, alone or together: a part of the games, of "Our evening" and of the tips. */
-export interface Activity {
+export interface Activity extends Idea, IdeaText {
   id: string;
-  title: string;
   /** The needs it feeds, 1-3; a tip has none. */
   groups: NeedGroup[];
   who: (typeof ACTIVITY_WHO)[number][];
-  /** About how long it takes. */
-  minutes: number;
   /** 1 easy, 2 planned, 3 demanding. */
   effort: number;
   place: (typeof ACTIVITY_PLACES)[number];
@@ -106,10 +84,8 @@ export interface Activity {
   deal?: Deal;
   /** Only with `turns`: the minutes one talks; without it the listeners ask from the cards. */
   turn?: number;
-  /** A tip for the partner: what to do when they share `need`. */
+  /** A tip for the partner: what to do when they share the need in its `when`. */
   tip?: true;
-  /** Only in a tip. */
-  need?: TipNeed;
   steps: string[];
 }
 
@@ -119,7 +95,10 @@ export interface Activities {
   activities: Activity[];
 }
 
-const ACTIVITY_KEYS = ['title', 'groups', 'who', 'minutes', 'effort', 'place', 'spice', 'play', 'turn', 'deal', 'tip', 'need'];
+const ACTIVITY_KEYS = ['title', 'groups', 'who', 'minutes', 'effort', 'place', 'spice', 'play', 'turn', 'deal', 'tip', 'intro', 'for', 'parts'];
+
+/** The one need a tip answers; undefined for a game. */
+export const tipNeed = (a: Pick<Activity, 'tip' | 'when'>): TipNeed | undefined => (a.tip ? a.when?.needs?.[0] : undefined);
 
 export const TIP_TITLE_MAX = 60;
 /** How many tips a need has of each effort (1 easy, 3 demanding). `space` has fewer: all it takes is to leave room. */
@@ -131,7 +110,7 @@ export const askingTipId = (need: TipNeed): string => `ask-${need.replaceAll('_'
 export function tipErrors(activities: readonly Activity[]): string[] {
   const out: string[] = [];
   for (const need of TIP_NEEDS) {
-    const tips = activities.filter((a) => a.need === need);
+    const tips = activities.filter((a) => tipNeed(a) === need);
     for (const [effort, count] of Object.entries(tipCounts(need))) {
       const has = tips.filter((a) => a.effort === Number(effort)).length;
       if (has !== count) out.push(`${need} needs ${count} tips of effort ${effort}, has ${has}`);
@@ -148,12 +127,12 @@ function idList<T extends string>(value: string | undefined, known: readonly T[]
   return ids;
 }
 
-/** `## openings` with a list, then one `## <id>` block per activity: its `key: value` lines and its steps as a list. */
+/** `## openings` with a list, then one `## <id>` block per activity: its meta lines and its steps as a list. */
 export function parseActivities(raw: string): Activities {
   const blocks = raw.replace(/^\uFEFF/, '').split(/^## /m).filter((b) => b.trim());
   const pool: Activities = { openings: [], activities: [] };
   for (const block of blocks) {
-    const [id, ...lines] = block.split(/\r?\n/).map((l) => l.trim()).filter(Boolean) as [string, ...string[]];
+    const [id, ...lines] = block.split(/\r?\n/).map((l) => l.trimEnd()).filter(Boolean) as [string, ...string[]];
     const items = lines.filter((l) => l.startsWith('- ')).map((l) => l.slice(2).trim());
     if (id === 'openings') {
       pool.openings = items;
@@ -162,21 +141,18 @@ export function parseActivities(raw: string): Activities {
     const fail = (what: string): never => {
       throw new Error(`activities: ${id}: ${what}`);
     };
-    const flat: Record<string, string> = {};
-    for (const line of lines.filter((l) => !l.startsWith('- '))) {
-      const kv = /^(\w+):\s*(.*)$/.exec(line);
-      if (!kv || !ACTIVITY_KEYS.includes(kv[1]!)) fail(`cannot read "${line}"`);
-      flat[kv![1]!] = kv![2]!;
-    }
+    const meta = named(`activities: ${id}`, () => readMeta(lines.filter((l) => !l.startsWith('- '))));
+    const { flat } = meta;
+    for (const k of Object.keys(flat)) if (!ACTIVITY_KEYS.includes(k)) fail(`unknown key ${k}`);
+    const idea = named(`activities: ${id}`, () => readIdea(meta));
     const tip = flat.tip !== undefined;
     if (tip && flat.tip !== 'true') fail('tip is true or left out');
     if (tip && flat.groups !== undefined) fail('a tip has a need, not groups');
     const groups = tip ? [] : idList(flat.groups, NEED_GROUPS, () => fail('bad groups'));
-    const need = flat.need as TipNeed | undefined;
-    if (!tip && need !== undefined) fail('only a tip has a need');
-    if (tip && !(TIP_NEEDS as readonly string[]).includes(need ?? '')) fail('bad need');
+    if (tip && (Object.keys(idea.when ?? {}).join() !== 'needs' || idea.when!.needs!.length !== 1 || !TIP_NEEDS.includes(idea.when!.needs![0]!))) fail('a tip answers one need, nothing else brings it');
+    if (tip && idea.for.join() !== 'close') fail('a tip is for somebody close');
     const who = idList(flat.who, ACTIVITY_WHO, () => fail('bad who'));
-    const minutes = Number(flat.minutes);
+    const { minutes } = idea;
     const effort = Number(flat.effort);
     const spice = Number(flat.spice);
     const place = flat.place as Activity['place'];
@@ -201,16 +177,16 @@ export function parseActivities(raw: string): Activities {
     pool.activities.push({
       id,
       title: flat.title!,
+      ...idea,
       groups,
       who,
-      minutes,
       effort,
       place,
       spice,
       ...(flat.play ? { play: flat.play as Play } : {}),
       ...(flat.turn ? { turn: Number(flat.turn) } : {}),
       ...(flat.deal ? { deal: flat.deal as Deal } : {}),
-      ...(tip ? { tip: true as const, need: need! } : {}),
+      ...(tip ? { tip: true as const } : {}),
       steps: items,
     });
   }

@@ -1,9 +1,12 @@
 {
   "id": "knot_grounding",
   "goal": "body",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 3,
   "intent": {},
-  "triggers": {
+  "when": {
     "body": [
       {
         "regions": [

@@ -1,18 +1,21 @@
 {
   "id": "save_what_worked",
   "goal": "anchor",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 5,
   "intent": {
     "lowDays": true
   },
-  "triggers": {
+  "when": {
     "concepts": [
       "relief",
       "confidence",
       "pride"
     ]
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "fulfilment",
       "reassured"

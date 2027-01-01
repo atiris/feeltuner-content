@@ -1,9 +1,15 @@
 {
   "id": "go_deeper_one_topic",
   "goal": "reconnect",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 10,
+  "parts": [
+    "people_close"
+  ],
   "intent": {},
-  "triggers": {
+  "when": {
     "concepts": [
       "distant"
     ],

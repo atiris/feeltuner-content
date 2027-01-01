@@ -1,11 +1,14 @@
 {
   "id": "savor_it",
   "goal": "anchor",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 2,
   "intent": {
     "lowDays": true
   },
-  "triggers": {
+  "when": {
     "concepts": [
       "joy",
       "contentment",
@@ -17,7 +20,7 @@
       "harbor"
     ]
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "curiosity",
       "amusement",

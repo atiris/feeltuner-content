@@ -1,9 +1,11 @@
 ---
 code: reaching-out-when-lonely
 title: Ozvať sa, keď sa cítiš osamelo
-summary: Krátka správa alebo malé ahoj potešia často viac, než čakáme.
+intro: Krátka správa alebo malé ahoj potešia často viac, než čakáme.
 tags: [communication, loneliness, friends]
-activation:
+for: [self]
+minutes: 3
+when:
   concepts: [loneliness, isolated, homesick, longing, felt_excluded, distant]
   areas: [friends, community]
   scenarios: [message_old_friend, hello_to_stranger]

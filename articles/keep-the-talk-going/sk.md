@@ -1,9 +1,11 @@
 ---
 code: keep-the-talk-going
 title: Ako udržať rozhovor
-summary: Zostaň pri jednej téme o chvíľu dlhšie a namiesto áno či nie nechaj dvere otvorené.
+intro: Zostaň pri jednej téme dlhšie a nechaj dvere otvorené.
 tags: [communication, conversation, loneliness]
-activation:
+for: [self]
+minutes: 3
+when:
   concepts: [loneliness, distant, longing, felt_overlooked, felt_excluded, isolated]
   areas: [friends, partner, family]
   scenarios: [go_deeper_one_topic, open_questions_keep_talk]

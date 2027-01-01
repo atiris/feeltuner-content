@@ -1,11 +1,14 @@
 {
   "id": "behavioural_activation",
   "goal": "redirect",
-  "for": "self",
+  "for": [
+    "self"
+  ],
+  "minutes": 15,
   "intent": {
     "lowDays": true
   },
-  "triggers": {
+  "when": {
     "concepts": [
       "apathy",
       "emptiness",
@@ -23,7 +26,7 @@
   "only": {
     "notAtNight": true
   },
-  "avoid_when": {
+  "avoid": {
     "concepts": [
       "hopelessness",
       "indifferent",
