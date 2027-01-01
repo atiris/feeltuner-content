@@ -7,11 +7,7 @@
       "neighbours"
     ]
   },
-  "triggers": {
-    "concepts": [
-      "felt_excluded"
-    ]
-  },
+  "triggers": {},
   "only": {
     "notAtNight": true
   },

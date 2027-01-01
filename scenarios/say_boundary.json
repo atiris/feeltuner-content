@@ -8,13 +8,17 @@
       "resentment",
       "irritation",
       "disapproval",
-      "contempt"
+      "boundaries_crossed"
     ]
   },
   "avoid_when": {
     "concepts": [
       "panic",
-      "fear"
+      "fear",
+      "judgmental",
+      "distrust",
+      "skeptical",
+      "impatience"
     ],
     "families": [
       "threat"

@@ -12,7 +12,8 @@
   },
   "avoid_when": {
     "concepts": [
-      "panic"
+      "panic",
+      "frustration"
     ]
   },
   "steps": [

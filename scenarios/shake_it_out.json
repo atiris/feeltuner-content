@@ -21,6 +21,11 @@
       5
     ]
   },
+  "avoid_when": {
+    "concepts": [
+      "stuck"
+    ]
+  },
   "steps": [
     "1",
     "2",

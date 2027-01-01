@@ -17,6 +17,14 @@
       "harbor"
     ]
   },
+  "avoid_when": {
+    "concepts": [
+      "curiosity",
+      "amusement",
+      "enthusiasm",
+      "playful"
+    ]
+  },
   "steps": [
     "1",
     "2",

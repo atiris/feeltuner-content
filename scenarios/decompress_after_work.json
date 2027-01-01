@@ -25,7 +25,21 @@
     "areas": [
       "work"
     ],
-    "valence": "unpleasant"
+    "valence": "unpleasant",
+    "evening": true,
+    "concepts": [
+      "stress",
+      "overwhelmed",
+      "under_pressure",
+      "out_of_control",
+      "rushed",
+      "drained",
+      "tired_of_it",
+      "tense",
+      "restless",
+      "irritation",
+      "frustration"
+    ]
   },
   "avoid_when": {
     "concepts": [

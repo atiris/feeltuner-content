@@ -22,7 +22,17 @@
     "areas": [
       "work"
     ],
-    "valence": "unpleasant"
+    "valence": "unpleasant",
+    "concepts": [
+      "stress",
+      "overwhelmed",
+      "under_pressure",
+      "rushed",
+      "drained",
+      "tired_of_it",
+      "resentment",
+      "taken_for_granted"
+    ]
   },
   "avoid_when": {
     "concepts": [

@@ -28,6 +28,16 @@
       "feelings": {
         "under_pressure": 5
       }
+    },
+    {
+      "name": "a deadline late at night",
+      "feelings": {
+        "under_pressure": 2
+      },
+      "areas": [
+        "work"
+      ],
+      "hour": 22
     }
   ]
 }

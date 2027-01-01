@@ -8,9 +8,9 @@
       "anchorDays": 0
     },
     {
-      "name": "discouraged in the lowlands",
+      "name": "dejected in the lowlands",
       "feelings": {
-        "discouraged": 3
+        "dejection": 3
       },
       "district": "lowlands"
     }
@@ -26,6 +26,12 @@
       "name": "numbness at its strongest",
       "feelings": {
         "numb": 5
+      }
+    },
+    {
+      "name": "nothing left to give",
+      "feelings": {
+        "drained": 3
       }
     }
   ]

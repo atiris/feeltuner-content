@@ -7,10 +7,8 @@
   },
   "triggers": {
     "concepts": [
-      "panic",
       "anxiety",
-      "stress",
-      "fear"
+      "stress"
     ],
     "intensity": [
       3,
@@ -19,6 +17,18 @@
   },
   "only": {
     "valence": "unpleasant"
+  },
+  "avoid_when": {
+    "concepts": [
+      "panic",
+      "fear",
+      "threatened",
+      "terrified",
+      "intimidated",
+      "frozen",
+      "restless",
+      "tense"
+    ]
   },
   "steps": [
     "1",

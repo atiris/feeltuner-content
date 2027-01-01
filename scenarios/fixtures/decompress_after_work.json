@@ -7,7 +7,8 @@
       },
       "areas": [
         "work"
-      ]
+      ],
+      "hour": 18
     }
   ],
   "mustNot": [
@@ -15,7 +16,27 @@
       "name": "stress, no area",
       "feelings": {
         "stress": 2
-      }
+      },
+      "hour": 18
+    },
+    {
+      "name": "stress at work at noon",
+      "feelings": {
+        "stress": 2
+      },
+      "areas": [
+        "work"
+      ]
+    },
+    {
+      "name": "grief about work in the evening",
+      "feelings": {
+        "grief": 2
+      },
+      "areas": [
+        "work"
+      ],
+      "hour": 18
     }
   ]
 }

@@ -7,18 +7,42 @@
   },
   "triggers": {
     "concepts": [
-      "betrayed",
       "felt_misunderstood",
       "resentment"
     ]
   },
   "only": {
-    "valence": "unpleasant"
+    "valence": "unpleasant",
+    "concepts": [
+      "anger",
+      "irritation",
+      "frustration",
+      "resentment",
+      "disappointment",
+      "let_down",
+      "hurt",
+      "loneliness",
+      "felt_rejected",
+      "felt_overlooked",
+      "felt_misunderstood",
+      "distant",
+      "taken_for_granted",
+      "offended",
+      "grudge"
+    ]
   },
   "avoid_when": {
     "concepts": [
       "panic",
-      "fear"
+      "fear",
+      "threatened",
+      "terrified",
+      "intimidated",
+      "frozen",
+      "grief",
+      "heartbroken",
+      "missing_someone",
+      "abandoned"
     ]
   },
   "steps": [

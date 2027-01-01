@@ -1,10 +1,13 @@
 {
   "must": [
     {
-      "name": "betrayed",
+      "name": "a grown resentment",
       "feelings": {
-        "betrayed": 3
-      }
+        "resentment": 3
+      },
+      "partnerNeeds": [
+        "closeness"
+      ]
     }
   ],
   "mustNot": [
@@ -13,6 +16,12 @@
       "feelings": {
         "betrayed": 3,
         "fear": 3
+      }
+    },
+    {
+      "name": "betrayed",
+      "feelings": {
+        "betrayed": 3
       }
     }
   ]

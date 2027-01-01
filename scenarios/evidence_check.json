@@ -6,14 +6,15 @@
   "triggers": {
     "concepts": [
       "inadequacy",
-      "shame",
-      "guilt"
+      "shame"
     ]
   },
   "avoid_when": {
     "concepts": [
       "panic",
-      "hopelessness"
+      "hopelessness",
+      "humiliated",
+      "embarrassment"
     ]
   },
   "steps": [

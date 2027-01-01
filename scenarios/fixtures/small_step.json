@@ -13,6 +13,13 @@
       "feelings": {
         "boredom": 5
       }
+    },
+    {
+      "name": "bored late at night",
+      "feelings": {
+        "boredom": 2
+      },
+      "hour": 22
     }
   ]
 }

@@ -20,7 +20,9 @@
   },
   "avoid_when": {
     "concepts": [
-      "panic"
+      "panic",
+      "restless",
+      "tense"
     ]
   },
   "steps": [

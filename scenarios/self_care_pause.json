@@ -19,9 +19,27 @@
       4
     ]
   },
+  "only": {
+    "valence": "unpleasant"
+  },
   "avoid_when": {
     "concepts": [
-      "panic"
+      "panic",
+      "worry_for",
+      "threatened",
+      "terrified",
+      "contempt",
+      "disapproval",
+      "judgmental",
+      "hostile",
+      "superior",
+      "scornful",
+      "vengeful",
+      "skeptical",
+      "suspicious",
+      "possessive",
+      "begrudging",
+      "comparing"
     ]
   },
   "steps": [

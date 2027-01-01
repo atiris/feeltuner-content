@@ -15,7 +15,38 @@
     }
   },
   "only": {
-    "valence": "unpleasant"
+    "valence": "unpleasant",
+    "concepts": [
+      "worry",
+      "anxiety",
+      "fear",
+      "dread",
+      "nervous",
+      "stress",
+      "overwhelmed",
+      "under_pressure",
+      "out_of_control",
+      "rushed",
+      "restless",
+      "tense",
+      "panic",
+      "out_of_sorts",
+      "drained",
+      "tired_of_it",
+      "numb",
+      "apathy",
+      "melancholy",
+      "gloomy",
+      "sadness",
+      "dejection",
+      "helplessness",
+      "hopelessness",
+      "emptiness",
+      "frustration",
+      "irritation",
+      "nauseated",
+      "disoriented"
+    ]
   },
   "steps": [
     "1",

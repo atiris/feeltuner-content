@@ -14,6 +14,16 @@
       "mixed"
     ]
   },
+  "avoid_when": {
+    "concepts": [
+      "felt_loved",
+      "felt_accepted",
+      "felt_heard",
+      "felt_safe",
+      "in_love",
+      "amazed"
+    ]
+  },
   "steps": [
     "1",
     "2",

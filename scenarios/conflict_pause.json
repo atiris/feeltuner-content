@@ -19,12 +19,48 @@
     ]
   },
   "only": {
-    "valence": "unpleasant"
+    "valence": "unpleasant",
+    "areas": [
+      "partner",
+      "family"
+    ],
+    "concepts": [
+      "anger",
+      "irritation",
+      "frustration",
+      "resentment",
+      "furious",
+      "indignant",
+      "disrespected",
+      "hostile",
+      "defensiveness",
+      "provoked",
+      "hurt",
+      "jealousy",
+      "felt_misunderstood",
+      "criticized",
+      "attacked",
+      "offended",
+      "boundaries_crossed",
+      "contempt",
+      "scornful",
+      "vengeful",
+      "possessive",
+      "betrayed"
+    ]
   },
   "avoid_when": {
     "concepts": [
       "panic",
-      "fear"
+      "fear",
+      "threatened",
+      "terrified",
+      "intimidated",
+      "frozen",
+      "grief",
+      "heartbroken",
+      "missing_someone",
+      "abandoned"
     ]
   },
   "steps": [

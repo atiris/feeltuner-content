@@ -81,7 +81,7 @@ Its fixtures, `scenarios/fixtures/tea_break.json`:
 
 - `goal`: `body`, `understand`, `express`, `redirect`, `anchor` or `reconnect`. `for`: `self`, `close` or `child`.
 - `triggers` (concept, family, body state, district, area, intensity ...) say when it fits the moment; `intent` names patterns over the week (tension, missed needs, long stay in a district ...); `avoid_when` rules it out. A district, energy sources, the surroundings, a low value, the past week or the log only raise a scenario that something in the moment already offers.
-- `only`: optional, when it is allowed at all. Every given field must hold and what is not known counts as not met: `areas` (one is named), `valence` (`unpleasant` or `pleasant`, by the strongest feeling), `child: true` (the area `kids` is named), `notAtNight: true` (it takes the person out or calls somebody, so not from 21:00 to 5:00).
+- `only`: optional, when it is allowed at all. Every given field must hold and what is not known counts as not met: `areas` (one is named), `valence` (`unpleasant` or `pleasant`, by the strongest feeling), `child: true` (the area `kids` is named), `concepts` (one of these feelings is named; every scenario with `areas` in its triggers needs it or a `valence`, since an area does not say what is felt about it), `notAtNight: true` (it takes the person out, calls somebody or starts something for the day, so not from 21:00 to 5:00), `evening: true` (it closes the working day, so only from 15:00 to 5:00).
 - `variants`: `short`, `gentle`, `practical`; the first is the rules' pick. `pacer: true` draws the breathing pacer.
 - `actions`: optional, step id -> what the card offers under that step's text: `diary` (a new journal entry) or `timer:<minutes>` (1-60, a countdown inside the card). Where the variants' texts differ, give one per variant: `{ "short": "timer:10", "practical": "timer:25" }`. An action whose feature is off, or in a child's or guest's session, is not shown, so the text must work alone.
 - `article`: the code of an article (see below) that the card links to.
@@ -95,6 +95,10 @@ Its fixtures, `scenarios/fixtures/tea_break.json`:
 ```
 
 `npm test` here checks the schema, the texts and the shape of the fixtures; the app's own tests run the fixtures through the rule engine.
+
+### How to read the advice
+
+After a change of a scenario or of the rules, see what every feeling gets. In the app's repository run `npm run advice:table` in `apps/web`. It writes to `apps/web/test-results/advice/`, in English and Slovak: the picks for each feeling by who it is for, intensity, life area and day or night (`<lang>-unpleasant.md`, `<lang>-pleasant.md`), and the title and steps of every scenario (`<lang>-ideas.md`). Keep a copy from before the change elsewhere (an e2e run empties that folder) and read the rows that differ. Ask of each: would a sensible friend say this to an adult who just said they feel this? An answer that is wrong is fixed in the scenario, first its triggers, then `only`, `avoid_when` and the intensity, and gets a `mustNot` fixture. A feeling may stay with its own written steps only, which is better than advice for something else.
 
 ## How to add an article
 

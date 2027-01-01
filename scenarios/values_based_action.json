@@ -7,8 +7,6 @@
   },
   "triggers": {
     "concepts": [
-      "ambivalence",
-      "torn",
       "disillusioned"
     ]
   },
@@ -19,8 +17,8 @@
     "after"
   ],
   "variants": [
-    "practical",
-    "gentle"
+    "gentle",
+    "practical"
   ],
   "sources": [
     {

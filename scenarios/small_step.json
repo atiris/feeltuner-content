@@ -9,8 +9,7 @@
     "concepts": [
       "boredom",
       "emptiness",
-      "helplessness",
-      "sadness"
+      "helplessness"
     ],
     "districts": [
       "lowlands"
@@ -18,6 +17,14 @@
     "intensity": [
       1,
       3
+    ]
+  },
+  "only": {
+    "notAtNight": true
+  },
+  "avoid_when": {
+    "concepts": [
+      "indifferent"
     ]
   },
   "steps": [

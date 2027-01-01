@@ -14,10 +14,48 @@
       "partner"
     ]
   },
+  "only": {
+    "concepts": [
+      "distant",
+      "felt_overlooked",
+      "loneliness",
+      "joy",
+      "contentment",
+      "gratitude",
+      "affection",
+      "tenderness",
+      "compassion",
+      "felt_loved",
+      "felt_accepted",
+      "felt_heard",
+      "felt_safe",
+      "belonging",
+      "valued",
+      "close",
+      "intimate",
+      "in_love",
+      "attraction",
+      "cheerful",
+      "touched",
+      "appreciative",
+      "understood",
+      "seen",
+      "protected",
+      "at_home"
+    ]
+  },
   "avoid_when": {
     "concepts": [
       "panic",
-      "fear"
+      "fear",
+      "threatened",
+      "terrified",
+      "intimidated",
+      "frozen",
+      "grief",
+      "heartbroken",
+      "missing_someone",
+      "abandoned"
     ]
   },
   "steps": [

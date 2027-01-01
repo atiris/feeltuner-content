@@ -17,7 +17,17 @@
     ]
   },
   "only": {
-    "valence": "unpleasant"
+    "valence": "unpleasant",
+    "concepts": [
+      "impatience",
+      "under_pressure",
+      "stress",
+      "overwhelmed",
+      "rushed",
+      "boredom",
+      "stuck"
+    ],
+    "notAtNight": true
   },
   "avoid_when": {
     "concepts": [

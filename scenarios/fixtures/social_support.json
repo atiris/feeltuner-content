@@ -1,12 +1,6 @@
 {
   "must": [
     {
-      "name": "isolated",
-      "feelings": {
-        "isolated": 3
-      }
-    },
-    {
       "name": "left out",
       "feelings": {
         "felt_excluded": 3
@@ -24,6 +18,12 @@
       "name": "amused",
       "feelings": {
         "amusement": 3
+      }
+    },
+    {
+      "name": "isolated",
+      "feelings": {
+        "isolated": 3
       }
     }
   ]

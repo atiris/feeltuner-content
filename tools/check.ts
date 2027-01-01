@@ -185,6 +185,7 @@ const FIXTURE_KEYS = [
   'bodyStates',
   'body',
   'areas',
+  'hour',
   'district',
   'audience',
   'areasWeek',
@@ -210,6 +211,7 @@ function fixtureErrors(m: Model, fx: ScenarioFixture): string[] {
   const concepts = new Set(m.concepts.map((c) => c.id));
   for (const k of Object.keys(fx)) if (!FIXTURE_KEYS.includes(k)) err(`unknown key "${k}"`);
   if (!fx.name?.trim()) err('needs a name');
+  if (fx.hour !== undefined && !digit(fx.hour, 0, 23)) err('bad hour');
   for (const [id, n] of Object.entries(fx.feelings ?? {})) if (!concepts.has(id) || !digit(n, 1, 5)) err(`bad feeling "${id}"`);
   if (!within(fx.bodyStates, m.bodyStates.map((b) => b.id))) err('bad body state');
   if (!(fx.body ?? []).every((b) => (BODY_REGIONS as readonly string[]).includes(b.region) && b.sensations.length > 0 && within(b.sensations, BODY_SENSATIONS))) err('bad body mark');
@@ -249,10 +251,10 @@ function scenarioErrors(m: Model, s: Scenario, fixtures: ScenarioFixtures | unde
   if (!Object.keys(s.triggers).length && !Object.keys(i ?? {}).length) err('needs a trigger or an intent, nothing would offer it');
   const only = s.only ?? {};
   if (s.only && !Object.keys(only).length) err('only: is empty');
-  for (const k of Object.keys(only)) if (!['areas', 'valence', 'child', 'notAtNight'].includes(k)) err(`only: unknown key "${k}"`);
-  if (only.areas && !only.areas.length) err('only: areas is empty');
+  for (const k of Object.keys(only)) if (!['areas', 'valence', 'child', 'concepts', 'notAtNight', 'evening'].includes(k)) err(`only: unknown key "${k}"`);
+  for (const k of ['areas', 'concepts'] as const) if (only[k] && !only[k].length) err(`only: ${k} is empty`);
   if (only.valence !== undefined && !['unpleasant', 'pleasant'].includes(only.valence)) err('only: bad valence');
-  for (const k of ['child', 'notAtNight'] as const) if (only[k] !== undefined && only[k] !== true) err(`only: ${k} must be true when set`);
+  for (const k of ['child', 'notAtNight', 'evening'] as const) if (only[k] !== undefined && only[k] !== true) err(`only: ${k} must be true when set`);
   if (!Array.isArray(s.sources)) err('sources missing');
   for (const src of s.sources ?? []) {
     if (!src.title?.trim() || !/^https:\/\//.test(src.url) || !DAY.test(src.checked)) err(`bad source "${src.title}"`);

@@ -5,8 +5,7 @@
   "intent": {},
   "triggers": {
     "concepts": [
-      "felt_misunderstood",
-      "felt_overlooked"
+      "felt_misunderstood"
     ],
     "areas": [
       "family",
@@ -14,12 +13,27 @@
     ]
   },
   "only": {
-    "valence": "unpleasant"
+    "valence": "unpleasant",
+    "concepts": [
+      "felt_misunderstood",
+      "irritation",
+      "frustration",
+      "defensiveness",
+      "criticized"
+    ]
   },
   "avoid_when": {
     "concepts": [
       "panic",
-      "fear"
+      "fear",
+      "threatened",
+      "terrified",
+      "intimidated",
+      "frozen",
+      "grief",
+      "heartbroken",
+      "missing_someone",
+      "abandoned"
     ]
   },
   "steps": [

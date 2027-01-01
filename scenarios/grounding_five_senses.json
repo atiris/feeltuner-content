@@ -8,7 +8,6 @@
   "triggers": {
     "concepts": [
       "panic",
-      "hopelessness",
       "anxiety",
       "fear",
       "worry"
@@ -16,6 +15,15 @@
   },
   "only": {
     "valence": "unpleasant"
+  },
+  "avoid_when": {
+    "concepts": [
+      "hopelessness",
+      "threatened",
+      "terrified",
+      "restless",
+      "tense"
+    ]
   },
   "steps": [
     "1",

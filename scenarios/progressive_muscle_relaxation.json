@@ -15,7 +15,8 @@
   "triggers": {
     "concepts": [
       "under_pressure",
-      "stress"
+      "stress",
+      "tense"
     ],
     "bodyStates": [
       "restless",

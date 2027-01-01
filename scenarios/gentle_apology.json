@@ -6,12 +6,13 @@
   "triggers": {
     "concepts": [
       "guilt",
-      "embarrassment"
+      "remorse"
     ]
   },
   "avoid_when": {
     "concepts": [
-      "panic"
+      "panic",
+      "self_blame"
     ]
   },
   "steps": [

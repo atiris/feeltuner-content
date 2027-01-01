@@ -5,12 +5,22 @@
   "intent": {},
   "triggers": {
     "concepts": [
-      "distant",
-      "longing",
-      "felt_overlooked"
+      "distant"
     ],
     "areas": [
       "friends"
+    ]
+  },
+  "only": {
+    "concepts": [
+      "distant",
+      "loneliness",
+      "curiosity",
+      "affection",
+      "compassion",
+      "close",
+      "belonging",
+      "trusting"
     ]
   },
   "steps": [

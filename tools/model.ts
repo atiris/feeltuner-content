@@ -223,6 +223,8 @@ export interface ScenarioFixture {
   bodyStates?: string[];
   body?: { region: BodyRegion; sensations: BodySensation[] }[];
   areas?: string[];
+  /** The hour of the moment, 0-23; noon when not given. */
+  hour?: number;
   district?: string;
   /** Defaults to the scenario's own audience. */
   audience?: SupportFor;
@@ -265,8 +267,12 @@ export interface ScenarioOnly {
   valence?: 'unpleasant' | 'pleasant';
   /** The moment is about a child: the area `kids` is named. */
   child?: true;
-  /** It takes the person out or calls somebody, so not from 21:00 to 5:00. */
+  /** One of these feelings is named: an area alone never says what the feeling about it is. */
+  concepts?: string[];
+  /** It takes the person out, calls somebody or starts something for the day, so not from 21:00 to 5:00. */
   notAtNight?: true;
+  /** It closes the working day, so only from 15:00 to 5:00. */
+  evening?: true;
 }
 
 /**
@@ -644,7 +650,7 @@ export function modelErrors(m: Model): string[] {
     }
     if (!s.variants.length || new Set(s.variants).size !== s.variants.length || !s.variants.every((v) => VARIANTS.includes(v)))
       err(`${at}: bad variants`);
-    for (const id of [...(s.triggers.concepts ?? []), ...(s.avoid_when?.concepts ?? [])])
+    for (const id of [...(s.triggers.concepts ?? []), ...(s.avoid_when?.concepts ?? []), ...(s.only?.concepts ?? [])])
       if (!concepts.has(id)) err(`${at}: unknown concept "${id}"`);
     for (const id of [...(s.triggers.families ?? []), ...(s.avoid_when?.families ?? [])])
       if (!FAMILY_IDS.includes(id)) err(`${at}: unknown family "${id}"`);

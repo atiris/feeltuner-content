@@ -12,6 +12,12 @@
       "pride"
     ]
   },
+  "avoid_when": {
+    "concepts": [
+      "fulfilment",
+      "reassured"
+    ]
+  },
   "steps": [
     "1",
     "2",

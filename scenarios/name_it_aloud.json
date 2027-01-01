@@ -8,8 +8,16 @@
       "mixed"
     ],
     "concepts": [
-      "surprise",
-      "emptiness"
+      "surprise"
+    ]
+  },
+  "avoid_when": {
+    "concepts": [
+      "startled",
+      "shocked",
+      "nostalgia",
+      "sentimental",
+      "reminiscing"
     ]
   },
   "steps": [

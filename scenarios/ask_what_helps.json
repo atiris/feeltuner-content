@@ -17,6 +17,18 @@
   "only": {
     "valence": "unpleasant"
   },
+  "avoid_when": {
+    "concepts": [
+      "contempt",
+      "disapproval",
+      "judgmental",
+      "indifferent",
+      "superior",
+      "scornful",
+      "begrudging",
+      "skeptical"
+    ]
+  },
   "steps": [
     "1",
     "2",

@@ -1,12 +1,6 @@
 {
   "must": [
     {
-      "name": "torn",
-      "feelings": {
-        "torn": 3
-      }
-    },
-    {
       "name": "disillusioned, health scored low",
       "feelings": {
         "disillusioned": 3
@@ -32,6 +26,12 @@
         "joy": 3
       },
       "valueLow": "health"
+    },
+    {
+      "name": "torn",
+      "feelings": {
+        "torn": 3
+      }
     }
   ]
 }

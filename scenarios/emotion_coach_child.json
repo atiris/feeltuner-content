@@ -5,10 +5,7 @@
   "intent": {},
   "triggers": {
     "concepts": [
-      "frustration",
-      "sadness",
-      "helplessness",
-      "worry"
+      "frustration"
     ],
     "areas": [
       "kids"
@@ -20,7 +17,19 @@
   },
   "only": {
     "valence": "unpleasant",
-    "child": true
+    "child": true,
+    "concepts": [
+      "anger",
+      "irritation",
+      "frustration",
+      "impatience",
+      "provoked",
+      "indignant",
+      "disrespected",
+      "stress",
+      "overwhelmed",
+      "under_pressure"
+    ]
   },
   "steps": [
     "1",

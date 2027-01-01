@@ -11,6 +11,10 @@
     "concepts": [
       "felt_misunderstood",
       "disrespected"
+    ],
+    "intensity": [
+      1,
+      4
     ]
   },
   "only": {

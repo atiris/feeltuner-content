@@ -5,11 +5,18 @@
   "intent": {},
   "triggers": {
     "concepts": [
-      "self_conscious",
-      "embarrassment"
+      "self_conscious"
     ],
     "areas": [
       "friends"
+    ]
+  },
+  "only": {
+    "concepts": [
+      "self_conscious",
+      "nervous",
+      "insecure",
+      "distant"
     ]
   },
   "steps": [

@@ -10,8 +10,6 @@
       "apathy",
       "emptiness",
       "dejection",
-      "discouraged",
-      "tired_of_it",
       "numb"
     ],
     "districts": [
@@ -22,9 +20,14 @@
       4
     ]
   },
+  "only": {
+    "notAtNight": true
+  },
   "avoid_when": {
     "concepts": [
-      "hopelessness"
+      "hopelessness",
+      "indifferent",
+      "discouraged"
     ]
   },
   "steps": [

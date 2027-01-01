@@ -1,9 +1,9 @@
 {
   "must": [
     {
-      "name": "partner, missed closeness",
+      "name": "overlooked by the partner",
       "feelings": {
-        "sadness": 3
+        "felt_overlooked": 3
       },
       "areas": [
         "partner"
@@ -21,6 +21,18 @@
       },
       "areas": [
         "partner"
+      ]
+    },
+    {
+      "name": "partner, missed closeness",
+      "feelings": {
+        "sadness": 3
+      },
+      "areas": [
+        "partner"
+      ],
+      "partnerNeeds": [
+        "closeness"
       ]
     }
   ]

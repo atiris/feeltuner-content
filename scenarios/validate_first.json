@@ -11,6 +11,11 @@
       "disappointment"
     ]
   },
+  "avoid_when": {
+    "concepts": [
+      "shame"
+    ]
+  },
   "steps": [
     "1",
     "2",

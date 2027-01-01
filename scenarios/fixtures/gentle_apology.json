@@ -1,9 +1,9 @@
 {
   "must": [
     {
-      "name": "embarrassed",
+      "name": "remorseful",
       "feelings": {
-        "embarrassment": 3
+        "remorse": 3
       }
     }
   ],
@@ -12,6 +12,19 @@
       "name": "embarrassed with panic",
       "feelings": {
         "embarrassment": 3,
+        "panic": 2
+      }
+    },
+    {
+      "name": "embarrassed",
+      "feelings": {
+        "embarrassment": 3
+      }
+    },
+    {
+      "name": "guilty with panic",
+      "feelings": {
+        "guilt": 3,
         "panic": 2
       }
     }

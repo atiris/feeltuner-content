@@ -1,15 +1,15 @@
 {
   "must": [
     {
-      "name": "let down",
-      "feelings": {
-        "let_down": 2
-      }
-    },
-    {
       "name": "misunderstood",
       "feelings": {
         "felt_misunderstood": 3
+      }
+    },
+    {
+      "name": "disappointed",
+      "feelings": {
+        "disappointment": 2
       }
     }
   ],
@@ -25,6 +25,18 @@
       "name": "disrespected at full strength",
       "feelings": {
         "disrespected": 5
+      }
+    },
+    {
+      "name": "let down",
+      "feelings": {
+        "let_down": 2
+      }
+    },
+    {
+      "name": "wronged",
+      "feelings": {
+        "wronged": 3
       }
     }
   ]

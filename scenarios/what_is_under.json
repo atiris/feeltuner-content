@@ -12,7 +12,9 @@
   },
   "avoid_when": {
     "concepts": [
-      "panic"
+      "panic",
+      "indignant",
+      "wronged"
     ]
   },
   "steps": [

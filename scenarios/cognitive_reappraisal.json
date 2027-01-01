@@ -5,12 +5,8 @@
   "intent": {},
   "triggers": {
     "concepts": [
-      "frustration",
       "disappointment",
-      "let_down",
-      "disrespected",
-      "felt_misunderstood",
-      "wronged"
+      "felt_misunderstood"
     ],
     "intensity": [
       1,
@@ -23,7 +19,8 @@
       "fear",
       "grief",
       "shocked",
-      "hopelessness"
+      "hopelessness",
+      "let_down"
     ]
   },
   "steps": [

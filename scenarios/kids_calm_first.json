@@ -10,7 +10,34 @@
   },
   "only": {
     "valence": "unpleasant",
-    "child": true
+    "child": true,
+    "concepts": [
+      "anger",
+      "irritation",
+      "frustration",
+      "impatience",
+      "provoked",
+      "furious",
+      "indignant",
+      "hostile",
+      "disrespected",
+      "boundaries_crossed",
+      "attacked",
+      "defensiveness",
+      "stress",
+      "overwhelmed",
+      "under_pressure",
+      "out_of_control",
+      "rushed",
+      "worry",
+      "anxiety",
+      "nervous",
+      "tense",
+      "restless",
+      "fear",
+      "panic",
+      "helplessness"
+    ]
   },
   "steps": [
     "1",

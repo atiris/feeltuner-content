@@ -25,6 +25,12 @@
       "feelings": {
         "calm": 3
       }
+    },
+    {
+      "name": "open and exposed, no weight",
+      "feelings": {
+        "vulnerability": 3
+      }
     }
   ]
 }
