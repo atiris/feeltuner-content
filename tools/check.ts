@@ -95,7 +95,7 @@ export function markdownProblems(text: string): string[] {
     const body = line
       .replace(/^(#{1,3} |- |\d+\. )/, '')
       .replace(/\[\[article:[a-z0-9-]+(\|[^\]]+)?\]\]/g, '')
-      .replace(/\[[^\]]+\]\((#\/[a-z0-9_/]*|https:\/\/[^\s)]+)\)/g, '');
+      .replace(/\[[^\]]+\]\((#\/[a-z0-9_/]*(?:\?[a-z]+=[a-z0-9_]+)?|https:\/\/[^\s)]+)\)/g, '');
     if (/[<>`[\]_\\]|!\[|https?:/.test(body)) out.push(`${at}: unsupported inline syntax`);
     const stars = body.replace(/\*\*[^*]+\*\*/g, '').replace(/\*[^*\s][^*]*\*/g, '');
     if (stars.includes('*')) out.push(`${at}: stray or unbalanced *`);
@@ -319,6 +319,7 @@ function checkArticles(m: Model): Set<string> {
       parsed.push(a);
       for (const e of introErrors(a.intro)) fail(path, e);
       for (const e of articleShapeErrors(a.body, lang)) fail(path, e);
+      for (const p of markdownProblems(a.body)) fail(path, p);
       if (a.code !== code) fail(path, `code "${a.code}" differs from the folder`);
       if (!a.body.startsWith('# ')) fail(path, 'the body must start with a "# " title');
       if (/[<>`]|\n{3,}/.test(a.body)) fail(path, 'raw markup or more than one blank line in a row');

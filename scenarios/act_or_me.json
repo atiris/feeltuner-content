@@ -1,0 +1,70 @@
+{
+  "id": "act_or_me",
+  "goal": "understand",
+  "for": [
+    "self"
+  ],
+  "minutes": 5,
+  "intent": {},
+  "when": {
+    "concepts": [
+      "shame",
+      "guilt",
+      "self_blame",
+      "remorse",
+      "like_a_failure"
+    ],
+    "intensity": [
+      1,
+      4
+    ]
+  },
+  "avoid": {
+    "concepts": [
+      "panic",
+      "hopelessness",
+      "despair",
+      "worthlessness",
+      "self_disgust",
+      "fear",
+      "threatened",
+      "terrified",
+      "intimidated",
+      "frozen",
+      "trapped",
+      "attacked",
+      "humiliated",
+      "embarrassment",
+      "boundaries_crossed",
+      "hurt",
+      "betrayed",
+      "wronged"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "article": "something-wrong-with-me",
+  "sources": [
+    {
+      "title": "Tangney, Stuewig, Mashek 2007, Moral emotions and moral behavior: shame is about the self, guilt about an act",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3083636/",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rape Crisis England and Wales: Self-blame",
+      "url": "https://rapecrisis.org.uk/get-help/tools-for-victims-and-survivors/self-blame-and-guilt/",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Breines and Chen 2012, Self-compassion increases self-improvement motivation (abstract)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22645164/",
+      "checked": "2027-01-01"
+    }
+  ]
+}

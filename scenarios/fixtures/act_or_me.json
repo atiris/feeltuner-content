@@ -1,0 +1,19 @@
+{
+  "must": [
+    { "name": "ashamed", "feelings": { "shame": 3 } },
+    { "name": "guilty", "feelings": { "guilt": 3 } },
+    { "name": "blaming myself", "feelings": { "self_blame": 3 } },
+    { "name": "remorseful", "feelings": { "remorse": 3 } },
+    { "name": "like a failure at work", "feelings": { "like_a_failure": 2 }, "areas": ["work"] }
+  ],
+  "mustNot": [
+    { "name": "guilty without hope", "feelings": { "guilt": 3, "hopelessness": 3 } },
+    { "name": "ashamed with panic", "feelings": { "shame": 3, "panic": 2 } },
+    { "name": "blaming myself and afraid of somebody", "feelings": { "self_blame": 3, "intimidated": 3 } },
+    { "name": "ashamed after somebody crossed my boundaries", "feelings": { "shame": 3, "boundaries_crossed": 3 } },
+    { "name": "humiliated", "feelings": { "humiliated": 3 } },
+    { "name": "worthless", "feelings": { "worthlessness": 3 } },
+    { "name": "the strongest shame", "feelings": { "shame": 5 } },
+    { "name": "a child blaming itself", "feelings": { "self_blame": 3 }, "audience": "child" }
+  ]
+}
