@@ -1,8 +1,9 @@
 # FeelTuner content
 
 The advice, support scenarios, articles, conversation questions, help pages and the
-emotion model of [FeelTuner](https://github.com/atiris/feeltuner), an app that helps
-people notice and name how they feel. Everything here is plain files; no code is needed
+emotion model of [FeelTuner](https://github.com/atiris/feeltuner), a diary that helps
+people notice and name what they feel. Writing is the way there: they pause, name it, and over time see
+what goes with it. Everything here is plain files; no code is needed
 to change it. Every text exists in English and Slovak. Fictional data only.
 
 This repository is a mirror of the `content/` folder of the app's repository: every change
