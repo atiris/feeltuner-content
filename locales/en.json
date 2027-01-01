@@ -2913,7 +2913,7 @@
   "scenario.tell_good_news.intro": "Good news grows when somebody is glad with you.",
   "scenario.tell_good_news.gentle.title": "Tell somebody",
   "scenario.tell_good_news.gentle.step.1": "Pick a person who will be glad with you.",
-  "scenario.tell_good_news.gentle.step.2": "Tell them what happened, or send one line.",
+  "scenario.tell_good_news.gentle.step.2": "Tell them what happened or what you look forward to, even in one line.",
   "scenario.tell_good_news.gentle.step.3": "Let them ask, and stay with it a little.",
   "scenario.small_gesture.intro": "A small kind thing shows what you feel.",
   "scenario.small_gesture.gentle.title": "A small gesture",
