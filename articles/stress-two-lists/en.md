@@ -2,7 +2,7 @@
 code: stress-two-lists
 title: Stress: what you can change and what you can only carry
 intro: Two lists for a time when there is too much, and a different kind of help for each.
-tags: [stress]
+tags: [stress, untold]
 for: [self]
 minutes: 4
 when:

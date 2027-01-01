@@ -2,7 +2,7 @@
 code: something-wrong-with-me
 title: When it feels like something is wrong with you
 intro: Two sentences that are easy to mix up, and only one leaves you something to do.
-tags: [self]
+tags: [self, untold]
 for: [self]
 minutes: 4
 when:

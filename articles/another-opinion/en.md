@@ -2,7 +2,7 @@
 code: another-opinion
 title: Talking with someone who sees it differently
 intro: You will probably not change their mind today, but the talk does not have to end badly.
-tags: [communication]
+tags: [communication, untold]
 for: [self]
 minutes: 3
 when:

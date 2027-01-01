@@ -2,7 +2,7 @@
 code: starting-small
 title: Ako začať, keď to nejde
 intro: Menší a láskavejší prvý krok k veci, ktorú stále odkladáš.
-tags: [self]
+tags: [self, untold]
 for: [self]
 minutes: 3
 when:

@@ -20,12 +20,13 @@ export interface Article extends ArticleMeta {
 }
 
 /** The groups of the Study, in the order they are shown. */
-export const STUDY_GROUPS = ['app', 'emotions', 'communication', 'crisis', 'couple', 'parenting', 'people'] as const;
+export const STUDY_GROUPS = ['app', 'untold', 'emotions', 'communication', 'crisis', 'couple', 'parenting', 'people'] as const;
 export type StudyGroup = (typeof STUDY_GROUPS)[number];
 
 /** The groups each article tag puts an article in; a tag without a group is refused by the check. */
 export const ARTICLE_TAG_GROUPS: Readonly<Partial<Record<string, readonly StudyGroup[]>>> = {
   self: ['emotions'],
+  untold: ['untold'],
   stress: ['emotions', 'crisis'],
   communication: ['communication'],
   conversation: ['communication'],
@@ -38,6 +39,9 @@ export const ARTICLE_TAG_GROUPS: Readonly<Partial<Record<string, readonly StudyG
   loneliness: ['people'],
   family: ['people'],
 };
+
+/** The articles of the group `untold` in the order they are read; each has the tag and no other article has it. */
+export const UNTOLD_ORDER: readonly string[] = ['too-sensitive', 'something-wrong-with-me', 'stress-two-lists', 'starting-small', 'another-opinion', 'reaching-out-when-lonely'];
 
 /** Every group the tags name, each once, in the order of the Study. */
 export const articleGroups = (tags: readonly string[]): StudyGroup[] => STUDY_GROUPS.filter((g) => tags.some((tag) => ARTICLE_TAG_GROUPS[tag]?.includes(g)));

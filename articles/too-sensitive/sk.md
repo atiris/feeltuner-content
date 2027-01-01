@@ -2,7 +2,7 @@
 code: too-sensitive
 title: Nie si z cukru, ale ani z kameňa
 intro: Nepríjemný pocit tiež niečo hovorí a skryť ho nie je to isté ako zvládnuť ho.
-tags: [self]
+tags: [self, untold]
 for: [self]
 minutes: 4
 when:

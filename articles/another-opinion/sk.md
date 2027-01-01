@@ -2,7 +2,7 @@
 code: another-opinion
 title: Rozhovor s niekým, kto to vidí inak
 intro: Názor toho druhého dnes asi nezmeníš, no rozhovor sa nemusí skončiť zle.
-tags: [communication]
+tags: [communication, untold]
 for: [self]
 minutes: 3
 when:

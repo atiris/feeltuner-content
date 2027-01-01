@@ -2,7 +2,7 @@
 code: too-sensitive
 title: You are not made of stone
 intro: An unpleasant feeling says something too, and hiding it is not the same as coping with it.
-tags: [self]
+tags: [self, untold]
 for: [self]
 minutes: 4
 when:

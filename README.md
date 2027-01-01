@@ -170,6 +170,7 @@ See also [[article:when-talk-gets-tense|when a talk gets tense]].
 - The head (`intro`, `for`, `minutes`, `when` ...) is that of every idea, see above. Concepts and areas weigh most; an article is offered when the matches reach a threshold, at most once in two weeks and never after two dismissals. No article at all is offered within 3 days of the last offer.
 - `tags` must be equal in every language too.
 - The tags put the article into the groups of the Study (`ARTICLE_TAG_GROUPS` in `tools/files.ts`); a new tag needs a group there. In the parenting group the articles go by `childAge`, then by title. A child's profile shows no article.
+- The tag `untold` puts an article into "What nobody told me about feelings", which is read in a fixed order: `UNTOLD_ORDER` in `tools/files.ts` names every tagged article and no other. An article of the group opened from it links to the next one.
 - `[[article:<code>]]` or `[[article:<code>|text]]` links to another article; a scenario links to one with its `article` field.
 
 `npm test` checks the files, ids and links.

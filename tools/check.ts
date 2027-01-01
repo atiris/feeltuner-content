@@ -8,6 +8,7 @@ import {
   ARTICLE_CODE,
   ARTICLE_TAG_GROUPS,
   articleGroups,
+  UNTOLD_ORDER,
   articleShapeErrors,
   sourceUrls,
   QUESTION_CATEGORY,
@@ -303,6 +304,7 @@ function checkAppSteps(m: Model, en: Record<string, string>): void {
 
 function checkArticles(m: Model): Set<string> {
   const codes = dirs('articles');
+  const untold: string[] = [];
   for (const code of codes) {
     if (!ARTICLE_CODE.test(code)) fail(`articles/${code}`, 'the folder is not lowercase words joined by -');
     const parsed: Article[] = [];
@@ -329,6 +331,7 @@ function checkArticles(m: Model): Set<string> {
     if (!first) continue;
     for (const e of ideaErrors(first, m)) fail(`articles/${code}`, e);
     for (const tag of first.tags) if (!ARTICLE_TAG_GROUPS[tag]) fail(`articles/${code}`, `tag "${tag}" has no Study group`);
+    if (first.tags.includes('untold')) untold.push(code);
     const parenting = articleGroups(first.tags).includes('parenting');
     if (parenting !== (first.childAge !== undefined)) fail(`articles/${code}`, parenting ? 'a parenting article needs childAge' : 'childAge is for a parenting article alone');
     for (const a of rest) {
@@ -337,6 +340,8 @@ function checkArticles(m: Model): Set<string> {
       if (!same(a.tags, first.tags)) fail(`articles/${code}`, 'tags differ between languages');
     }
   }
+  for (const code of untold) if (!UNTOLD_ORDER.includes(code)) fail(`articles/${code}`, 'tagged untold and missing in UNTOLD_ORDER');
+  for (const code of UNTOLD_ORDER) if (!untold.includes(code)) fail('tools/files.ts', `UNTOLD_ORDER names "${code}", which is no article tagged untold`);
   return new Set(codes);
 }
 

@@ -2,7 +2,7 @@
 code: starting-small
 title: Starting when it is hard to start
 intro: A smaller and kinder first step for a thing you keep putting off.
-tags: [self]
+tags: [self, untold]
 for: [self]
 minutes: 3
 when:

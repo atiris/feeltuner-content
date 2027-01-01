@@ -2,7 +2,7 @@
 code: something-wrong-with-me
 title: Keď máš pocit, že je s tebou niečo zle
 intro: Dve vety, ktoré sa ľahko zamenia, a iba pri jednej sa dá niečo urobiť.
-tags: [self]
+tags: [self, untold]
 for: [self]
 minutes: 4
 when:

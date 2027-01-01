@@ -2,7 +2,7 @@
 code: stress-two-lists
 title: Stres: čo sa dá zmeniť a čo teraz iba nesieš
 intro: Dva zoznamy na čas, keď je toho priveľa, a na každý z nich iná pomoc.
-tags: [stress]
+tags: [stress, untold]
 for: [self]
 minutes: 4
 when:

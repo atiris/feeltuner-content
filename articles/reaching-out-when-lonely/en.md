@@ -2,7 +2,7 @@
 code: reaching-out-when-lonely
 title: Reaching out when you feel lonely
 intro: A short message or a small hello is often welcomed more than we expect.
-tags: [communication, loneliness, friends]
+tags: [communication, loneliness, friends, untold]
 for: [self]
 minutes: 3
 when:
