@@ -43,6 +43,8 @@ A small repair counts: "I was harsh, sorry. Can we try again?"
 
 If you feel afraid of the other person, or are hurt, threatened or controlled, these tips are not enough. Talk to someone you trust or a helpline today.
 
+Not a quarrel, only a different view? Read [[article:another-opinion|how to talk with someone who sees it differently]].
+
 ## Sources
 
 - [The Gottman Institute: Flooding and conflict avoidance](https://www.gottman.com/blog/flooding/), checked 2027-01-01

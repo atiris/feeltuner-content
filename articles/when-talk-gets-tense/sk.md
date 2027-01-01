@@ -43,6 +43,8 @@ Aj malá náprava sa počíta: „Bol som príkry, prepáč. Skúsime to znova?�
 
 Ak sa druhého človeka bojíš, ubližuje ti, vyhráža sa alebo ťa ovláda, tieto rady nestačia. Ešte dnes to povedz niekomu, komu dôveruješ, alebo zavolaj na linku pomoci.
 
+Nejde o hádku, len o iný názor? Prečítaj si, [[article:another-opinion|ako sa rozprávať s niekým, kto to vidí inak]].
+
 ## Zdroje
 
 - [The Gottman Institute: Flooding and conflict avoidance](https://www.gottman.com/blog/flooding/), overené 2027-01-01
