@@ -9,7 +9,7 @@ minutes: 3
 when:
   concepts: [frustration, irritation, anger]
   areas: [kids]
-  keywords: [kids, children, tantrum, deti, detí, deťom, deťmi, deťoch, dieťa, záchvat hnevu]
+  keywords: [kids, children, deti, detí, deťom, deťmi, deťoch, dieťa]
 only:
   child: true
 ---
@@ -29,6 +29,8 @@ Breathe out slowly before you answer. Say "I need a moment." If you need to step
 - **Repair afterwards.** If you raised your voice, say what you are sorry for: "I am sorry I shouted. I was upset." It shows your child that a quarrel can be mended.
 
 Children differ. What calms one may not work with another, and that is not your fault.
+
+Is it your child who is angry? Read what helps [[article:small-child-anger|when a small child is in a fit of anger]].
 
 ## When to look for more support
 

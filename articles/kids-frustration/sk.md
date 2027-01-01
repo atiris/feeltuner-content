@@ -9,7 +9,7 @@ minutes: 3
 when:
   concepts: [frustration, irritation, anger]
   areas: [kids]
-  keywords: [kids, children, tantrum, deti, detí, deťom, deťmi, deťoch, dieťa, záchvat hnevu]
+  keywords: [kids, children, deti, detí, deťom, deťmi, deťoch, dieťa]
 only:
   child: true
 ---
@@ -29,6 +29,8 @@ Pomaly vydýchni, skôr než odpovieš. Povedz „Potrebujem chvíľu.“ Ak chc
 - **Naprav to potom.** Ak si zvýšil hlas, povedz, za čo sa ospravedlňuješ: „Prepáč, že som kričal. Bol som rozrušený.“ Dieťa tak vidí, že spor sa dá urovnať.
 
 Deti sú rôzne. Čo upokojí jedno, na druhé nemusí platiť, a nie je to tvoja chyba.
+
+Hnevá sa dieťa? Prečítaj si, čo pomáha, [[article:small-child-anger|keď má malé dieťa záchvat hnevu]].
 
 ## Kedy hľadať väčšiu oporu
 
