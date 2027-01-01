@@ -7,6 +7,13 @@
   "minutes": 3,
   "intent": {},
   "when": {
+    "concepts": [
+      "frustration",
+      "irritation",
+      "anger",
+      "furious",
+      "provoked"
+    ],
     "areas": [
       "kids"
     ]
