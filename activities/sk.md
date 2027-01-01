@@ -214,11 +214,12 @@ minutes: 30
 effort: 1
 place: outside
 spice: 0
-intro: Bez cieľa a bez telefónov, len vy dvaja a cesta.
+tool: way
+intro: Bez cieľa, len vy dvaja a cesta, ktorú vyžrebuje telefón.
 for: [self]
 parts: [movement, outside, couple_time]
-- Telefóny nechajte vo vrecku.
-- Na križovatkách sa striedajte v tom, kto vyberie cestu.
+- Cestu žrebuje jeden telefón. Inak ostanú telefóny vo vrecku.
+- Na každej križovatke žrebujte znova a choďte, kam vám ukáže.
 - Cestou späť si povedzte, čo ste si dnes všimli, hoci to inokedy prehliadate.
 
 ## night-sky

@@ -214,11 +214,12 @@ minutes: 30
 effort: 1
 place: outside
 spice: 0
-intro: No goal and no phones, only the two of you and the road.
+tool: way
+intro: No goal, only the two of you and a road the phone draws.
 for: [self]
 parts: [movement, outside, couple_time]
-- Leave your phones in your pockets.
-- At each crossing take turns choosing the way.
+- One phone draws the way. Otherwise your phones stay in your pockets.
+- At each crossing draw again and go where it points.
 - On the way back, say what you noticed that you usually miss.
 
 ## night-sky

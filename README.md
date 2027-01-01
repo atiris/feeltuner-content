@@ -32,7 +32,7 @@ Texts are licensed [CC BY 4.0](LICENSE).
 - `activities/<lang>.md` - the pool of things to do: the openings of the thank-you in "Our evening" (`## openings`),
   then one `## <id>` block per activity, the same ids and meta in every language. The head of an idea (below), `title`, `groups` (1-3 of `NEED_GROUPS`),
   `who` (couple, alone, family, friends), `effort` (1 easy, 2 planned, 3 demanding), `place` (home,
-  outside, anywhere), `spice` 0-3 (above 0 only for couple and alone), then 1-4 steps. Optional: `play` names a mechanic
+  outside, anywhere), `spice` 0-3 (above 0 only for couple and alone), then 1-4 steps. Optional: `tool: way` lets the phone draw the way beside the steps of a game without `play`, `play` names a mechanic
   (`turns`, `quiet`, `hidden`, `secret-card`), `turn` the minutes one talks in `turns`,
   `each` the minutes of each of two who swap (`minutes` is twice it),
   shown as "15 + 15 min". At least 20 openings.

@@ -1,5 +1,5 @@
 import { metaList, readIdea, readMeta, type Idea, type IdeaText } from './idea.ts';
-import { ACTIVITY_PLACES, ACTIVITY_WHO, CARD_SHAPES, DEALS, NEED_GROUPS, PLAYS, TIP_NEEDS, DICE_CLASHES, DICE_PARTS, DICE_SETTINGS, DICE_TAGS, type CardShape, type Deal, type DicePart, type DiceSetting, type DiceTag, type NeedGroup, type Play, type TipNeed } from './vocab.ts';
+import { ACTIVITY_PLACES, ACTIVITY_WHO, CARD_SHAPES, DEALS, NEED_GROUPS, PLAYS, TIP_NEEDS, TOOLS, DICE_CLASHES, DICE_PARTS, DICE_SETTINGS, DICE_TAGS, type CardShape, type Deal, type DicePart, type DiceSetting, type DiceTag, type NeedGroup, type Play, type TipNeed, type Tool } from './vocab.ts';
 /**
  * Readers of the content files that are not JSON: articles (`articles/<code>/<lang>.md`)
  * and question categories (`questions/<category>/<lang>.md`). Both are a small front
@@ -135,6 +135,8 @@ export interface Activity extends Idea, IdeaText {
   spice: number;
   /** The mechanic it is played with. */
   play?: Play;
+  /** What the phone does beside the steps; never with `play`. */
+  tool?: Tool;
   /** The minutes of each of two who swap; `minutes` is the whole, twice this. */
   each?: number;
   /** With `secret-card`, and only with it. */
@@ -152,7 +154,7 @@ export interface Activities {
   activities: Activity[];
 }
 
-const ACTIVITY_KEYS = ['title', 'groups', 'who', 'minutes', 'each', 'effort', 'place', 'spice', 'play', 'turn', 'deal', 'tip', 'intro', 'for', 'parts'];
+const ACTIVITY_KEYS = ['title', 'groups', 'who', 'minutes', 'each', 'effort', 'place', 'spice', 'play', 'tool', 'turn', 'deal', 'tip', 'intro', 'for', 'parts'];
 
 /** The one need a tip answers; undefined for a game. */
 export const tipNeed = (a: Pick<Activity, 'tip' | 'when'>): TipNeed | undefined => (a.tip ? a.when?.needs?.[0] : undefined);
@@ -223,6 +225,7 @@ export function parseActivities(raw: string): Activities {
     if (!inRange(spice, SPICE_RANGE)) fail('bad spice');
     if (spice > 0 && who.some((w) => w !== 'couple' && w !== 'alone')) fail('spice is for a couple or one alone');
     if (flat.play !== undefined && !(PLAYS as readonly string[]).includes(flat.play)) fail('unknown play');
+    if (flat.tool !== undefined && (!(TOOLS as readonly string[]).includes(flat.tool) || flat.play !== undefined || tip)) fail('a tool is a known one of a game that is not played');
     if (flat.turn !== undefined && (flat.play !== 'turns' || !inRange(Number(flat.turn), [1, 10]))) fail('turn is 1 to 10 minutes of the play turns');
     if ((flat.play === 'secret-card') !== (flat.deal !== undefined)) fail('a secret-card names its deal, nothing else does');
     if (flat.deal !== undefined && !(DEALS as readonly string[]).includes(flat.deal)) fail('unknown deal');
@@ -242,6 +245,7 @@ export function parseActivities(raw: string): Activities {
       place,
       spice,
       ...(flat.play ? { play: flat.play as Play } : {}),
+      ...(flat.tool ? { tool: flat.tool as Tool } : {}),
       ...(flat.turn ? { turn: Number(flat.turn) } : {}),
       ...(flat.each ? { each: Number(flat.each) } : {}),
       ...(flat.deal ? { deal: flat.deal as Deal } : {}),

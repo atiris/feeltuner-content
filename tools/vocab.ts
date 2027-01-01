@@ -54,6 +54,9 @@ export const ACTIVITY_PLACES = ['home', 'outside', 'anywhere'] as const;
 /** The mechanics an activity can be played with; without one it is plain steps. */
 export const PLAYS = ['turns', 'quiet', 'hidden', 'secret-card', 'roll', 'deck', 'body', 'walk', 'hunt', 'kit', 'lottery'] as const;
 export type Play = (typeof PLAYS)[number];
+/** What the phone can do beside the steps of an activity that is not played: draw the way of a walk. */
+export const TOOLS = ['way'] as const;
+export type Tool = (typeof TOOLS)[number];
 /** The mechanics with no cards: the players write everything themselves, or the moves are exercise steps. */
 export const PLAYS_WITHOUT_CARDS: readonly Play[] = ['hidden', 'body'];
 
