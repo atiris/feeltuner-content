@@ -13,6 +13,18 @@
       "feelings": {
         "sadness": 3
       }
+    },
+    {
+      "name": "someone close: relief, maybe after an illness",
+      "feelings": {
+        "relief": 3
+      }
+    },
+    {
+      "name": "someone close: in love, maybe with somebody else",
+      "feelings": {
+        "in_love": 3
+      }
     }
   ]
 }

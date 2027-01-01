@@ -1,9 +1,9 @@
 {
   "must": [
     {
-      "name": "someone close: distant",
+      "name": "someone close: numb",
       "feelings": {
-        "distant": 3
+        "numb": 3
       }
     }
   ],
@@ -12,6 +12,12 @@
       "name": "someone close is lonely",
       "feelings": {
         "loneliness": 3
+      }
+    },
+    {
+      "name": "someone close: distant, who needs to be heard",
+      "feelings": {
+        "distant": 3
       }
     }
   ]

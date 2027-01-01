@@ -12,11 +12,7 @@
   "when": {
     "concepts": [
       "joy",
-      "cheerful",
-      "enthusiasm",
-      "excited",
-      "relief",
-      "unburdened"
+      "enthusiasm"
     ]
   },
   "steps": [
@@ -33,5 +29,13 @@
       "url": "https://europepmc.org/article/MED/15301629",
       "checked": "2027-01-01"
     }
-  ]
+  ],
+  "avoid": {
+    "concepts": [
+      "relief",
+      "unburdened",
+      "reassured",
+      "in_love"
+    ]
+  }
 }

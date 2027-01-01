@@ -15,7 +15,6 @@
       "heavy_hearted",
       "dejection",
       "melancholy",
-      "missing_someone",
       "grief"
     ]
   },
@@ -38,5 +37,10 @@
       "url": "https://doi.org/10.1521/jscp.2011.30.2.163",
       "checked": "2026-12-17"
     }
-  ]
+  ],
+  "avoid": {
+    "concepts": [
+      "missing_someone"
+    ]
+  }
 }

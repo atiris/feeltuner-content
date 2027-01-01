@@ -13,6 +13,18 @@
       "feelings": {
         "like_a_failure": 3
       }
+    },
+    {
+      "name": "someone close: courage, maybe before the deed",
+      "feelings": {
+        "courageous": 3
+      }
+    },
+    {
+      "name": "someone close: satisfied after a good meal",
+      "feelings": {
+        "satisfied": 3
+      }
     }
   ]
 }

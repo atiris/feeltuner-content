@@ -13,6 +13,18 @@
       "feelings": {
         "pride": 3
       }
+    },
+    {
+      "name": "someone close: humiliated by somebody",
+      "feelings": {
+        "humiliated": 3
+      }
+    },
+    {
+      "name": "someone close: exposed by somebody",
+      "feelings": {
+        "exposed": 3
+      }
     }
   ]
 }

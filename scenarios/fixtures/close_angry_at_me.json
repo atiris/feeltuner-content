@@ -21,6 +21,13 @@
         "anger": 4
       },
       "aboutMe": "no"
+    },
+    {
+      "name": "someone close: a boundary the reader crossed",
+      "feelings": {
+        "boundaries_crossed": 4
+      },
+      "aboutMe": "yes"
     }
   ]
 }

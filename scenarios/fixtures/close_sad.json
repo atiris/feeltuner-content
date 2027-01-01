@@ -20,6 +20,12 @@
         "sadness": 3
       },
       "audience": "self"
+    },
+    {
+      "name": "someone close: misses someone, maybe the reader",
+      "feelings": {
+        "missing_someone": 3
+      }
     }
   ]
 }

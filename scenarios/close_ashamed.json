@@ -13,8 +13,6 @@
     "concepts": [
       "shame",
       "embarrassment",
-      "humiliated",
-      "exposed",
       "self_disgust"
     ]
   },
@@ -37,5 +35,11 @@
       "url": "https://europepmc.org/article/MED/19549083",
       "checked": "2027-01-01"
     }
-  ]
+  ],
+  "avoid": {
+    "concepts": [
+      "humiliated",
+      "exposed"
+    ]
+  }
 }

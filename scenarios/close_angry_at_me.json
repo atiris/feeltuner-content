@@ -17,7 +17,6 @@
       "wronged",
       "disrespected",
       "provoked",
-      "boundaries_crossed",
       "resentment",
       "hostile",
       "irritation",
@@ -32,7 +31,8 @@
   },
   "avoid": {
     "concepts": [
-      "furious"
+      "furious",
+      "boundaries_crossed"
     ]
   },
   "steps": [
