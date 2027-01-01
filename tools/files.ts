@@ -135,6 +135,8 @@ export interface Activity extends Idea, IdeaText {
   spice: number;
   /** The mechanic it is played with. */
   play?: Play;
+  /** The minutes of each of two who swap; `minutes` is the whole, twice this. */
+  each?: number;
   /** With `secret-card`, and only with it. */
   deal?: Deal;
   /** Only with `turns`: the minutes one talks; without it the listeners ask from the cards. */
@@ -150,7 +152,7 @@ export interface Activities {
   activities: Activity[];
 }
 
-const ACTIVITY_KEYS = ['title', 'groups', 'who', 'minutes', 'effort', 'place', 'spice', 'play', 'turn', 'deal', 'tip', 'intro', 'for', 'parts'];
+const ACTIVITY_KEYS = ['title', 'groups', 'who', 'minutes', 'each', 'effort', 'place', 'spice', 'play', 'turn', 'deal', 'tip', 'intro', 'for', 'parts'];
 
 /** The one need a tip answers; undefined for a game. */
 export const tipNeed = (a: Pick<Activity, 'tip' | 'when'>): TipNeed | undefined => (a.tip ? a.when?.needs?.[0] : undefined);
@@ -215,6 +217,7 @@ export function parseActivities(raw: string): Activities {
     if (!flat.title) fail('title missing');
     if (groups.length > 3) fail('more than 3 groups');
     if (!inRange(minutes, [1, 60])) fail('bad minutes');
+    if (flat.each !== undefined && Number(flat.each) * 2 !== minutes) fail('each is half of minutes');
     if (!inRange(effort, [1, 3])) fail('bad effort');
     if (!ACTIVITY_PLACES.includes(place)) fail('bad place');
     if (!inRange(spice, SPICE_RANGE)) fail('bad spice');
@@ -240,6 +243,7 @@ export function parseActivities(raw: string): Activities {
       spice,
       ...(flat.play ? { play: flat.play as Play } : {}),
       ...(flat.turn ? { turn: Number(flat.turn) } : {}),
+      ...(flat.each ? { each: Number(flat.each) } : {}),
       ...(flat.deal ? { deal: flat.deal as Deal } : {}),
       ...(tip ? { tip: true as const } : {}),
       steps: items,

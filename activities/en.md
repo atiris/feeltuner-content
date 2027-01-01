@@ -2,24 +2,38 @@
 - Today I liked how you ...
 - Thank you for ...
 - It means a lot to me that you ...
-- I noticed that you ... and I appreciated it.
+- I notice that you ... and I appreciate it.
 - With you I can ...
 - One thing about you I would not want to lose is ...
-- Lately you made my day easier when you ...
+- Today you made my day easier when you ...
 - I am glad we ...
+- Right now I like about you ...
+- I was happy today when you ...
+- I feel good with you when ...
+- I feel safe with you when ...
+- I always smile when you ...
+- Tonight I want to tell you that ...
+- I admire how you ...
+- It is a relief to me when you ...
+- Nobody else can ... the way you do.
+- Thanks to you, today ...
+- This week I appreciate that you ...
+- I look forward to ... with you.
+- What I want to remember from today is how you ...
+- Looking at you now, I think of ...
 
 ## cooking-blind
 title: Cooking blind
 groups: together, fun, new
 who: couple
-minutes: 45
+minutes: 30
 effort: 2
 place: home
 spice: 0
 intro: One cooks without looking, the other leads by voice.
 for: [self]
 parts: [game, couple_time]
-- Pick a simple recipe from what you have at home.
+- Pick a quick and simple recipe from what you have at home.
 - One cooks with eyes closed, the other guides with words only. Stay close at the stove and the knife.
 - Swap halfway, then eat what you made.
 
@@ -27,7 +41,7 @@ parts: [game, couple_time]
 title: Drawing as one
 groups: together, new
 who: couple
-minutes: 20
+minutes: 15
 effort: 1
 place: home
 spice: 0
@@ -59,7 +73,7 @@ parts: [game, couple_time]
 title: A shared playlist
 groups: ours, together
 who: couple
-minutes: 30
+minutes: 20
 effort: 1
 place: home
 spice: 0
@@ -70,7 +84,7 @@ when:
   concepts: [in_love, close, tenderness]
 only:
   areas: [partner]
-- Each of you adds three songs tied to a memory of you two.
+- Each of you adds two songs tied to a memory of you two.
 - Play them in turn.
 - Tell the story behind each one.
 
@@ -78,7 +92,7 @@ only:
 title: Old photos
 groups: ours, seen
 who: couple
-minutes: 45
+minutes: 20
 effort: 1
 place: home
 spice: 0
@@ -89,7 +103,7 @@ when:
   concepts: [nostalgia, reminiscing, sentimental]
 only:
   areas: [partner]
-- Each of you picks five old photos, printed or on the phone.
+- Each of you picks three old photos, printed or on the phone.
 - Show them one at a time and tell what was happening just before the shutter.
 - Choose one you would like to have on the wall.
 
@@ -97,7 +111,7 @@ only:
 title: A blanket den
 groups: fun, rest
 who: couple
-minutes: 40
+minutes: 30
 effort: 2
 place: home
 spice: 0
@@ -106,13 +120,13 @@ for: [self]
 parts: [game, couple_time]
 - Build a den from chairs, blankets and cushions.
 - Take in something warm to drink and one small light.
-- Stay inside and tell each other a story from when you were small.
+- Stay inside and tell each other what you long for right now.
 
 ## map-of-wishes
 title: A map of wishes
 groups: ours, heard
 who: couple
-minutes: 40
+minutes: 25
 effort: 2
 place: home
 spice: 0
@@ -127,7 +141,7 @@ parts: [couple_time]
 title: A story in turns
 groups: fun, together
 who: couple
-minutes: 20
+minutes: 15
 effort: 1
 place: home
 spice: 0
@@ -144,7 +158,7 @@ when:
 title: A dance in the kitchen
 groups: fun, romance, touch
 who: couple
-minutes: 20
+minutes: 15
 effort: 1
 place: home
 spice: 0
@@ -165,7 +179,8 @@ only:
 title: Teach me something
 groups: seen, new
 who: couple
-minutes: 40
+minutes: 20
+each: 10
 effort: 1
 place: home
 spice: 0
@@ -173,14 +188,14 @@ intro: Show what you can do, and learn something in return.
 for: [self]
 parts: [game, couple_time]
 - Each picks a small thing they can do and the other cannot: a knot, a dance step, a phrase.
-- Teach it patiently for fifteen minutes.
+- Teach it patiently for ten minutes.
 - Swap roles.
 
 ## letters-to-later
 title: A letter to later
 groups: ours, reassure
 who: couple
-minutes: 30
+minutes: 20
 effort: 2
 place: home
 spice: 0
@@ -195,7 +210,7 @@ parts: [couple_time]
 title: A walk with no goal
 groups: together, heard, rest
 who: couple
-minutes: 45
+minutes: 30
 effort: 1
 place: outside
 spice: 0
@@ -210,7 +225,7 @@ parts: [movement, outside, couple_time]
 title: Looking up
 groups: together, romance, rest
 who: couple
-minutes: 30
+minutes: 20
 effort: 1
 place: outside
 spice: 0
@@ -225,7 +240,7 @@ parts: [outside, couple_time]
 title: A colour hunt
 groups: fun, new
 who: couple
-minutes: 40
+minutes: 30
 effort: 1
 place: outside
 spice: 0
@@ -240,7 +255,7 @@ parts: [game, movement, outside, couple_time]
 title: People watching
 groups: fun, together
 who: couple
-minutes: 30
+minutes: 20
 effort: 1
 place: outside
 spice: 0
@@ -256,6 +271,7 @@ title: A hand massage
 groups: touch, rest, seen
 who: couple
 minutes: 20
+each: 10
 effort: 1
 place: home
 spice: 1
@@ -270,7 +286,7 @@ parts: [couple_time]
 title: Eyes and faces
 groups: seen, together
 who: couple
-minutes: 20
+minutes: 15
 effort: 1
 place: home
 spice: 1
@@ -285,7 +301,7 @@ parts: [game, couple_time]
 title: A slow dance
 groups: romance, touch
 who: couple
-minutes: 20
+minutes: 15
 effort: 1
 place: home
 spice: 1
@@ -300,7 +316,7 @@ parts: [music, couple_time]
 title: Tasting with eyes closed
 groups: new, fun, romance
 who: couple
-minutes: 30
+minutes: 20
 effort: 2
 place: home
 spice: 2
@@ -315,7 +331,8 @@ parts: [game, couple_time]
 title: A back massage
 groups: touch, rest, romance
 who: couple
-minutes: 40
+minutes: 30
+each: 15
 effort: 1
 place: home
 spice: 2
@@ -362,7 +379,7 @@ when:
   routes: [lively]
 only:
   valence: pleasant
-- One of you tells something good that happened. A small thing is enough.
+- One of you tells something good that happened today. A small thing is enough.
 - Each listener gets a question card and asks on.
 - Then somebody else tells. Any card can be skipped without a word.
 
@@ -402,7 +419,7 @@ when:
   concepts: [gratitude, appreciative]
 only:
   areas: [partner, family, kids]
-- Everybody writes in secret one thing another player did lately that usually goes unnoticed. The phone says who it is about.
+- Everybody writes in secret one thing another player did today that usually goes unnoticed. The phone says who it is about.
 - Then pass the phone on. Nobody sees what the others wrote.
 - At the end everything shows at once and you read it aloud. A blank note can be said instead.
 

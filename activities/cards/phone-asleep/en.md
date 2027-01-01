@@ -3,13 +3,13 @@ Find five things of the same colour around you.
 What was the best thing you ate today?
 Make up a story together. Each of you adds one sentence.
 Look out of the window and find something you have never noticed.
-Which smell takes you back to your childhood?
+What can you smell right now?
 Play rain on the table with your fingers, from the first drops to a storm.
 What would you do if tomorrow were a day off?
 Pour each other something to drink.
 Hum a song and let it be guessed.
 Close your eyes. What is behind you in this room?
-What last made you laugh together?
+What would make you laugh together right now?
 Make up a name for today.
 Stand up and have a good stretch.
 Build a tower from what you can reach.

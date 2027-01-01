@@ -14,7 +14,7 @@ When did you last feel truly heard by me?
 What helps you open up when something is bothering you?
 What is something you would like to tell me more often?
 What small gesture would make your day?
-What do you miss from the early days of us?
+What do you long for most between us right now?
 How can I support you better when you are tired?
 What is something we do well as a pair?
 What do you need from me when we disagree?

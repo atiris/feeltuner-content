@@ -383,7 +383,7 @@ function checkActivities(m: Model): void {
       const pool = parseActivities(read(path));
       all.push(pool);
       if (read(path).includes(';')) fail(path, 'no semicolon in a text for users');
-      if (pool.openings.length !== 8) fail(path, 'needs 8 openings');
+      if (pool.openings.length < 20) fail(path, 'needs at least 20 openings');
       const games = pool.activities.filter((a) => !a.tip);
       if (games.length < 20) fail(path, 'needs at least 20 activities');
       if (games.filter((a) => a.spice === 0).length < 14) fail(path, 'needs at least 14 innocent activities');

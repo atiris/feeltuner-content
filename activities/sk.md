@@ -5,21 +5,35 @@
 - Všímam si, že ..., a vážim si to.
 - Pri tebe môžem ...
 - Nechcem prísť o to, ako ...
-- V poslednom čase mi veľmi pomohlo, keď ...
+- Dnes mi veľmi pomohlo, keď ...
 - Teší ma, že spolu ...
+- Práve teraz sa mi na tebe páči ...
+- Dnes ma potešilo, keď ...
+- Je mi s tebou dobre, keď ...
+- Cítim sa pri tebe v bezpečí, keď ...
+- Usmejem sa vždy, keď ...
+- Dnes večer ti chcem povedať, že ...
+- Obdivujem na tebe, ako ...
+- Uľaví sa mi, keď ...
+- Nikto iný nevie tak ako ty ...
+- Vďaka tebe dnes ...
+- Tento týždeň na tebe oceňujem ...
+- Teším sa, že s tebou ...
+- Z dnešného dňa si chcem zapamätať, ako ...
+- Keď sa na teba teraz pozerám, napadá mi ...
 
 ## cooking-blind
 title: Varenie naslepo
 groups: together, fun, new
 who: couple
-minutes: 45
+minutes: 30
 effort: 2
 place: home
 spice: 0
 intro: Jeden varí poslepiačky, druhý ho vedie hlasom.
 for: [self]
 parts: [game, couple_time]
-- Vyberte jednoduchý recept z toho, čo máte doma.
+- Vyberte rýchly a jednoduchý recept z toho, čo máte doma.
 - Jeden varí so zavretými očami, druhý ho vedie iba slovami. Pri sporáku a s nožom ostaňte blízko.
 - V polovici sa vymeňte a potom si pochutnajte.
 
@@ -27,7 +41,7 @@ parts: [game, couple_time]
 title: Kreslenie vo dvojici
 groups: together, new
 who: couple
-minutes: 20
+minutes: 15
 effort: 1
 place: home
 spice: 0
@@ -59,7 +73,7 @@ parts: [game, couple_time]
 title: Spoločný playlist
 groups: ours, together
 who: couple
-minutes: 30
+minutes: 20
 effort: 1
 place: home
 spice: 0
@@ -70,7 +84,7 @@ when:
   concepts: [in_love, close, tenderness]
 only:
   areas: [partner]
-- Každý pridá tri piesne, ktoré mu pripomínajú niečo, čo ste zažili spolu.
+- Každý pridá dve piesne, ktoré mu pripomínajú niečo, čo ste zažili spolu.
 - Púšťajte ich na striedačku.
 - Ku každej povedzte, čo sa vám s ňou spája.
 
@@ -78,7 +92,7 @@ only:
 title: Staré fotky
 groups: ours, seen
 who: couple
-minutes: 45
+minutes: 20
 effort: 1
 place: home
 spice: 0
@@ -89,7 +103,7 @@ when:
   concepts: [nostalgia, reminiscing, sentimental]
 only:
   areas: [partner]
-- Každý vyberie päť starých fotiek, vytlačených alebo v telefóne.
+- Každý vyberie tri staré fotky, vytlačených alebo v telefóne.
 - Ukazujte si ich po jednej a povedzte, čo sa dialo tesne predtým, ako vznikli.
 - Vyberte jednu, ktorú by ste chceli mať na stene.
 
@@ -97,7 +111,7 @@ only:
 title: Bunker z diek
 groups: fun, rest
 who: couple
-minutes: 40
+minutes: 30
 effort: 2
 place: home
 spice: 0
@@ -106,13 +120,13 @@ for: [self]
 parts: [game, couple_time]
 - Zo stoličiek, diek a vankúšov postavte bunker.
 - Vezmite si dnu niečo teplé na pitie a jedno malé svetlo.
-- Ostaňte vnútri a porozprávajte si zážitky z detstva.
+- Ostaňte vnútri a povedzte si, po čom práve teraz túžite.
 
 ## map-of-wishes
 title: Mapa želaní
 groups: ours, heard
 who: couple
-minutes: 40
+minutes: 25
 effort: 2
 place: home
 spice: 0
@@ -127,7 +141,7 @@ parts: [couple_time]
 title: Príbeh na striedačku
 groups: fun, together
 who: couple
-minutes: 20
+minutes: 15
 effort: 1
 place: home
 spice: 0
@@ -144,7 +158,7 @@ when:
 title: Tanec v kuchyni
 groups: fun, romance, touch
 who: couple
-minutes: 20
+minutes: 15
 effort: 1
 place: home
 spice: 0
@@ -165,7 +179,8 @@ only:
 title: Nauč ma niečo
 groups: seen, new
 who: couple
-minutes: 40
+minutes: 20
+each: 10
 effort: 1
 place: home
 spice: 0
@@ -173,14 +188,14 @@ intro: Ukáž, čo vieš, a niečo nové sa nauč.
 for: [self]
 parts: [game, couple_time]
 - Každý vyberie maličkosť, ktorú ovláda a druhý nie: uzol, tanečný krok, vetu v cudzom jazyku.
-- Štvrťhodinu ju trpezlivo učte toho druhého.
+- Desať minút ju trpezlivo učte toho druhého.
 - Potom sa vymeňte.
 
 ## letters-to-later
 title: List do budúcnosti
 groups: ours, reassure
 who: couple
-minutes: 30
+minutes: 20
 effort: 2
 place: home
 spice: 0
@@ -195,7 +210,7 @@ parts: [couple_time]
 title: Prechádzka bez cieľa
 groups: together, heard, rest
 who: couple
-minutes: 45
+minutes: 30
 effort: 1
 place: outside
 spice: 0
@@ -210,7 +225,7 @@ parts: [movement, outside, couple_time]
 title: Pohľad na oblohu
 groups: together, romance, rest
 who: couple
-minutes: 30
+minutes: 20
 effort: 1
 place: outside
 spice: 0
@@ -225,7 +240,7 @@ parts: [outside, couple_time]
 title: Lov na farby
 groups: fun, new
 who: couple
-minutes: 40
+minutes: 30
 effort: 1
 place: outside
 spice: 0
@@ -240,7 +255,7 @@ parts: [game, movement, outside, couple_time]
 title: Pozorovanie z lavičky
 groups: fun, together
 who: couple
-minutes: 30
+minutes: 20
 effort: 1
 place: outside
 spice: 0
@@ -256,6 +271,7 @@ title: Masáž rúk
 groups: touch, rest, seen
 who: couple
 minutes: 20
+each: 10
 effort: 1
 place: home
 spice: 1
@@ -270,7 +286,7 @@ parts: [couple_time]
 title: Oči a tváre
 groups: seen, together
 who: couple
-minutes: 20
+minutes: 15
 effort: 1
 place: home
 spice: 1
@@ -285,7 +301,7 @@ parts: [game, couple_time]
 title: Pomalý tanec
 groups: romance, touch
 who: couple
-minutes: 20
+minutes: 15
 effort: 1
 place: home
 spice: 1
@@ -300,7 +316,7 @@ parts: [music, couple_time]
 title: Ochutnávka so zavretými očami
 groups: new, fun, romance
 who: couple
-minutes: 30
+minutes: 20
 effort: 2
 place: home
 spice: 2
@@ -315,7 +331,8 @@ parts: [game, couple_time]
 title: Masáž chrbta
 groups: touch, rest, romance
 who: couple
-minutes: 40
+minutes: 30
+each: 15
 effort: 1
 place: home
 spice: 2
@@ -362,7 +379,7 @@ when:
   routes: [lively]
 only:
   valence: pleasant
-- Jeden povie dobrú vec z posledných dní. Stačí aj malá.
+- Jeden povie dobrú vec z dneška. Stačí aj malá.
 - Kto počúva, dostane kartu s otázkou a pýta sa ďalej. Každý svoju.
 - Potom rozpráva niekto iný. Každú kartu môžete preskočiť bez slova.
 
@@ -402,7 +419,7 @@ when:
   concepts: [gratitude, appreciative]
 only:
   areas: [partner, family, kids]
-- Každý potajomky napíše jednu vec, ktorú niekto z vás v poslednom čase urobil a bežne si ju nikto nevšimne. Telefón povie, o kom píšeš.
+- Každý potajomky napíše jednu vec, ktorú niekto z vás dnes urobil a bežne si ju nikto nevšimne. Telefón povie, o kom píšeš.
 - Potom telefón podaj ďalej. Nikto nevidí, čo napísali ostatní.
 - Na konci sa všetko ukáže naraz a čítate nahlas. Kto nechal lístok prázdny, môže to povedať.
 

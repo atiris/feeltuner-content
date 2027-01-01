@@ -11,6 +11,6 @@ Malá úloha ktorú dokončím
 Ponaťahovať sa
 Chvíľa so zvieraťom
 Otvoriť okno
-Film ktorý som už videl
+Film ktorý dobre poznám
 Ísť skoro spať
 Odložiť telefón do inej izby

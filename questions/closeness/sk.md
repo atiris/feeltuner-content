@@ -14,7 +14,7 @@ Z ktorej nedávnej chvíle máš pocit, že ťa naozaj počúvam?
 Čo ti pomáha otvoriť sa, keď ťa niečo trápi?
 Čo mi túžiš hovoriť častejšie?
 Aké malé gesto by ti spravilo deň?
-Čo ti chýba zo začiatkov nášho vzťahu?
+Po čom teraz medzi nami najviac túžiš?
 Ako ťa môžem lepšie podporiť, keď ťa zmáha únava?
 V čom je naša dvojica dobrá?
 Čo odo mňa potrebuješ, keď sa nezhodneme?

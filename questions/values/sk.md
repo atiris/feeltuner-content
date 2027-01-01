@@ -13,7 +13,7 @@ Ako vyzerá spravodlivosť u nás doma?
 Čo pre teba znamená dobrý deň?
 Čo obdivuješ na iných ľuďoch?
 Čo znamená dodržať sľub?
-Kedy si naposledy zmenil názor na niečo dôležité?
+O čom dôležitom práve teraz meníš názor?
 Ako vyzerá úcta podľa teba?
 Akú hodnotu by sme chceli zdieľať ako rodina?
 Ako sa necháš utešiť, keď ti je smutno?

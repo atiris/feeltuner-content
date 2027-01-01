@@ -1,20 +1,24 @@
-What has been on my mind lately
-A place where I feel good
-What drains me at work or at school
+What is on my mind right now
+How I really am at the moment
+Something I am a little afraid of now
 What I am looking forward to
-A childhood memory that keeps coming back
-Something I want to learn
-A person who shaped who I am
-What worries me when I think of next year
-A decision I have ahead of me
-The last thing that really made me laugh
-My ideal day off
-Something that worked out for me this year
-What I miss from the past
-A book, a film or a song that stayed with me
-Something I am a little afraid of
-What people might not expect about me
-How I am today, honestly
-What helps me when I feel low
-A habit I want to change
-A dream that few people know about
+What I long for right now
+What drained me today
+What gave me strength today
+What pleased me today
+Something that worked out today, however small
+What I need from this evening
+What would cheer me up right now
+Something I keep putting off that sits in my head
+A decision I have in front of me
+What I would most like to spend time on now
+What helps me these days when I feel low
+Something I am learning now
+Where I feel best at the moment
+Someone I am thinking about
+What makes me laugh these days
+A song, a film or a book that is with me now
+What my body is telling me now
+A habit I am trying to change
+A dream that is pulling me now
+What I am curious about today

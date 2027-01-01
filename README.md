@@ -34,7 +34,9 @@ Texts are licensed [CC BY 4.0](LICENSE).
   `who` (couple, alone, family, friends), `effort` (1 easy, 2 planned, 3 demanding), `place` (home,
   outside, anywhere), `spice` 0-3 (above 0 only for couple and alone), then 1-4 steps. Optional: `play` names a mechanic
   (`turns`, `quiet`, `hidden`, `secret-card`), `turn` the minutes one talks in `turns`,
-  Our evening draws those for a couple of 20 minutes or more, without `tip` and `play`.
+  `each` the minutes of each of two who swap (`minutes` is twice it),
+  shown as "15 + 15 min". At least 20 openings.
+  Our evening draws those for a couple of 15 minutes or more, without `tip` and `play`.
   A block with `tip: true` is a tip for the partner: `when` has the one need it answers (`needs`, of `TIP_NEEDS`) and stands in place of `groups`, `for` is `[close]`, `who` is couple,
   `spice` 0, one step, a title of at most 60 characters, no `play`. Every need has 4 easy and 2 demanding (`effort: 3`) tips,
   one easy one with the id `ask-<need>` asks what would help most. `space` has 2 easy and 1 demanding, only about giving it,
