@@ -6,7 +6,7 @@ tags: [kids, frustration, parenting]
 activation:
   concepts: [frustration, irritation, anger]
   areas: [kids]
-  keywords: [kids, children, tantrum]
+  keywords: [kids, children, tantrum, deti, detí, deťom, deťmi, deťoch, dieťa, záchvat hnevu]
 ---
 # When kids push you to the edge
 
