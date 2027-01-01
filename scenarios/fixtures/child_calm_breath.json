@@ -14,6 +14,18 @@
         "fear": 3
       },
       "audience": "self"
+    },
+    {
+      "name": "a fit of anger",
+      "feelings": {
+        "anger": 5
+      }
+    },
+    {
+      "name": "a strong fear",
+      "feelings": {
+        "fear": 5
+      }
     }
   ]
 }

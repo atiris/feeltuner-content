@@ -1,0 +1,25 @@
+{
+  "must": [
+    {
+      "name": "the situation",
+      "feelings": {
+        "panic": 3
+      }
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "another feeling",
+      "feelings": {
+        "joy": 3
+      }
+    },
+    {
+      "name": "my own feeling",
+      "feelings": {
+        "panic": 3
+      },
+      "audience": "self"
+    }
+  ]
+}

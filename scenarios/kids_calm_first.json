@@ -2,7 +2,8 @@
   "id": "kids_calm_first",
   "goal": "body",
   "for": [
-    "self"
+    "self",
+    "child"
   ],
   "minutes": 3,
   "intent": {},

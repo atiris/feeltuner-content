@@ -8,6 +8,16 @@
       "areas": [
         "kids"
       ]
+    },
+    {
+      "name": "an angry child",
+      "feelings": {
+        "anger": 3
+      },
+      "areas": [
+        "kids"
+      ],
+      "audience": "child"
     }
   ],
   "mustNot": [
@@ -34,6 +44,16 @@
       "areas": [
         "kids"
       ]
+    },
+    {
+      "name": "a sad child",
+      "feelings": {
+        "sadness": 3
+      },
+      "areas": [
+        "kids"
+      ],
+      "audience": "child"
     }
   ]
 }

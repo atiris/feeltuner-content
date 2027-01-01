@@ -1,0 +1,43 @@
+{
+  "id": "child_fit_young",
+  "goal": "body",
+  "for": [
+    "child"
+  ],
+  "minutes": 10,
+  "intent": {},
+  "when": {
+    "concepts": [
+      "anger",
+      "furious",
+      "frustration"
+    ],
+    "intensity": [
+      4,
+      5
+    ]
+  },
+  "only": {
+    "age": "young"
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Temper tantrums",
+      "url": "https://www.nhs.uk/baby/babys-development/behaviour/temper-tantrums/",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NHS Best Start in Life: Help your toddler manage emotions",
+      "url": "https://www.nhs.uk/best-start-in-life/toddler/help-your-toddler-with-their-emotions/",
+      "checked": "2027-01-01"
+    }
+  ]
+}

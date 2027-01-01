@@ -254,6 +254,8 @@ export interface ScenarioFixture {
   driftToward?: string;
   /** Whether the feeling of somebody close is about the reader; not known when left out. */
   aboutMe?: 'yes' | 'no';
+  /** The age of the child. */
+  age?: 'young' | 'older';
 }
 
 /** Feelings of being alone or pushed away: room is never the first thing they need. */
@@ -459,11 +461,13 @@ export const textKeys = {
   ],
   blend: (id: string) => [`blend.${id}.name`, `blend.${id}.meaning`],
   district: (id: string) => [`district.${id}.name`, `district.${id}.description`],
-  advice: (a: Advice) => [
+  /** A feeling a child can name has a sentence for the parent. */
+  advice: (a: Advice, kidVisible: boolean) => [
     `advice.${a.kind}.${a.id}.tells`,
     `advice.${a.kind}.${a.id}.why`,
     ...a.steps.map((g) => `advice.${a.kind}.${a.id}.step.${g}`),
     `advice.${a.kind}.${a.id}.for_close`,
+    ...(kidVisible ? [`advice.${a.kind}.${a.id}.for_parent`] : []),
   ],
   scenario: (s: Scenario): string[] =>
     [scenarioIntroKey(s.id), ...s.variants.flatMap((v) => [scenarioTitleKey(s.id, v), ...s.steps.map((step) => scenarioStepKey(s.id, v, step))])],
@@ -484,7 +488,7 @@ export function modelTextKeys(model: Model): string[] {
     ...model.questions.flatMap(textKeys.question),
     ...model.blends.flatMap((b) => textKeys.blend(b.id)),
     ...model.districts.flatMap((d) => textKeys.district(d.id)),
-    ...model.advice.flatMap(textKeys.advice),
+    ...model.advice.flatMap((a) => textKeys.advice(a, a.kind === 'concept' && visibleTo(a.id, 'kid', model))),
     ...model.scenarios.flatMap(textKeys.scenario),
   ];
 }

@@ -1,0 +1,39 @@
+{
+  "id": "child_joy_older",
+  "goal": "reconnect",
+  "for": [
+    "child"
+  ],
+  "minutes": 5,
+  "intent": {},
+  "when": {
+    "concepts": [
+      "joy",
+      "pride",
+      "enthusiasm"
+    ]
+  },
+  "only": {
+    "age": "older"
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Mothers' attachment styles and their children's self-reported security, as related to maternal socialization of children's positive affect regulation, 2015 (Attachment & Human Development)",
+      "url": "https://doi.org/10.1080/14616734.2015.1055507",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Early adolescents' attachment security, parental emotion socialisation, and regulation of positive emotions, 2026 (Cognition & Emotion)",
+      "url": "https://doi.org/10.1080/02699931.2025.2612606",
+      "checked": "2027-01-01"
+    }
+  ]
+}

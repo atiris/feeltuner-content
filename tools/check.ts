@@ -201,6 +201,7 @@ const FIXTURE_KEYS = [
   'dwellDays',
   'driftToward',
   'aboutMe',
+  'age',
 ];
 const digit = (v: unknown, min: number, max: number) => Number.isInteger(v) && (v as number) >= min && (v as number) <= max;
 const within = (list: readonly unknown[] | undefined, allowed: readonly unknown[]) => (list ?? []).every((v) => allowed.includes(v));
@@ -232,6 +233,7 @@ function fixtureErrors(m: Model, fx: ScenarioFixture): string[] {
   if (fx.dwellDays !== undefined && (!digit(fx.dwellDays, 1, 365) || fx.district === undefined)) err('bad dwellDays');
   if (fx.driftToward !== undefined && !m.districts.some((d) => d.id === fx.driftToward)) err('bad driftToward');
   if (fx.aboutMe !== undefined && !['yes', 'no'].includes(fx.aboutMe)) err('bad aboutMe');
+  if (fx.age !== undefined && !['young', 'older'].includes(fx.age)) err('bad age');
   return out;
 }
 

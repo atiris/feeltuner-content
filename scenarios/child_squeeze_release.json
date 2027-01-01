@@ -16,6 +16,10 @@
     ],
     "bodyStates": [
       "restless"
+    ],
+    "intensity": [
+      1,
+      3
     ]
   },
   "steps": [
@@ -39,5 +43,11 @@
       "url": "https://www.nhsinform.scot/healthy-living/mental-wellbeing/breathing-and-relaxation-exercises/progressive-muscle-relaxation",
       "checked": "2026-12-16"
     }
-  ]
+  ],
+  "avoid": {
+    "concepts": [
+      "panic",
+      "hopelessness"
+    ]
+  }
 }

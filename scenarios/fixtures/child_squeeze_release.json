@@ -7,7 +7,10 @@
       }
     },
     {
-      "name": "restless child",
+      "name": "restless and nervous child",
+      "feelings": {
+        "nervous": 2
+      },
       "bodyStates": [
         "restless"
       ]
@@ -25,6 +28,12 @@
       "name": "happy child",
       "feelings": {
         "joy": 3
+      }
+    },
+    {
+      "name": "a fit of anger",
+      "feelings": {
+        "anger": 5
       }
     }
   ]

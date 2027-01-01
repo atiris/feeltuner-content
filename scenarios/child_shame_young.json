@@ -1,0 +1,38 @@
+{
+  "id": "child_shame_young",
+  "goal": "reconnect",
+  "for": [
+    "child"
+  ],
+  "minutes": 10,
+  "intent": {},
+  "when": {
+    "concepts": [
+      "shame",
+      "guilt"
+    ]
+  },
+  "only": {
+    "age": "young"
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Department for Child Protection, South Australia: Understanding and responding to shame",
+      "url": "https://childprotection.sa.gov.au/__data/assets/pdf_file/0008/1082978/Iceberg-Model-Understanding-and-responding-to-shame.pdf",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The parent-child relationship and child shame and guilt: A meta-analytic systematic review, 2025 (Child Development)",
+      "url": "https://doi.org/10.1111/cdev.14212",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -433,7 +433,7 @@ intro: Show a feeling without words and let the others guess.
 for: [child]
 parts: [game, kids_time]
 when:
-  concepts: [joy, boredom, amusement]
+  concepts: [boredom, playful]
 - One sees a feeling in secret and acts it without words.
 - The others guess.
 - Then the actor may say when they felt it. Passing is fine.

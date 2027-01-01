@@ -3,7 +3,7 @@
     {
       "name": "surprised child",
       "feelings": {
-        "surprise": 3
+        "surprise": 2
       }
     }
   ],
@@ -14,6 +14,12 @@
         "surprise": 3
       },
       "audience": "self"
+    },
+    {
+      "name": "a fit of anger",
+      "feelings": {
+        "anger": 4
+      }
     }
   ]
 }

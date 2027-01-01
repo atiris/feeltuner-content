@@ -2,13 +2,16 @@
   "id": "emotion_coach_child",
   "goal": "reconnect",
   "for": [
-    "self"
+    "self",
+    "child"
   ],
   "minutes": 5,
   "intent": {},
   "when": {
     "concepts": [
-      "frustration"
+      "frustration",
+      "anger",
+      "irritation"
     ],
     "areas": [
       "kids"

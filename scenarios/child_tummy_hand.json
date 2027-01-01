@@ -37,5 +37,14 @@
       "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-in-children/",
       "checked": "2026-12-17"
     }
-  ]
+  ],
+  "avoid": {
+    "concepts": [
+      "panic",
+      "hopelessness"
+    ],
+    "families": [
+      "obstacle"
+    ]
+  }
 }

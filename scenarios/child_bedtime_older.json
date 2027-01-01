@@ -1,0 +1,40 @@
+{
+  "id": "child_bedtime_older",
+  "goal": "reconnect",
+  "for": [
+    "child"
+  ],
+  "minutes": 10,
+  "intent": {},
+  "when": {
+    "concepts": [
+      "fear",
+      "anxiety",
+      "worry"
+    ]
+  },
+  "only": {
+    "bedtime": true,
+    "age": "older"
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Seattle Children's: Nighttime Fears",
+      "url": "https://www.seattlechildrens.org/pe/sleep-medicine/nighttime-fears/",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cincinnati Children's: Helping to Overcome Bedtime Fears",
+      "url": "https://cincinnatichildrens.org/health/b/bedtime-fears",
+      "checked": "2027-01-01"
+    }
+  ]
+}

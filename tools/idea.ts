@@ -24,6 +24,10 @@ export type CloseWant = (typeof CLOSE_WANTS)[number];
 /** What an idea for somebody close can answer; only the tips of space leave a person alone. */
 export const IDEA_ANSWERS = ['heard', 'help'] as const satisfies readonly CloseWant[];
 
+/** The age of a child: up to 6, or from 7. */
+export const CHILD_AGES = ['young', 'older'] as const;
+export type ChildAge = (typeof CHILD_AGES)[number];
+
 /** A part of a day the idea stands for: a chip of the day record or an energy source. */
 export type IdeaPart = (typeof ENV_CHIPS)[number] | (typeof SOURCE_TAGS)[number];
 
@@ -67,6 +71,10 @@ export interface IdeaOnly {
   evening?: true;
   /** Whether the feeling of somebody close is about the one who reads. */
   aboutMe?: 'yes' | 'no';
+  /** It is about going to sleep, so only from 18:00 to 5:00. */
+  bedtime?: true;
+  /** The child is of this age. */
+  age?: ChildAge;
 }
 
 export interface IdeaAvoid {
@@ -104,7 +112,7 @@ export const appStepKeys = (id: string): string[] => [`advice.app.${id}.title`, 
 export const INTRO_MAX = 90;
 
 const WHEN_KEYS = ['concepts', 'families', 'bodyStates', 'body', 'districts', 'areas', 'areasOften', 'intensity', 'needs', 'kinds', 'scenarios', 'keywords'];
-const ONLY_KEYS = ['areas', 'valence', 'child', 'concepts', 'notAtNight', 'evening', 'aboutMe'];
+const ONLY_KEYS = ['areas', 'valence', 'child', 'concepts', 'notAtNight', 'evening', 'aboutMe', 'bedtime', 'age'];
 const AVOID_KEYS = ['concepts', 'families'];
 const BLOCKS: Readonly<Record<string, readonly string[]>> = { when: WHEN_KEYS, only: ONLY_KEYS, avoid: AVOID_KEYS };
 
@@ -142,8 +150,8 @@ export function metaList(value: string): string[] {
 }
 
 function readValue(key: string, value: string): unknown {
-  if (key === 'valence' || key === 'aboutMe') return value;
-  if (['child', 'notAtNight', 'evening'].includes(key)) return value === 'true' ? true : value;
+  if (['valence', 'aboutMe', 'age'].includes(key)) return value;
+  if (['child', 'notAtNight', 'evening', 'bedtime'].includes(key)) return value === 'true' ? true : value;
   const items = metaList(value);
   if (key === 'intensity') return items.map(Number);
   if (key === 'areasOften') return { areas: items.slice(0, -1), min: Number(items.at(-1)) };
@@ -233,6 +241,7 @@ export function ideaErrors(idea: Idea, m: Model): string[] {
   }
   if (only?.valence !== undefined && !['unpleasant', 'pleasant'].includes(only.valence)) out.push('only: bad valence');
   if (only?.aboutMe !== undefined && (!['yes', 'no'].includes(only.aboutMe) || idea.for.some((f) => f !== 'close'))) out.push('only: aboutMe is yes or no, for somebody close alone');
-  for (const k of ['child', 'notAtNight', 'evening'] as const) if (only?.[k] !== undefined && only[k] !== true) out.push(`only: ${k} must be true when set`);
+  if (only?.age !== undefined && (!CHILD_AGES.includes(only.age) || idea.for.some((f) => f !== 'child'))) out.push('only: age is young or older, for a child alone');
+  for (const k of ['child', 'notAtNight', 'evening', 'bedtime'] as const) if (only?.[k] !== undefined && only[k] !== true) out.push(`only: ${k} must be true when set`);
   return out;
 }

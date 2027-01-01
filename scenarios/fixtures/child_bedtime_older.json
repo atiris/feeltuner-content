@@ -1,0 +1,54 @@
+{
+  "must": [
+    {
+      "name": "the situation",
+      "feelings": {
+        "fear": 3
+      },
+      "age": "older",
+      "hour": 19
+    }
+  ],
+  "mustNot": [
+    {
+      "name": "another feeling",
+      "feelings": {
+        "joy": 3
+      },
+      "age": "older",
+      "hour": 19
+    },
+    {
+      "name": "my own feeling",
+      "feelings": {
+        "fear": 3
+      },
+      "age": "older",
+      "hour": 19,
+      "audience": "self"
+    },
+    {
+      "name": "a child of the other age",
+      "feelings": {
+        "fear": 3
+      },
+      "age": "young",
+      "hour": 19
+    },
+    {
+      "name": "a child of an unknown age",
+      "feelings": {
+        "fear": 3
+      },
+      "hour": 19
+    },
+    {
+      "name": "by day",
+      "feelings": {
+        "fear": 3
+      },
+      "age": "older",
+      "hour": 11
+    }
+  ]
+}

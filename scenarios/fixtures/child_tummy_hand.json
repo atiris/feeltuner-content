@@ -21,6 +21,20 @@
       "feelings": {
         "fear": 3
       }
+    },
+    {
+      "name": "panic",
+      "feelings": {
+        "panic": 5
+      },
+      "body": [
+        {
+          "region": "stomach",
+          "sensations": [
+            "butterflies"
+          ]
+        }
+      ]
     }
   ]
 }

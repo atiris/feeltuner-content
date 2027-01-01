@@ -1,0 +1,39 @@
+{
+  "id": "child_sad_older",
+  "goal": "reconnect",
+  "for": [
+    "child"
+  ],
+  "minutes": 10,
+  "intent": {},
+  "when": {
+    "concepts": [
+      "sadness",
+      "disappointment",
+      "hurt"
+    ]
+  },
+  "only": {
+    "age": "older"
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "Parents' emotion socialization behaviors in response to preschool-aged children's justified and unjustified negative emotions, 2023 (PLoS One)",
+      "url": "https://doi.org/10.1371/journal.pone.0283689",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "\"Here, Let Me Do It for You\": Psychological Consequences of Receiving Direct and Indirect Help in Childhood, 2025 (Child Development)",
+      "url": "https://doi.org/10.1111/cdev.14259",
+      "checked": "2027-01-01"
+    }
+  ]
+}

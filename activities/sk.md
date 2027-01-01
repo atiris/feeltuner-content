@@ -433,7 +433,7 @@ intro: Predveď pocit bez slov a ostatní nech hádajú.
 for: [child]
 parts: [game, kids_time]
 when:
-  concepts: [joy, boredom, amusement]
+  concepts: [boredom, playful]
 - Jeden potajomky uvidí pocit a predvedie ho bez slov.
 - Ostatní hádajú.
 - Potom môže povedať, kedy ten pocit prišiel. Vynechať to je v poriadku.

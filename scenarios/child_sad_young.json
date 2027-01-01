@@ -1,0 +1,39 @@
+{
+  "id": "child_sad_young",
+  "goal": "reconnect",
+  "for": [
+    "child"
+  ],
+  "minutes": 10,
+  "intent": {},
+  "when": {
+    "concepts": [
+      "sadness",
+      "disappointment",
+      "hurt"
+    ]
+  },
+  "only": {
+    "age": "young"
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "NHS Best Start in Life: Help your toddler manage emotions",
+      "url": "https://www.nhs.uk/best-start-in-life/toddler/help-your-toddler-with-their-emotions/",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Parents' emotion socialization behaviors in response to preschool-aged children's justified and unjustified negative emotions, 2023 (PLoS One)",
+      "url": "https://doi.org/10.1371/journal.pone.0283689",
+      "checked": "2027-01-01"
+    }
+  ]
+}

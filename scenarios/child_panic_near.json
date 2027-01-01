@@ -1,0 +1,30 @@
+{
+  "id": "child_panic_near",
+  "goal": "reconnect",
+  "for": [
+    "child"
+  ],
+  "minutes": 10,
+  "intent": {},
+  "when": {
+    "concepts": [
+      "panic",
+      "hopelessness"
+    ]
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "UNSW: I think my child is having panic attacks. What should we do?",
+      "url": "https://www.unsw.edu.au/content/unsw-sites/au/en/newsroom/news/2024/09/i-think-my-child-is-having-panic-attacks--what-should-we-do-.html",
+      "checked": "2027-01-01"
+    }
+  ]
+}

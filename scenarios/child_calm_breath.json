@@ -10,8 +10,11 @@
     "concepts": [
       "fear",
       "anxiety",
-      "anger",
       "worry"
+    ],
+    "intensity": [
+      1,
+      3
     ]
   },
   "steps": [

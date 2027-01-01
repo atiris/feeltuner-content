@@ -1,0 +1,38 @@
+{
+  "id": "child_fit_older",
+  "goal": "body",
+  "for": [
+    "child"
+  ],
+  "minutes": 10,
+  "intent": {},
+  "when": {
+    "concepts": [
+      "anger",
+      "furious",
+      "frustration"
+    ],
+    "intensity": [
+      4,
+      5
+    ]
+  },
+  "only": {
+    "age": "older"
+  },
+  "steps": [
+    "1",
+    "2",
+    "3"
+  ],
+  "variants": [
+    "gentle"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Helping your child with anger issues",
+      "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/help-your-child-with-anger-issues/",
+      "checked": "2027-01-01"
+    }
+  ]
+}
